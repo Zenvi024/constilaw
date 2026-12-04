@@ -1,0 +1,948 @@
+{
+ "_about": "Part V-A Congress, batch C (titles, appropriations, taxation, effectivity, investigations plaques). Source: Consti 1 midterm digest masterfile; Pangilinan (2021) is a Claude summary.",
+ "rooms": {
+  "morolorenzo.f1.r1": {
+   "provision": "Art. VI, §26(1): every bill passed by Congress shall embrace only one subject, which shall be expressed in its title. The title need not be a catalogue of contents; it is enough that the provisions are germane to the subject expressed. The rule prevents hodgepodge (log-rolling) legislation and surprise, and fairly informs the public."
+  },
+  "morolorenzo.f1.r2": {
+   "provision": "Art. VI, §§24–25, 29: appropriation bills originate exclusively in the House. Congress may not increase the President’s recommended appropriations for the executive branch (§25(1)). A provision or clause must relate specifically to some particular appropriation (rider rule, §25(2)). No law may authorize the transfer of appropriations, but the President, Senate President, Speaker, Chief Justice and heads of constitutional commissions may be authorized by law to augment items in their own offices from savings (§25(5)). No money is paid out of the Treasury except under an appropriation made by law (§29(1)). The President may veto any particular item in an appropriation, revenue or tariff bill (§27(2))."
+  },
+  "morolorenzo.f1.r3": {
+   "provision": "Art. VI, §28: taxation must be uniform and equitable, under a progressive system. Congress may authorize the President, within limits, to fix tariff rates, quotas and duties (§28(2)). Charitable institutions, churches, mosques and non-profit cemeteries, and all lands, buildings and improvements actually, directly and exclusively used for religious, charitable or educational purposes, are exempt from property tax (§28(3)). No law granting a tax exemption may pass without a majority of all Members of Congress (§28(4)). Revenue and tariff bills originate exclusively in the House (§24)."
+  },
+  "morolorenzo.f1.r4": {
+   "provision": "Art. VI, §30: no law shall be passed increasing the appellate jurisdiction of the Supreme Court as provided in the Constitution without its advice and concurrence. A law that sends appeals from quasi-judicial agencies directly to the Supreme Court violates this rule."
+  },
+  "morolorenzo.f2.r1": {
+   "provision": "Art. VI, §24: appropriation, revenue and tariff bills, bills authorizing an increase of the public debt, bills of local application and private bills originate exclusively in the House, but the Senate may propose or concur with amendments. §26(2): three readings on separate days, with printed copies distributed three days before passage, unless the President certifies urgency; on the third reading, no amendment is allowed and the yeas and nays are entered in the Journal. §27(1): the President may approve or veto a bill within 30 days of receipt; Congress may override by ⅔ of all Members of each House. Bicameral conference committees may reconcile and even introduce germane amendments, subject to approval of both Houses."
+  },
+  "morolorenzo.f3.r1": {
+   "provision": "Civil Code, Art. 2, as amended by E.O. 200: laws take effect 15 days after publication in the Official Gazette or a newspaper of general circulation, unless the law provides otherwise. Publication is mandatory and cannot be dispensed with, even if the law says it is effective “immediately” (Tañada v. Tuvera, 1986)."
+  },
+  "morolorenzo.f4.r1": {
+   "provision": "Art. VI, §22: heads of departments may, on their own initiative with the President’s consent, or upon the request of either House, appear before and be heard on any matter pertaining to their departments. Written questions must be submitted at least three days before the appearance. Interpellations are not limited to those questions but must relate to them. When national security or the public interest so requires and the President so states in writing, the appearance is conducted in executive session. Unlike §21 inquiries, attendance under §22 is not compulsory (Senate v. Ermita)."
+  },
+  "morolorenzo.f5.r1": {
+   "provision": "Art. VI, §21: the Senate, the House or any of their committees may conduct inquiries in aid of legislation in accordance with duly published rules of procedure. The rights of persons appearing in or affected by such inquiries shall be respected. The power carries the power to compel attendance and punish contempt, but it is limited by its purpose (in aid of legislation), published rules, the rights of witnesses (including the right against self-incrimination), and executive privilege validly invoked."
+  }
+ },
+ "cases": {
+  "lidasan-v-comelec-1967": {
+   "src": "midterm",
+   "doctrine": "A title that misleads the public about a law’s real scope violates the one-subject, one-title rule. A law titled as creating a municipality in Lanao del Sur cannot validly take in barrios of Cotabato; since the defective part cannot be separated, the whole law is void.",
+   "facts": "R.A. 4790, “An Act Creating the Municipality of Dianaton in the Province of Lanao del Sur,” included 12 barrios that actually belonged to two municipalities of Cotabato. Bara Lidasan, a resident of Parang, Cotabato, sought to stop COMELEC from implementing it for the 1967 elections.",
+   "issue": "Is R.A. 4790 valid despite its title mentioning only Lanao del Sur?",
+   "ruling": "No. R.A. 4790 is null and void in its entirety (Sanchez, J., 1967).",
+   "mnemonic": {
+    "hook": "A sign says “NEW TOWN IN LANAO DEL SUR,” but the bulldozer quietly scoops barrios from Cotabato next door. The misleading sign sinks the whole project.",
+    "props": [
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": 0.2,
+      "s": 0.6,
+      "text": "DIANATON, LANAO DEL SUR"
+     },
+     {
+      "t": "crane",
+      "x": 0.3,
+      "z": -0.1,
+      "s": 0.55
+     },
+     {
+      "t": "house",
+      "x": 0.25,
+      "z": 0.15,
+      "s": 0.35
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "LIDASAN"
+     },
+     {
+      "t": "cross",
+      "x": -0.15,
+      "z": 0.25,
+      "y": 0.5,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MISLEADING TITLE"
+     }
+    ]
+   }
+  },
+  "cruz-v-paras-1983": {
+   "src": "midterm",
+   "doctrine": "A municipality’s delegated police power is limited by the statute that grants it. R.A. 938, as amended, empowered municipalities to “regulate” night clubs, not to prohibit them; an ordinance banning all night clubs exceeds that grant and is void.",
+   "facts": "The Municipality of Bocaue, Bulacan passed Ordinance No. 84, prohibiting the operation of night clubs, cabarets and dance halls. Night club owners challenged it, arguing R.A. 938 only allowed municipalities to regulate, license or tax such establishments.",
+   "issue": "May a municipality prohibit night clubs under a law that authorizes only regulation?",
+   "ruling": "No. The ordinance is void (Fernando, C.J., 1983).",
+   "mnemonic": {
+    "hook": "Bocaue’s mayor hammers a padlock onto every disco door, but the law only handed him a volume knob, not a lock.",
+    "props": [
+     {
+      "t": "lock",
+      "x": 0,
+      "z": 0.15,
+      "s": 0.8
+     },
+     {
+      "t": "house",
+      "x": 0.1,
+      "z": -0.1,
+      "s": 0.5,
+      "c": "#8e44ad"
+     },
+     {
+      "t": "spotlight",
+      "x": 0.35,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "CRUZ"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "REGULATE ≠ PROHIBIT"
+     }
+    ]
+   }
+  },
+  "giron-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "The title of a bill need not catalogue its contents; it is enough that provisions are germane to the subject expressed. The Fair Election Act’s repeal of the rule that elective officials are deemed resigned when they file a COC is germane to its title.",
+   "facts": "R.A. 9006, the Fair Election Act, included §14, which repealed §67 of the Omnibus Election Code (which deemed elective officials resigned upon filing a certificate of candidacy for another office). Giron and others challenged §14 as a rider not expressed in the title.",
+   "issue": "Does §14 of R.A. 9006 violate the one-subject, one-title rule?",
+   "ruling": "No. The petition was dismissed; the Court followed Fariñas v. Executive Secretary (Sereno, C.J., 2013).",
+   "mnemonic": {
+    "hook": "A rider hops onto the Fair Election bus, but the conductor checks: same destination, so it rides legally.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0,
+      "z": 0.05,
+      "text": "FAIR ELECTION ACT",
+      "c": "#27ae60"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "GIRON"
+     },
+     {
+      "t": "check",
+      "x": 0.35,
+      "z": 0.25,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "GERMANE = OK"
+     }
+    ]
+   }
+  },
+  "guingona-v-carague-1991": {
+   "src": "midterm",
+   "doctrine": "Automatic appropriations for debt service under P.D. 81, 1177 and 1967 are valid. An appropriation law need not state an exact amount; it is enough that the amount can be determined from the law. Paying the public debt also protects the nation’s credit.",
+   "facts": "The 1990 budget earmarked about ₱86 billion for debt service, while only ₱27 billion was for education. Senators Guingona and Ziga challenged the automatic appropriation for debt service under Marcos-era decrees, arguing they were repealed and violated the rule that the highest budget priority goes to education.",
+   "issue": "Are the automatic appropriations for debt service valid?",
+   "ruling": "Yes. Petition dismissed (Gancayco, J., 1991).",
+   "mnemonic": {
+    "hook": "A money tap labelled DEBT SERVICE flows automatically, while Senator Guingona points at a smaller schoolbook pile. The Court: the tap was lawfully installed.",
+    "props": [
+     {
+      "t": "moneybag",
+      "x": -0.15,
+      "z": 0.15,
+      "text": "DEBT SERVICE"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "EDUCATION"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "GUINGONA"
+     },
+     {
+      "t": "arrow",
+      "x": 0.1,
+      "z": 0.25,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "AUTOMATIC APPROPRIATION"
+     }
+    ]
+   }
+  },
+  "philconsa-v-enriquez-1994": {
+   "src": "midterm",
+   "doctrine": "Legislators may identify projects under the Countrywide Development Fund; the Executive still implements them. Members of Congress have standing to challenge acts that impair their powers. Conditions in a GAA must be germane to an item, and the President may veto an inappropriate provision separately, but not a provision that is truly a condition of an item without vetoing the item itself.",
+   "facts": "The 1994 General Appropriations Act let legislators propose projects under their CDF allocations and contained special provisions on debt service, AFP modernization and other items. President Ramos vetoed some provisions and imposed conditions on others. Senators and PHILCONSA challenged both the CDF and the vetoes.",
+   "issue": "Is the CDF valid, and were the President’s vetoes and conditions valid?",
+   "ruling": "The CDF is valid. The petitions were largely dismissed, but the veto of the special provision on debt service was annulled (Quiason, J., Aug. 19, 1994).",
+   "mnemonic": {
+    "hook": "Lawmakers point at projects on a map like kids at a toy store, but the President holds the cart. He snips some strings off the budget with veto scissors, though one cut is too deep.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.15,
+      "open": true,
+      "text": "GAA 1994"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "CDF"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "FVR"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "ITEM VETO"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "IDENTIFY ≠ IMPLEMENT"
+     }
+    ]
+   }
+  },
+  "lamp-v-secretary-of-budget-2012": {
+   "src": "midterm",
+   "doctrine": "The PDAF in the 2004 GAA was not unconstitutional on its face. Absent proof that legislators actually took part in implementing projects (rather than merely identifying them), the presumption of regularity prevails.",
+   "facts": "The Lawyers Against Monopoly and Poverty (LAMP) challenged the ₱8.3-billion Priority Development Assistance Fund in the 2004 GAA, arguing it allowed legislators to spend public funds directly, in violation of the separation of powers.",
+   "issue": "Is the PDAF in the 2004 GAA unconstitutional?",
+   "ruling": "No. Petition dismissed for lack of proof of actual misuse (Mendoza, J., 2012).",
+   "mnemonic": {
+    "hook": "LAMP shines a lamp on the pork barrel but finds only a lawmaker pointing at a project, not his hands in the cash. No proof, no conviction of the fund.",
+    "props": [
+     {
+      "t": "spotlight",
+      "x": -0.3,
+      "z": 0.15,
+      "s": 0.7
+     },
+     {
+      "t": "chest",
+      "x": 0.15,
+      "z": 0.05,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.15,
+      "z": 0.3,
+      "s": 0.5,
+      "text": "PDAF 2004"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO PROOF OF MISUSE"
+     }
+    ]
+   }
+  },
+  "belgica-v-executive-secretary-2013": {
+   "src": "midterm",
+   "doctrine": "The Pork Barrel System is unconstitutional. Post-enactment congressional participation in identifying, releasing or realigning funds violates the separation of powers and is a form of legislative veto; lump-sum PDAF allocations deny the President a proper item veto and are undue delegation; and the system undermines public accountability and local autonomy.",
+   "facts": "After the ₱10-billion pork barrel scam involving Janet Lim-Napoles, petitioners challenged the 2013 PDAF, the Malampaya Fund (P.D. 910) and the Presidential Social Fund (P.D. 1869).",
+   "issue": "Are the PDAF and the presidential pork barrel provisions constitutional?",
+   "ruling": "The 2013 PDAF and all similar provisions allowing post-enactment legislator intervention are unconstitutional; the phrases allowing the Malampaya and Presidential Social Funds to be used for “other priorities” are also void (Perlas-Bernabe, J., Nov. 19, 2013).",
+   "mnemonic": {
+    "hook": "A giant piggy bank labelled PORK is smashed with the Constitution’s gavel. Lawmakers’ fingers are pulled out of the budget after it passed.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": 0,
+      "z": 0.05,
+      "s": 1.2,
+      "text": "PDAF"
+     },
+     {
+      "t": "gavel",
+      "x": 0.3,
+      "z": 0.2
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "POST-ENACTMENT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "NAPOLES",
+      "hair": "#111"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PORK = VOID"
+     }
+    ]
+   }
+  },
+  "belgica-v-executive-secretary-2019": {
+   "src": "midterm",
+   "doctrine": "Lump-sum appropriations are not unconstitutional per se. They are valid if the lump sum funds multiple programs or projects classified under a single, discernible purpose, so that the President can still exercise the item veto.",
+   "facts": "After Belgica (2013) abolished the PDAF, Greco Belgica challenged lump-sum discretionary funds in the 2014 GAA, claiming they were pork in disguise.",
+   "issue": "Are the lump-sum appropriations in the 2014 GAA unconstitutional?",
+   "ruling": "No. Petition dismissed for lack of merit (2019).",
+   "mnemonic": {
+    "hook": "One big money bag sits on the table, but it has a single label, FLOOD CONTROL. The President can still veto it as one item, so it passes.",
+    "props": [
+     {
+      "t": "moneybag",
+      "x": 0,
+      "z": 0.1,
+      "s": 1.1,
+      "text": "ONE PURPOSE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "BELGICA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president"
+     },
+     {
+      "t": "check",
+      "x": 0.25,
+      "z": 0.25,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "LUMP SUM ≠ PORK"
+     }
+    ]
+   }
+  },
+  "araullo-v-aquino-iii-2014": {
+   "src": "midterm",
+   "doctrine": "The President may augment items only with actual savings, only within his own branch, and only for existing items in the GAA (Art. VI, §25(5)). Under the Disbursement Acceleration Program (DAP), withdrawing unobligated allotments before year-end and declaring them “savings,” cross-border transfers to other branches, and funding projects with no appropriation were unconstitutional. The operative fact doctrine protects projects already implemented.",
+   "facts": "In 2011–2013, the Aquino administration’s DAP pooled unreleased appropriations and unobligated allotments, declared them savings, and used them for other projects, including some in other branches. Maria Carolina Araullo and others challenged it.",
+   "issue": "Are the DAP and its related issuances constitutional?",
+   "ruling": "No, as to those acts. The DAP was partly unconstitutional; the operative fact doctrine applies to what was already done (Bersamin, J., July 1, 2014).",
+   "mnemonic": {
+    "hook": "Budget Secretary Abad scoops coins from other departments’ jars, calls them “savings,” and pours them into a new DAP pot, even across the street to Congress. The Court slaps a STOP sign on the pot.",
+    "props": [
+     {
+      "t": "coins",
+      "x": -0.3,
+      "z": 0.15,
+      "n": 5
+     },
+     {
+      "t": "coins",
+      "x": 0.3,
+      "z": 0.15,
+      "n": 3
+     },
+     {
+      "t": "chest",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.3,
+      "s": 0.5,
+      "text": "DAP"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "PNOY"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.4,
+      "s": 0.5,
+      "text": "NOT REAL SAVINGS"
+     }
+    ]
+   }
+  },
+  "macalintal-v-comelec-2023": {
+   "src": "midterm",
+   "doctrine": "Congress has plenary power over election matters, including the power to postpone elections, and doing so does not encroach on COMELEC. But a postponement that arbitrarily infringes the right of suffrage, without a legitimate reason, violates substantive due process.",
+   "facts": "R.A. 11935 (2022) postponed the December 5, 2022 Barangay and SK Elections to October 2023 and let incumbents hold over. The funds for the elections were realigned. Atty. Romulo Macalintal challenged the law.",
+   "issue": "Is R.A. 11935, postponing the BSKE, constitutional?",
+   "ruling": "No. R.A. 11935 is unconstitutional, but under the operative fact doctrine the October 30, 2023 BSKE proceeded as scheduled (June 27, 2023).",
+   "mnemonic": {
+    "hook": "Congress pushes the barangay election calendar back with a broom just to sweep its budget elsewhere. The Court: you may move the date, but not for no good reason.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": 0,
+      "z": 0.1,
+      "text": "BSKE DEC 2022 → OCT 2023"
+     },
+     {
+      "t": "ballot",
+      "x": 0.35,
+      "z": 0.15,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "lawyer",
+      "text": "MACALINTAL"
+     },
+     {
+      "t": "coins",
+      "x": -0.2,
+      "z": 0.25,
+      "n": 3
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "SUBSTANTIVE DUE PROCESS"
+     }
+    ]
+   }
+  },
+  "dela-cruz-v-ochoa-2018": {
+   "src": "midterm",
+   "doctrine": "Under performance-informed budgeting, an appropriation for a Major Final Output covering its naturally integrated components is a valid line item with a specific, vetoable purpose. Once the Court has ruled on the sufficiency of an appropriation, stare decisis binds later cases with substantially the same facts.",
+   "facts": "The LTO’s Motor Vehicle License Plate Standardization Program (₱3.85 billion) was funded under the 2014 GAA. After the Court in an earlier case (Jacomille v. Abaya) ruled the procurement and its appropriation valid, petitioners challenged it again, claiming there was no proper appropriation.",
+   "issue": "Was there a valid appropriation for the license plate program?",
+   "ruling": "Yes. The petition was dismissed under stare decisis (Jan. 23, 2018).",
+   "mnemonic": {
+    "hook": "A stack of new license plates sits on a GAA ledger. The judge points to an earlier ruling on the shelf: same facts, same answer.",
+    "props": [
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.15,
+      "s": 0.6,
+      "text": "ABC 1234"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "GAA 2014"
+     },
+     {
+      "t": "book",
+      "x": -0.3,
+      "z": 0.2,
+      "text": "JACOMILLE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "DELA CRUZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "STARE DECISIS"
+     }
+    ]
+   }
+  },
+  "pichay-jr-v-office-of-the-deputy-executive-secre-2012": {
+   "src": "midterm",
+   "doctrine": "The President has continuing authority under the Administrative Code (E.O. 292, §31) to reorganize the Office of the President, including abolishing offices and transferring functions, and even to modify and realign appropriations for that purpose.",
+   "facts": "President Aquino issued E.O. 13 (2010), abolishing the Presidential Anti-Graft Commission (PAGC) and transferring its functions to a new Investigative and Adjudicatory Division under the Office of the Deputy Executive Secretary for Legal Affairs. Prospero Pichay, Jr., then under investigation, challenged it as a usurpation of legislative power over appropriations.",
+   "issue": "Is E.O. 13 a valid exercise of the President’s power to reorganize?",
+   "ruling": "Yes. Petition dismissed (Perlas-Bernabe, J., July 24, 2012).",
+   "mnemonic": {
+    "hook": "The President rearranges the furniture in his own office, moving the PAGC desk into ODESLA’s room. Pichay protests, but it is the President’s house to reorganize.",
+    "props": [
+     {
+      "t": "desk",
+      "x": -0.15,
+      "z": 0.05,
+      "s": 0.7
+     },
+     {
+      "t": "arrow",
+      "x": 0.15,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "desk",
+      "x": 0.35,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "PNOY"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "civilian",
+      "text": "PICHAY",
+      "s": 0.75
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "REORGANIZE"
+     }
+    ]
+   }
+  },
+  "nazareth-v-villar-2013": {
+   "src": "midterm",
+   "doctrine": "No money may be paid out without an appropriation, and no law may authorize the transfer of appropriations; the President may only augment items from savings in his branch. A law granting benefits does not by itself authorize payment without a corresponding appropriation in the GAA.",
+   "facts": "R.A. 8439 (Magna Carta for Scientists) granted additional allowances, to be funded by the following year’s GAA. DOST Region IX paid the benefits in 1998 without a specific appropriation, relying on a later OP memorandum allowing payment from savings. COA disallowed the payments for later years.",
+   "issue": "Was the payment of Magna Carta benefits without a specific appropriation valid?",
+   "ruling": "No. COA’s disallowance was upheld (Bersamin, J., Jan. 29, 2013).",
+   "mnemonic": {
+    "hook": "DOST scientists hold a shiny Magna Carta benefits check, but the GAA wallet behind it is empty. Tita COA stamps it DISALLOWED.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "text": "MAGNA CARTA BENEFIT"
+     },
+     {
+      "t": "chest",
+      "x": 0.3,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "doctor",
+      "text": "SCIENTIST"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor"
+     },
+     {
+      "t": "stamp",
+      "x": 0.15,
+      "z": 0.3,
+      "text": "DISALLOWED"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO APPROPRIATION"
+     }
+    ]
+   }
+  },
+  "madera-v-coa-2020": {
+   "src": "midterm",
+   "doctrine": "Rules on the return of disallowed amounts: approving and certifying officers who acted in good faith, in the regular performance of their duties and with the diligence of a good father of a family are not civilly liable to return; those who acted in bad faith, with malice or gross negligence are solidarily liable. Recipients must return what they received unless they show it was genuinely given in consideration of services rendered, or other bona fide exceptions apply.",
+   "facts": "In 2013, the Municipality of Mondragon, Northern Samar, granted its officials and employees various allowances (economic crisis assistance and others) through ordinances. COA disallowed them, and the mayor and other officials were held liable to return the amounts.",
+   "issue": "Are the approving officers and recipients liable to return the disallowed allowances?",
+   "ruling": "The disallowance stands, but the Court laid down the Madera Rules on return; the approving officers who acted in good faith were excused (Caguioa, J., Sept. 8, 2020).",
+   "mnemonic": {
+    "hook": "Tita COA reads a rulebook with three columns: good-faith officers walk away, bad-faith officers pay together, and recipients hand back what they pocketed.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.15,
+      "open": true,
+      "text": "MADERA RULES"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "MAYOR MADERA"
+     },
+     {
+      "t": "coins",
+      "x": -0.2,
+      "z": 0.3,
+      "n": 4
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "GOOD FAITH = NO RETURN"
+     }
+    ]
+   }
+  },
+  "tolentino-v-secretary-of-finance-1994": {
+   "src": "midterm",
+   "doctrine": "Revenue bills must originate in the House, but it is the bill, not the law, that must originate there. The Senate may propose amendments, even a substitute, and may act on its own version before the House bill arrives. A bicameral conference committee may reconcile the versions and introduce germane amendments, and the enrolled bill is conclusive.",
+   "facts": "R.A. 7716, the Expanded VAT Law, came from House Bill No. 11197 and Senate Bill No. 1630, which the Senate passed as a substitute. The President certified the Senate bill as urgent, so it passed three readings on the same day. Tolentino and others challenged it as not originating in the House and as invalidly passed.",
+   "issue": "Was the EVAT law validly enacted?",
+   "ruling": "Yes. The petitions were dismissed (Mendoza, J., 1994).",
+   "mnemonic": {
+    "hook": "The EVAT train leaves the House station, gets a whole new Senate engine, and passes through a bicameral tunnel. It still counts as starting from the House.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0,
+      "z": 0.05,
+      "text": "EVAT (R.A. 7716)"
+     },
+     {
+      "t": "house",
+      "x": -0.35,
+      "z": -0.1,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "s": 0.45,
+      "text": "HOUSE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.3,
+      "s": 0.45,
+      "text": "URGENT ✓"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "BILL ORIGINATES, NOT LAW"
+     }
+    ]
+   }
+  },
+  "lung-center-v-quezon-city-2004": {
+   "src": "midterm",
+   "doctrine": "The Lung Center is a charitable institution, but the property-tax exemption under Art. VI, §28(3) covers only property actually, directly and exclusively used for charitable purposes. Portions leased to private entities are taxable.",
+   "facts": "Quezon City assessed real property tax on the Lung Center of the Philippines’ land and hospital, parts of which were leased to private parties for canteens, stores and doctors’ clinics. The Lung Center claimed full exemption as a charitable institution.",
+   "issue": "Is the Lung Center’s entire property exempt from real property tax?",
+   "ruling": "No. Only the portions actually, directly and exclusively used for charity are exempt; the leased portions are taxable (Callejo, J., June 29, 2004).",
+   "mnemonic": {
+    "hook": "A lung-shaped hospital is mostly tax-free, but the canteen and private clinics rented out at its front door get a property-tax bill.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "heart",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.3,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "CANTEEN FOR RENT"
+     },
+     {
+      "t": "stamp",
+      "x": 0.35,
+      "z": -0.2,
+      "text": "TAXED"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "doctor",
+      "text": "LUNG CENTER"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ACTUALLY, DIRECTLY, EXCLUSIVELY"
+     }
+    ]
+   }
+  },
+  "garcia-v-executive-secretary-1992": {
+   "src": "midterm",
+   "doctrine": "Congress may authorize the President, within specified limits, to fix tariff rates and duties (Art. VI, §28(2)). The Tariff and Customs Code validly delegates that power, and it may be used for revenue as well as protective purposes.",
+   "facts": "President Aquino issued E.O. 475 and 478, imposing an additional 9% duty on imported crude oil and a ₱0.95 per liter levy on imported petroleum products. Rep. Enrique Garcia argued that only Congress could impose such levies, which he claimed were revenue measures.",
+   "issue": "Was the President authorized to impose the additional duties?",
+   "ruling": "Yes. Petition dismissed (Feliciano, J., 1992).",
+   "mnemonic": {
+    "hook": "The President turns a dial on an oil barrel’s tariff meter. Congress built the dial into the Tariff Code, so he may turn it within the marked limits.",
+    "props": [
+     {
+      "t": "container",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.7,
+      "text": "CRUDE OIL",
+      "c": "#2c3e50"
+     },
+     {
+      "t": "thermometer",
+      "x": 0.35,
+      "z": 0.15,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "CORY",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "GARCIA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VI §28(2)"
+     }
+    ]
+   }
+  },
+  "john-hay-pac-v-lim-2003": {
+   "src": "midterm",
+   "doctrine": "Only Congress can grant tax exemptions, by a law passed by a majority of all its Members (Art. VI, §28(4)). The President may create a special economic zone, but a proclamation extending tax incentives to it without a law is void.",
+   "facts": "Proclamation No. 420 (1994) created the John Hay Special Economic Zone in Baguio and granted it the same tax incentives as the Subic SEZ under R.A. 7227. John Hay Peoples Alternative Coalition challenged the grant of tax exemptions.",
+   "issue": "May the President, by proclamation, grant tax exemptions to the John Hay SEZ?",
+   "ruling": "No. The tax-exemption provision of Proclamation No. 420 is void; the creation of the zone itself stands (Carpio-Morales, J., Oct. 24, 2003).",
+   "mnemonic": {
+    "hook": "The President hands a Baguio pine tree a golden TAX-FREE ribbon. The Court snips it: only Congress can tie that ribbon.",
+    "props": [
+     {
+      "t": "island",
+      "x": 0,
+      "z": 0,
+      "s": 0.7
+     },
+     {
+      "t": "medal",
+      "x": 0.05,
+      "z": 0.15,
+      "y": 0.3,
+      "text": "TAX-FREE"
+     },
+     {
+      "t": "cross",
+      "x": 0.05,
+      "z": 0.2,
+      "y": 0.55,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "FVR"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "CONGRESS ONLY"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PROC. 420"
+     }
+    ]
+   }
+  },
+  "pangilinan-v-cayetano-2021": {
+   "src": "claude",
+   "doctrine": "The President, as chief architect of foreign policy, may withdraw from treaties, but not unilaterally when the Senate’s concurrence was conditioned on its own consent to withdrawal, or when the treaty was entered into pursuant to, or is implemented by, a law. The withdrawal from the Rome Statute was consistent with existing law (R.A. 9851, which already penalizes the same crimes).",
+   "facts": "President Duterte announced the Philippines’ withdrawal from the Rome Statute of the ICC in March 2018, amid ICC preliminary examinations into drug-war killings. Senators led by Pangilinan argued that withdrawing from a treaty requires Senate concurrence.",
+   "issue": "Can the President unilaterally withdraw from a treaty concurred in by the Senate?",
+   "ruling": "The petitions were dismissed as moot, since the withdrawal took effect in March 2019, but the Court laid down guidelines on treaty withdrawal (Leonen, J., March 16, 2021).",
+   "mnemonic": {
+    "hook": "The President walks out of the ICC door with a resignation letter. The Senate tugs his sleeve, but the door already closed in 2019; next time, some doors need the Senate’s key.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.75,
+      "closed": true,
+      "text": "ICC"
+     },
+     {
+      "t": "person",
+      "x": -0.1,
+      "z": 0,
+      "role": "president",
+      "text": "DUTERTE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.1,
+      "role": "senator",
+      "text": "PANGILINAN"
+     },
+     {
+      "t": "envelope",
+      "x": 0.1,
+      "z": 0.25,
+      "text": "WITHDRAWAL"
+     },
+     {
+      "t": "calendar",
+      "x": 0.42,
+      "z": 0.25,
+      "text": "MAR 2019"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MOOT + GUIDELINES"
+     }
+    ]
+   }
+  }
+ }
+}
