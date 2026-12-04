@@ -1,0 +1,1264 @@
+{
+ "_about": "Part V-A Congress, batch B (salaries, privileges, disqualifications, electoral tribunals, CA, powers). Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "gonzaga.f1.r1": {
+   "provision": "Art. VI, §10: the salaries of Senators and Representatives are fixed by law. No increase in their compensation takes effect until after the expiration of the full term of all the Members of the Senate and the House who approved the increase."
+  },
+  "gonzaga.f2.r1": {
+   "provision": "Art. VI, §11: a Senator or Representative is privileged from arrest, for all offenses punishable by not more than six years’ imprisonment, while Congress is in session. The privilege does not cover graver offenses and does not let a detained Member attend sessions."
+  },
+  "gonzaga.f3.r1": {
+   "provision": "Art. VI, §11 (speech and debate clause): no Member may be questioned or held liable in any other place for any speech or debate in Congress or in any of its committees. It covers acts done in the performance of legislative functions (speeches, votes, bills, committee reports), not statements to the media or open letters outside those functions."
+  },
+  "gonzaga.f4.r1": {
+   "provision": "Art. VI, §13: a Member may not hold any other office or employment in the government, including GOCCs, during the term without forfeiting the seat (incompatible office), nor be appointed to any office created or whose emoluments were increased during the term (forbidden office). §14: a Member may not personally appear as counsel before any court, electoral tribunal, or quasi-judicial or administrative body; be financially interested in any government contract or franchise; or intervene in any government matter for pecuniary benefit."
+  },
+  "gonzaga.f5.r1": {
+   "provision": "Art. VI, §12: on assuming office, every Member must fully disclose his or her financial and business interests, and must notify the House of any potential conflict of interest arising from legislation he or she authors. §20: the records and books of accounts of Congress are preserved and open to the public; COA audits them and publishes the itemized expenditures of each Member annually."
+  },
+  "bellarmine.f1.r1": {
+   "provision": "Art. VI, §17: the Senate and the House each have an Electoral Tribunal, the sole judge of all contests relating to the election, returns and qualifications of their Members. Each has nine members: three Supreme Court Justices designated by the Chief Justice, and six Members chosen on the basis of proportional representation, with the senior Justice as chair. Its jurisdiction begins only when a candidate becomes a Member: valid proclamation, oath and assumption of office."
+  },
+  "berchmans.f1.r1": {
+   "provision": "Art. VI, §18: the Commission on Appointments is chaired ex officio by the Senate President, with 12 Senators and 12 Representatives elected on the basis of proportional representation of the parties. The chair votes only to break a tie. It acts on all appointments within 30 session days, by a majority of all its members. Appointments needing confirmation (Art. VII, §16): heads of executive departments, ambassadors, other public ministers and consuls, officers of the armed forces from colonel or naval captain, and others the Constitution names."
+  },
+  "henrysy.f1.r1": {
+   "provision": "Art. VI, §1: legislative power is vested in Congress, except to the extent reserved to the people by initiative and referendum. It is plenary: Congress may legislate on any subject not prohibited by the Constitution, including creating local governments and legislative districts. §5(3)–(4): each district must be contiguous, compact and adjacent; each city of at least 250,000 people and each province gets at least one representative; Congress reapportions within three years after each census."
+  },
+  "henrysy.f2.r1": {
+   "provision": "Substantive limits on legislation include the Bill of Rights; the rules on appropriations (Art. VI, §§25, 29); taxation that is uniform and equitable (§28); no public money for any religion (§29(2)); no law increasing the Supreme Court’s appellate jurisdiction without its advice and concurrence (§30); no titles of royalty or nobility (§31); and no irrepealable laws."
+  },
+  "henrysy.f2.r2": {
+   "provision": "Procedural limits: every bill embraces only one subject, expressed in its title (Art. VI, §26(1)); a bill passes three readings on separate days, with printed copies distributed three days before passage, unless the President certifies it as urgent (§26(2)); and it is presented to the President for approval or veto (§27). Once a law is enacted, Congress may not keep a role in implementing it, so a “legislative veto” over implementing rules is void (ABAKADA)."
+  }
+ },
+ "cases": {
+  "philconsa-v-mathay-1966": {
+   "src": "midterm",
+   "doctrine": "A salary increase for Members of Congress takes effect only after the terms of all the Members of both Houses who approved it have expired. Because Senators’ staggered terms run longer, the increase could not take effect for the House in 1966.",
+   "facts": "R.A. 4134 (1964) raised the salaries of the Senate President, Speaker, Senators and Representatives. PHILCONSA, as taxpayers, sought to stop the House from paying its Members the increased salaries before December 30, 1969, when the terms of the Senators who approved the increase would end.",
+   "issue": "When can the salary increase under R.A. 4134 take effect for the House?",
+   "ruling": "Only after December 30, 1969. The petition was granted, and taxpayers had standing (Reyes, J.B.L., J., 1966).",
+   "mnemonic": {
+    "hook": "A pay raise envelope sits in a time-locked safe. The House tries to open it in 1966, but the lock opens only when the last approving Senator’s term clock runs out.",
+    "props": [
+     {
+      "t": "chest",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.8
+     },
+     {
+      "t": "lock",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "calendar",
+      "x": 0.35,
+      "z": 0.15,
+      "text": "DEC 30, 1969"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "HOUSE"
+     },
+     {
+      "t": "bills",
+      "x": -0.25,
+      "z": 0.25,
+      "n": 3
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FULL TERM OF ALL"
+     }
+    ]
+   }
+  },
+  "ligot-v-mathay-1974": {
+   "src": "midterm",
+   "doctrine": "Retirement gratuity is compensation within the constitutional ban on salary increases before the approving Members’ terms expire. A Representative whose term ended in 1969 cannot have his retirement pay computed at the increased rate that took effect only for later Members.",
+   "facts": "Rep. Benjamin Ligot served three terms (1957–1969). R.A. 4134, passed in his second term, raised salaries to ₱32,000 but could take effect only for terms starting December 30, 1969. On retiring, Ligot asked that his gratuity be computed at ₱32,000 as if he had received the increase.",
+   "issue": "May Ligot’s retirement gratuity be computed at the increased salary rate?",
+   "ruling": "No. Petition dismissed (Teehankee, J., 1974).",
+   "mnemonic": {
+    "hook": "Ligot tries to sneak a forbidden pay raise out the back door disguised as a retirement cake. The guard recognizes it: still compensation.",
+    "props": [
+     {
+      "t": "cake",
+      "x": -0.05,
+      "z": 0.05,
+      "n": 2
+     },
+     {
+      "t": "bills",
+      "x": 0.3,
+      "z": 0.2,
+      "n": 3
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "LIGOT",
+      "hair": "#ddd"
+     },
+     {
+      "t": "gate",
+      "x": 0.3,
+      "z": -0.15,
+      "s": 0.7,
+      "closed": true,
+      "text": "BACK DOOR"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "RETIREMENT = COMPENSATION"
+     }
+    ]
+   }
+  },
+  "people-v-jalosjos-2000": {
+   "src": "midterm",
+   "doctrine": "Election to Congress does not exempt a validly detained person from the rules that apply to all prisoners. The privilege from arrest covers only offenses punishable by not more than six years. Being a Member of Congress is not a substantial distinction that justifies releasing him to attend sessions.",
+   "facts": "Rep. Romeo Jalosjos of Zamboanga del Norte was convicted by the Makati RTC of statutory rape and acts of lasciviousness and detained while his appeal was pending. He asked to be allowed to attend House sessions and committee meetings.",
+   "issue": "May a convicted Member of Congress be allowed to leave jail to perform legislative duties?",
+   "ruling": "No. His motion was denied (Ynares-Santiago, J., Feb. 3, 2000).",
+   "mnemonic": {
+    "hook": "Jalosjos tries to pass through prison bars wearing a congressman’s sash. The bars don’t care who you are.",
+    "props": [
+     {
+      "t": "bars",
+      "x": 0,
+      "z": 0,
+      "s": 0.9
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.05,
+      "role": "prisoner",
+      "text": "JALOSJOS",
+      "s": 0.75
+     },
+     {
+      "t": "chair",
+      "x": 0.4,
+      "z": -0.1,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "> 6 YRS: NO PRIVILEGE"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.3,
+      "s": 0.5,
+      "text": "EQUAL PROTECTION"
+     }
+    ]
+   }
+  },
+  "trillanes-iv-v-pimentel-sr-2008": {
+   "src": "midterm",
+   "doctrine": "A detention prisoner elected to the Senate cannot attend sessions or hold office there. The privilege from arrest does not cover offenses punishable by more than six years, and the voters’ choice cannot override the legal restraints on a detainee (Jalosjos applies even before conviction).",
+   "facts": "Navy officer Antonio Trillanes IV was detained and charged with coup d’état for the 2003 Oakwood mutiny. While in detention he was elected Senator in 2007 and asked the court to let him attend Senate sessions, set up an office and give media interviews.",
+   "issue": "Is a detained senator-elect entitled to attend Senate sessions and perform his duties?",
+   "ruling": "No. Petition dismissed (Carpio-Morales, J., June 27, 2008).",
+   "mnemonic": {
+    "hook": "Senator Trillanes, in an orange jumpsuit, waves from his cell at the Senate chair across the street. Voters picked him, but the cell key stays with the court.",
+    "props": [
+     {
+      "t": "bars",
+      "x": -0.15,
+      "z": 0,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0.05,
+      "role": "prisoner",
+      "text": "TRILLANES",
+      "s": 0.7
+     },
+     {
+      "t": "chair",
+      "x": 0.35,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "key",
+      "x": 0.3,
+      "z": 0.25
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": 0.2,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "COUP = NO PRIVILEGE"
+     }
+    ]
+   }
+  },
+  "jimenez-v-cabangbang-1966": {
+   "src": "midterm",
+   "doctrine": "The speech and debate clause covers only utterances made by Members in the performance of their official functions, such as speeches, debates, votes and committee work. An open letter to the President published during a recess is not privileged.",
+   "facts": "In 1958, during a recess, Rep. Bartolome Cabangbang, chair of the House Committee on National Defense, published an open letter to the President alleging a plot by certain officers to stage a coup, naming Col. Jimenez and others as possibly unwitting tools. They sued him for libel.",
+   "issue": "Is the open letter privileged, and is it libelous?",
+   "ruling": "It is not privileged, but it is not libelous as to the plaintiffs, who were described as possible unwitting tools. Dismissal affirmed (Concepcion, C.J., 1966).",
+   "mnemonic": {
+    "hook": "Cabangbang mails an open letter from the beach during recess. The immunity umbrella stays folded in Congress, but the letter turns out to be harmless anyway.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.2,
+      "text": "OPEN LETTER"
+     },
+     {
+      "t": "island",
+      "x": 0.3,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "CABANGBANG"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "soldier",
+      "text": "JIMENEZ",
+      "s": 0.75
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT LEGISLATIVE ACT"
+     }
+    ]
+   }
+  },
+  "trillanes-iv-v-castillo-marigomen-2018": {
+   "src": "midterm",
+   "doctrine": "Parliamentary immunity does not cover a Senator’s statements in media interviews, even during breaks in Senate hearings, because they are not part of legislative functions. Regular courts have jurisdiction over a damages suit for such statements.",
+   "facts": "During the 2014 Senate Blue Ribbon Subcommittee hearings on the “Hacienda Binay” estate, Senator Trillanes told reporters during breaks that businessman Antonio Tiu was a “dummy” of Vice-President Binay. Tiu sued for damages in the Quezon City RTC, and Trillanes moved to dismiss, invoking immunity.",
+   "issue": "Are Trillanes’s statements in media interviews covered by parliamentary immunity?",
+   "ruling": "No. The petition was dismissed; the RTC may hear the damages suit (2018).",
+   "mnemonic": {
+    "hook": "Trillanes steps out of the hearing room for a coffee break and talks into a reporter’s mic. The immunity bubble pops at the doorway.",
+    "props": [
+     {
+      "t": "mic",
+      "x": 0.05,
+      "z": 0.15
+     },
+     {
+      "t": "person",
+      "x": -0.4,
+      "z": -0.05,
+      "role": "senator",
+      "text": "TRILLANES"
+     },
+     {
+      "t": "bubble",
+      "x": -0.4,
+      "z": -0.05,
+      "r": 0.25
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "TIU"
+     },
+     {
+      "t": "house",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.4
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MEDIA ≠ SPEECH & DEBATE"
+     }
+    ]
+   }
+  },
+  "adaza-v-pacana-jr-1985": {
+   "src": "midterm",
+   "doctrine": "A Member of the legislature cannot hold any other government office during his tenure. By taking his oath as a Member of the Batasang Pambansa, a governor automatically vacated the governorship. An elective official who runs for another office is not deemed resigned unless the law says so.",
+   "facts": "Homobono Adaza was elected governor of Misamis Oriental in 1980, with Fernando Pacana as vice-governor. Both ran for the Batasang Pambansa in 1984; Adaza won and took his oath as Assemblyman. Pacana then took his oath as governor. Adaza argued he could keep both posts and that Pacana had resigned as vice-governor by running.",
+   "issue": "May Adaza hold the governorship while serving as Assemblyman, and is Pacana the rightful governor?",
+   "ruling": "No, and yes. Petition dismissed (Escolin, J., 1985).",
+   "mnemonic": {
+    "hook": "Adaza tries to sit on two chairs at once, governor and Assemblyman. The governor’s chair slides out from under him and Pacana sits down.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "chair",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "senator",
+      "text": "ADAZA",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.15,
+      "role": "civilian",
+      "text": "PACANA",
+      "s": 0.75
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ONE OFFICE ONLY"
+     }
+    ]
+   }
+  },
+  "puyat-v-de-guzman-1982": {
+   "src": "midterm",
+   "doctrine": "A legislator who is barred from appearing as counsel before an administrative body cannot evade the ban by buying a few shares and intervening as a stockholder. Such intervention is an indirect appearance as counsel.",
+   "facts": "In an SEC quo warranto case over the election of the directors of International Pipe Industries, Assemblyman Estanislao Fernandez, a lawyer, first appeared as counsel, then bought 10 shares worth ₱200 and moved to intervene as a stockholder. The SEC allowed it.",
+   "issue": "May the Assemblyman intervene in the SEC case as a stockholder?",
+   "ruling": "No. The SEC order allowing his intervention was set aside (Melencio-Herrera, J., 1982).",
+   "mnemonic": {
+    "hook": "Assemblyman Fernandez puts on a fake stockholder mustache and holds 10 tiny shares, but his lawyer’s briefcase gives him away at the SEC door.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.35,
+      "z": -0.05,
+      "role": "lawyer",
+      "text": "FERNANDEZ"
+     },
+     {
+      "t": "bills",
+      "x": 0,
+      "z": 0.2,
+      "n": 2
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": 0.4,
+      "s": 0.45,
+      "text": "10 SHARES"
+     },
+     {
+      "t": "gate",
+      "x": 0.35,
+      "z": -0.1,
+      "s": 0.7,
+      "closed": true,
+      "text": "SEC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "INDIRECT APPEARANCE"
+     }
+    ]
+   }
+  },
+  "pangilinan-v-cayetano-2018": {
+   "src": "midterm",
+   "doctrine": "A Member of Congress may not personally appear as counsel before any court (Art. VI, §14). A detained senator’s right to appear must also yield to the restrictions on her liberty that come with lawful detention.",
+   "facts": "Senators, including detained Senator Leila de Lima, challenged President Duterte’s withdrawal from the Rome Statute of the International Criminal Court. De Lima, detained on drug charges, asked to be allowed to appear personally and argue her own case at the oral arguments.",
+   "issue": "May Senator de Lima personally appear before the Court at the oral arguments?",
+   "ruling": "No. Her motion was denied (Notice, Aug. 7, 2018).",
+   "mnemonic": {
+    "hook": "De Lima waves from her cell holding a lawyer’s brief for the ICC case. Two locks stop her: detention and the no-counsel rule for legislators.",
+    "props": [
+     {
+      "t": "bars",
+      "x": -0.15,
+      "z": 0,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0.05,
+      "role": "senator",
+      "text": "DE LIMA",
+      "s": 0.7,
+      "c": "#8e44ad"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "ICC WITHDRAWAL"
+     },
+     {
+      "t": "lock",
+      "x": 0.3,
+      "z": -0.1,
+      "s": 0.6
+     },
+     {
+      "t": "lock",
+      "x": 0.1,
+      "z": -0.15,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VI §14"
+     }
+    ]
+   }
+  },
+  "liban-v-gordon-2009": {
+   "src": "midterm",
+   "doctrine": "The office of Chairman of the Philippine National Red Cross is not a government office or a GOCC position, so Senator Gordon did not forfeit his Senate seat by holding it. On reconsideration (2011), the Court held the PNRC is a sui generis auxiliary of the government, not a private corporation created by special law, and set aside its earlier ruling voiding parts of the PNRC Charter, since that issue was not the lis mota.",
+   "facts": "While a Senator, Richard Gordon was elected Chairman of the PNRC Board of Governors. Officers of the Quezon City Red Cross chapter sought to have him declared to have forfeited his Senate seat under Art. VI, §13.",
+   "issue": "Is the PNRC chairmanship an office in the government or a GOCC, so that Gordon forfeited his Senate seat?",
+   "ruling": "No forfeiture. In 2009 the Court also voided parts of the PNRC Charter, but in the January 18, 2011 Resolution it reversed that part.",
+   "mnemonic": {
+    "hook": "Senator Gordon wears a Red Cross vest over his barong. The forfeiture alarm stays silent: the Red Cross isn’t a government office.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": -0.05,
+      "role": "senator",
+      "text": "GORDON"
+     },
+     {
+      "t": "cross",
+      "x": -0.25,
+      "z": 0.15,
+      "y": 0.45,
+      "s": 0.5,
+      "c": "#c0392b"
+     },
+     {
+      "t": "chair",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "check",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.45,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PNRC: SUI GENERIS"
+     }
+    ]
+   }
+  },
+  "abbas-v-set-1988": {
+   "src": "midterm",
+   "doctrine": "The Constitution makes each Electoral Tribunal a body of three Justices and six legislators who share the duty of deciding contests. Its Senator-members cannot all be disqualified from a contest involving their own seats; the Tribunal must act as constituted.",
+   "facts": "Losing candidates filed an election contest before the SET against 22 LABAN senators-elect in the 1987 elections. They moved to disqualify the six Senator-members, all of whom were respondents, so that only the three Justices would decide. The SET denied the motion.",
+   "issue": "Can the Senator-members of the SET be disqualified en masse, leaving only the Justices to decide?",
+   "ruling": "No. Petition dismissed (Gancayco, J., 1988).",
+   "mnemonic": {
+    "hook": "Losing candidates try to kick all six senators out of the tribunal room, leaving three lonely Justices. The constitutional seating chart says nine chairs, all filled.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.3,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "chair",
+      "x": -0.1,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "chair",
+      "x": 0.1,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "chair",
+      "x": 0.3,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "judge"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.2,
+      "role": "senator",
+      "text": "SENATOR",
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "3 JUSTICES + 6 SENATORS"
+     }
+    ]
+   }
+  },
+  "bondoc-v-pineda-1991": {
+   "src": "midterm",
+   "doctrine": "An Electoral Tribunal member’s tenure may end only for valid causes: expiration of term, death or permanent disability, resignation from the party, formal affiliation with another party, or removal for another valid cause. Disloyalty to the party for a vote in the tribunal is not a valid ground; members must judge impartially.",
+   "facts": "In the 1987 contest between Pineda (LDP) and Bondoc (NP) for Pampanga’s 4th district, the HRET voted 5–4 for Bondoc, with LDP Rep. Juanito Camasura voting for Bondoc. The LDP expelled Camasura, and the House rescinded his HRET membership before the decision could be promulgated.",
+   "issue": "Can the House remove a member of the HRET for voting against his party’s candidate?",
+   "ruling": "No. Petition granted; Camasura’s removal was void and the HRET decision for Bondoc was to be promulgated (1991).",
+   "mnemonic": {
+    "hook": "Camasura votes his conscience, and his party yanks his HRET chair from under him. The Court shoves the chair back: tribunal votes aren’t party votes.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.75
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "senator",
+      "text": "CAMASURA",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "LDP"
+     },
+     {
+      "t": "ballot",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "BONDOC"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO REMOVAL FOR DISLOYALTY"
+     }
+    ]
+   }
+  },
+  "reyes-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "The HRET’s jurisdiction begins only when a candidate becomes a Member of the House, which requires a valid proclamation, a proper oath and assumption of office. Until then, COMELEC keeps jurisdiction over petitions to cancel the candidate’s COC.",
+   "facts": "Regina Ongsiako Reyes ran for Representative of Marinduque in 2013. Joseph Tan sought to cancel her COC for misrepresenting her citizenship and residence. COMELEC cancelled it, but she was proclaimed anyway and claimed that the HRET now had exclusive jurisdiction.",
+   "issue": "Did COMELEC lose jurisdiction to the HRET upon Reyes’s proclamation?",
+   "ruling": "No. She had not yet taken a proper oath or assumed office (terms begin June 30). Petition dismissed (Perez, J., June 25, 2013).",
+   "mnemonic": {
+    "hook": "Reyes runs for the House door waving her proclamation, but the HRET gate needs three keys: proclamation, oath and assumption. She has only one.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.8,
+      "closed": true,
+      "text": "HRET"
+     },
+     {
+      "t": "key",
+      "x": -0.1,
+      "z": 0.25
+     },
+     {
+      "t": "key",
+      "x": 0.05,
+      "z": 0.25,
+      "c": "#888"
+     },
+     {
+      "t": "key",
+      "x": 0.2,
+      "z": 0.25,
+      "c": "#888"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "REYES",
+      "c": "#c0392b"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PROCLAIM + OATH + ASSUME"
+     }
+    ]
+   }
+  },
+  "codilla-v-de-venecia-2002": {
+   "src": "midterm",
+   "doctrine": "Votes for a candidate not disqualified by final judgment on election day cannot be declared stray, and the second placer cannot be proclaimed. A proclamation made without due process is void. Administering the oath to the true winner is a ministerial duty of the Speaker.",
+   "facts": "Ormoc Mayor Eufrocino Codilla ran against incumbent Rep. Ma. Victoria Locsin for Leyte’s 4th district in 2001 and won. A disqualification case for vote buying was filed against him. Without proper notice or hearing, a COMELEC Division disqualified him, and Locsin was proclaimed. Codilla’s motion for reconsideration was pending when Locsin assumed office.",
+   "issue": "Was Locsin’s proclamation valid, and must the Speaker administer the oath to Codilla?",
+   "ruling": "Locsin’s proclamation is void. The Speaker must administer the oath to Codilla (Puno, J., Dec. 10, 2002).",
+   "mnemonic": {
+    "hook": "Codilla wins, but COMELEC crowns runner-up Locsin without hearing him. The Court knocks the crown off and orders the Speaker to swear in Codilla.",
+    "props": [
+     {
+      "t": "crown",
+      "x": 0.3,
+      "z": 0.15
+     },
+     {
+      "t": "cross",
+      "x": 0.3,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "CODILLA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "LOCSIN",
+      "c": "#8e44ad"
+     },
+     {
+      "t": "book",
+      "x": -0.15,
+      "z": 0.25,
+      "text": "OATH"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO 2ND PLACER"
+     }
+    ]
+   }
+  },
+  "velasco-v-speaker-2016": {
+   "src": "midterm",
+   "doctrine": "The HRET acquires jurisdiction only over bona fide Members. If a person’s COC and proclamation were nullified before she could validly assume office, the HRET has no jurisdiction, and the Speaker has a ministerial duty to administer the oath to the rightful winner.",
+   "facts": "COMELEC cancelled Regina Reyes’s COC for Marinduque, and the Supreme Court upheld it in Reyes v. COMELEC. COMELEC then proclaimed Lord Allan Jay Velasco, but Reyes continued to sit and the Speaker refused to swear Velasco in, citing pending HRET cases.",
+   "issue": "Can mandamus compel the Speaker to administer the oath to Velasco and register him as Member?",
+   "ruling": "Yes. Mandamus granted (2016).",
+   "mnemonic": {
+    "hook": "Velasco stands at the Speaker’s desk holding an oath book. The Court’s gavel points at the Speaker: swearing him in isn’t optional.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0.05,
+      "z": -0.05,
+      "s": 0.75
+     },
+     {
+      "t": "person",
+      "x": 0.05,
+      "z": 0.15,
+      "role": "senator",
+      "text": "SPEAKER",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.05,
+      "role": "senator",
+      "text": "VELASCO"
+     },
+     {
+      "t": "book",
+      "x": -0.2,
+      "z": 0.25,
+      "text": "OATH"
+     },
+     {
+      "t": "gavel",
+      "x": 0.35,
+      "z": 0.2
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MINISTERIAL DUTY"
+     }
+    ]
+   }
+  },
+  "reyes-v-hret-2018": {
+   "src": "midterm",
+   "doctrine": "The Electoral Tribunals are independent constitutional bodies whose mixed membership of Justices and legislators is meant to ensure impartiality. The HRET may adopt its own rules, and the Justices’ presence tones down the political character of its cases.",
+   "facts": "Regina Reyes, facing two quo warranto cases before the HRET, challenged several provisions of the HRET’s 2015 Revised Rules, arguing they were unconstitutional and prejudiced her pending cases.",
+   "issue": "Are the 2015 Revised Rules of the HRET unconstitutional?",
+   "ruling": "No. Petition dismissed (2018).",
+   "mnemonic": {
+    "hook": "Reyes tries to rewrite the HRET’s rulebook with a red pen. Three Justices and six Members hold the book shut: their rules, their tribunal.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.15,
+      "text": "HRET RULES 2015"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge"
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": -0.25,
+      "role": "senator",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": -0.3,
+      "role": "senator",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.1,
+      "role": "senator",
+      "text": "REYES",
+      "c": "#c0392b"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "INDEPENDENT TRIBUNAL"
+     }
+    ]
+   }
+  },
+  "pimentel-v-hret-2002": {
+   "src": "midterm",
+   "doctrine": "Direct recourse to the Court to compel the House to include party-list representatives in the HRET and the Commission on Appointments is premature. The House must first be asked, under the doctrine of primary jurisdiction; and party-list membership in those bodies depends on proportional representation.",
+   "facts": "Senator Aquilino Pimentel and party-list representatives sought to have the HRET and the CA reorganized to include party-list members, invoking Art. VI, §§17–18.",
+   "issue": "Should the Court order the HRET and the CA reconstituted to include party-list representatives?",
+   "ruling": "No. Petitions dismissed (Carpio, J., Nov. 29, 2002).",
+   "mnemonic": {
+    "hook": "Party-list reps knock on the Supreme Court’s door asking for HRET seats. The Court points them back down the hall: ask the House first.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.75,
+      "closed": true,
+      "text": "HOUSE FIRST"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "PIMENTEL"
+     },
+     {
+      "t": "person",
+      "x": -0.2,
+      "z": 0.25,
+      "role": "civilian",
+      "text": "PARTY-LIST",
+      "s": 0.75
+     },
+     {
+      "t": "arrow",
+      "x": 0.15,
+      "z": 0.25,
+      "y": 0.1,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PRIMARY JURISDICTION"
+     }
+    ]
+   }
+  },
+  "abayon-v-hret-2016": {
+   "src": "midterm",
+   "doctrine": "The HRET, as sole judge of contests over the election of House Members, may annul an election in precincts marred by fraud. But annulment requires clear proof that the irregularities made it impossible to determine the true will of the voters; annulling precincts without such proof is grave abuse of discretion.",
+   "facts": "Harlin Abayon beat Raul Daza by 52 votes for Northern Samar’s 1st district in 2013. Daza protested before the HRET, alleging terrorism in 25 precincts. The HRET annulled the results of five precincts and declared Daza the winner.",
+   "issue": "Does the HRET have power to annul elections, and did it gravely abuse its discretion here?",
+   "ruling": "The HRET has the power but gravely abused its discretion. Its decision was reversed and Abayon was declared winner (Mendoza, J., May 3, 2016).",
+   "mnemonic": {
+    "hook": "The HRET slices five precincts out of the vote pie, but the knife has no evidence on it. The Court puts the slices back: Abayon wins by 52.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "+52 VOTES"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "ABAYON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "DAZA"
+     },
+     {
+      "t": "stamp",
+      "x": -0.25,
+      "z": 0.25,
+      "text": "ANNUL?"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO PROOF = GRAVE ABUSE"
+     }
+    ]
+   }
+  },
+  "daza-v-singson-1989": {
+   "src": "midterm",
+   "doctrine": "The House may change its representation in the Commission on Appointments to reflect permanent changes in political alignment, such as the formation of a new party. Whether it complied with proportional representation is a legal, justiciable question.",
+   "facts": "In 1987 the House apportioned its 12 CA seats among the parties. Raul Daza sat for the Liberal Party. In 1988 many members joined the new Laban ng Demokratikong Pilipino (LDP), and the House reorganized its CA contingent, replacing Daza with LDP member Luis Singson.",
+   "issue": "Can the House replace Daza in the Commission on Appointments because of the realignment?",
+   "ruling": "Yes. Petition dismissed; Singson was validly elected (Cruz, J., 1989).",
+   "mnemonic": {
+    "hook": "When dozens of congressmen march to the new LDP party tent, the CA seat chart is redrawn. Daza’s chair slides to Singson.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0.1,
+      "z": -0.05,
+      "s": 0.75
+     },
+     {
+      "t": "person",
+      "x": 0.1,
+      "z": 0.15,
+      "role": "senator",
+      "text": "SINGSON",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "DAZA"
+     },
+     {
+      "t": "flag",
+      "x": 0.4,
+      "z": 0.2,
+      "kind": "x",
+      "text": "LDP"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PERMANENT REALIGNMENT"
+     }
+    ]
+   }
+  },
+  "coseteng-v-mitra-jr-1990": {
+   "src": "midterm",
+   "doctrine": "The House’s 12 seats in the Commission on Appointments must be apportioned strictly by proportional representation of the parties. A party with only one Member in the House is not entitled to a CA seat; the question is justiciable.",
+   "facts": "Anna Dominique Coseteng, the lone House member of KAIBA, sought a seat in the Commission on Appointments, arguing that the coalesced majority had filled 11 of 12 seats and that she was supported by nine members of the minority.",
+   "issue": "Is Coseteng entitled to a seat in the Commission on Appointments?",
+   "ruling": "No. KAIBA’s strength does not entitle it to a seat. Petition dismissed (Griño-Aquino, J., 1990).",
+   "mnemonic": {
+    "hook": "Coseteng carries a one-person party flag into the CA room, but the proportional pie chart doesn’t have a slice that thin.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0.15,
+      "z": 0.05,
+      "n": 12
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "COSETENG",
+      "c": "#e84393"
+     },
+     {
+      "t": "flag",
+      "x": -0.25,
+      "z": 0.25,
+      "kind": "x",
+      "text": "KAIBA (1)"
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "STRICTLY PROPORTIONAL"
+     }
+    ]
+   }
+  },
+  "drilon-v-de-venecia-2009": {
+   "src": "midterm",
+   "doctrine": "Each House has the sole function of reconstituting its contingent in the Commission on Appointments. Under the doctrine of primary jurisdiction, a party must first bring the matter to the House, and a petitioner must show direct injury to have standing.",
+   "facts": "Liberal Party members asked the Speaker for an LP seat in the CA. Separately, Senator Madrigal challenged the composition of the CA. Petitioners went to the Supreme Court without first exhausting remedies in the House.",
+   "issue": "Should the Court order the reconstitution of the House contingent in the CA?",
+   "ruling": "No. One petition was withdrawn and the other dismissed for lack of standing and prematurity (2009).",
+   "mnemonic": {
+    "hook": "Petitioners leap over the House’s doorstep straight to the Court. The Court sends them back: the House rearranges its own furniture.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "gate",
+      "x": -0.05,
+      "z": -0.1,
+      "s": 0.7,
+      "closed": true,
+      "text": "CA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.1,
+      "role": "senator",
+      "text": "DRILON"
+     },
+     {
+      "t": "arrow",
+      "x": 0.2,
+      "z": 0.25,
+      "y": 0.1,
+      "ry": 3.14,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ASK THE HOUSE FIRST"
+     }
+    ]
+   }
+  },
+  "guingona-v-gonzales-1992": {
+   "src": "midterm",
+   "doctrine": "Proportional representation in the Commission on Appointments is mandatory. Fractional seat shares cannot be rounded up by “borrowing” from another party; a party entitled to 7.5 seats cannot take 8, and a party with 0.5 cannot claim a full seat.",
+   "facts": "After the 1992 elections, the Senate’s 12 CA seats were computed by party: LDP 7.5, NPC 2.5, Lakas-NUCD 1.5, LP-PDP-Laban 0.5. The Senate elected 8 LDP senators (including Romulo) and gave Senator Tañada a seat for LP. Senator Guingona of Lakas challenged it.",
+   "issue": "Was the election of the 8th LDP senator and of Senator Tañada to the CA valid?",
+   "ruling": "No. The election of Senators Romulo and Tañada to the CA was declared void (Campos, J., 1992).",
+   "mnemonic": {
+    "hook": "The LDP slices 7½ pieces of CA pie and tries to steal the leftover half from another plate. The judge slaps its hand: fractions stay fractions.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 8
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "7.5 ≠ 8"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "GUINGONA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "ROMULO"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO ROUNDING UP"
+     }
+    ]
+   }
+  },
+  "sema-v-comelec-2008": {
+   "src": "midterm",
+   "doctrine": "Only Congress, a national body, can create or reapportion legislative districts. A regional assembly, created by Congress, cannot change the membership of Congress, so the ARMM Regional Assembly cannot create provinces that would carry their own legislative districts.",
+   "facts": "Under R.A. 9054, the ARMM Regional Assembly created the Province of Shariff Kabunsuan out of Maguindanao’s first district, excluding Cotabato City, which was not part of ARMM. COMELEC then treated Cotabato City as the lone component of the old district. Bai Sandra Sema, a candidate there, challenged the arrangement.",
+   "issue": "Can the ARMM Regional Assembly create a province, and with it a legislative district?",
+   "ruling": "No. §19, Art. VI of R.A. 9054 is unconstitutional insofar as it lets the Regional Assembly create provinces and cities; Shariff Kabunsuan is void (Carpio, J., July 16, 2008).",
+   "mnemonic": {
+    "hook": "The ARMM assembly tries to carve a new province out of Congress’s map with a toy knife. Only the national lawmakers hold the real map scissors.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.15,
+      "open": true,
+      "text": "DISTRICT MAP"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "CONGRESS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "ARMM ASSEMBLY"
+     },
+     {
+      "t": "cross",
+      "x": -0.2,
+      "z": 0.25,
+      "y": 0.25,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ONLY CONGRESS"
+     }
+    ]
+   }
+  },
+  "torralba-v-sibagat-1987": {
+   "src": "midterm",
+   "doctrine": "The power to create municipalities is essentially legislative and plenary. Congress (then the Batasang Pambansa) could create a municipality by law even before enacting the Local Government Code, since the Constitution’s requirement of criteria in the Code did not suspend that power.",
+   "facts": "B.P. 56 (1980) created the Municipality of Sibagat in Agusan del Sur. Taxpayers of Butuan City challenged it, arguing that under the 1973 Constitution no municipality could be created until the Local Government Code set the criteria; the Code was enacted only in 1983.",
+   "issue": "Is B.P. 56 void for having been enacted before the Local Government Code?",
+   "ruling": "No. B.P. 56 is valid. Petition dismissed (Melencio-Herrera, J., 1987).",
+   "mnemonic": {
+    "hook": "Congress plants a new town flag for Sibagat before the Local Government Code rulebook is printed. The flag stays up: Congress’s power doesn’t wait for the manual.",
+    "props": [
+     {
+      "t": "flag",
+      "x": 0.1,
+      "z": 0.1,
+      "kind": "x",
+      "text": "SIBAGAT"
+     },
+     {
+      "t": "house",
+      "x": -0.2,
+      "z": -0.05,
+      "s": 0.5
+     },
+     {
+      "t": "book",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "LGC (1983)"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.2,
+      "role": "civilian",
+      "text": "TORRALBA",
+      "s": 0.75
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PLENARY POWER"
+     }
+    ]
+   }
+  },
+  "abakada-guro-party-list-v-purisima-2008": {
+   "src": "midterm",
+   "doctrine": "Congress’s role in lawmaking ends once a law is enacted. A Joint Congressional Oversight Committee empowered to approve the implementing rules is an unconstitutional legislative veto. The rest of the Attrition Act, which rewards revenue collectors who exceed targets, is valid.",
+   "facts": "R.A. 9335 (Attrition Act of 2005) created a rewards and incentives fund for BIR and BOC personnel who exceed revenue targets, with sanctions for those who fall short. §12 created a Joint Congressional Oversight Committee to approve its IRR. ABAKADA, as taxpayers, challenged the law.",
+   "issue": "Is R.A. 9335, including the JCOC provision, constitutional?",
+   "ruling": "Partly granted: §12, creating the JCOC with power to approve the IRR, is unconstitutional; the rest stands (Corona, J., Aug. 14, 2008).",
+   "mnemonic": {
+    "hook": "Tax collectors chase a bonus carrot, which is fine. But a congressional committee keeps its hand on the IRR steering wheel after the law has left the garage: hand chopped off.",
+    "props": [
+     {
+      "t": "moneybag",
+      "x": -0.2,
+      "z": 0.15,
+      "text": "REWARD"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "BIR"
+     },
+     {
+      "t": "book",
+      "x": 0.25,
+      "z": 0.15,
+      "text": "IRR"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "JCOC"
+     },
+     {
+      "t": "cross",
+      "x": 0.3,
+      "z": 0.2,
+      "y": 0.3,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO LEGISLATIVE VETO"
+     }
+    ]
+   }
+  }
+ }
+}
