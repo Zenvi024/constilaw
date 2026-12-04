@@ -1,0 +1,1185 @@
+{
+ "_about": "Part V-C Judiciary, batch A (Faura Hall and SDC: composition, appointments, fiscal autonomy, jurisdiction, deliberations, decisions, PET). Source: doctrine lines from your DG reviewer where available (src reviewer); the rest are Claude summaries.",
+ "rooms": {
+  "faura.f1.r1": {
+   "provision": "Art. VIII, §1: judicial power is vested in one Supreme Court and in such lower courts as may be established by law. It includes the duty to settle actual controversies involving rights that are legally demandable and enforceable, and to determine whether any branch or instrumentality of the government committed grave abuse of discretion amounting to lack or excess of jurisdiction. §2: Congress may define, prescribe and apportion the jurisdiction of the various courts, but may not deprive the Supreme Court of its jurisdiction under §5. No law reorganizing the Judiciary shall undermine the security of tenure of its members."
+  },
+  "faura.f2.r1": {
+   "provision": "Art. VIII, §4(1): the Supreme Court is composed of a Chief Justice and 14 Associate Justices. It may sit en banc or in divisions of three, five or seven Members. Vacancies are filled within 90 days. §4(2): cases involving the constitutionality of a treaty, international or executive agreement, or law are heard en banc and decided by a majority of the Members who actually took part in the deliberations and voted. §4(3): cases heard by a division are decided by a majority of the Members who took part and voted, but not fewer than three. No doctrine or principle laid down by the Court en banc or in division may be modified or reversed except by the Court sitting en banc. §11: the Court en banc may discipline judges of lower courts or order their dismissal by a majority of those who took part and voted."
+  },
+  "faura.f3.r1": {
+   "provision": "Art. VIII, §7(1): a Member of the Supreme Court or of any lower collegiate court must be a natural-born citizen of the Philippines. A Supreme Court Member must be at least 40 years old and must have been, for 15 years or more, a judge of a lower court or engaged in the practice of law. §7(3): a Member of the Judiciary must be of proven competence, integrity, probity and independence. §9: Members of the Supreme Court and judges of lower courts are appointed by the President from a list of at least three nominees prepared by the Judicial and Bar Council for every vacancy, without need of confirmation. For lower courts, the President issues the appointment within 90 days from submission of the list."
+  },
+  "faura.f3.r2": {
+   "provision": "Art. VIII, §12: the Members of the Supreme Court and of other courts established by law shall not be designated to any agency performing quasi-judicial or administrative functions."
+  },
+  "faura.f3.r3": {
+   "provision": "Art. VIII, §10: the salary of the Chief Justice and of the Associate Justices of the Supreme Court, and of judges of lower courts, is fixed by law. During their continuance in office, their salary shall not be decreased. Taxing judges’ salaries like any other income is not a prohibited decrease (Nitafan v. CIR)."
+  },
+  "faura.f4.r1": {
+   "provision": "Art. VIII, §11: Members of the Supreme Court and judges of lower courts hold office during good behavior until they reach the age of 70 years or become incapacitated to discharge their duties. Members of the Supreme Court are removable by impeachment (Art. XI, §2); judges of lower courts may be dismissed by the Supreme Court en banc."
+  },
+  "sdc.f1.r1": {
+   "provision": "Art. VIII, §3: the Judiciary enjoys fiscal autonomy. Appropriations for the Judiciary may not be reduced by the legislature below the amount appropriated for the previous year and, after approval, shall be automatically and regularly released. Fiscal autonomy means the freedom to allocate and use its resources with the wisdom and dispatch its needs require, and to levy, assess and collect fees."
+  },
+  "sdc.f2.r1": {
+   "provision": "Art. VIII, §5(1)–(2): the Supreme Court has original jurisdiction over cases affecting ambassadors, other public ministers and consuls, and over petitions for certiorari, prohibition, mandamus, quo warranto and habeas corpus. It may review, revise, reverse, modify or affirm on appeal or certiorari final judgments and orders of lower courts in cases involving the constitutionality or validity of a treaty, law or regulation; the legality of a tax; the jurisdiction of a lower court; criminal cases where the penalty imposed is reclusion perpetua or higher; and cases where only an error or question of law is involved. Courts decide justiciable controversies, not contests of taste or merit."
+  },
+  "sdc.f2.r2": {
+   "provision": "Art. VIII, §13: the conclusions of the Supreme Court in any case submitted to it for decision en banc or in division shall be reached in consultation before the case is assigned to a Member for the writing of the opinion. A certification to this effect, signed by the Chief Justice, is attached to the record and served on the parties. Any Member who took no part, dissented or abstained must state the reason. The same requirement applies to lower collegiate courts. Court deliberations are confidential (judicial privilege)."
+  },
+  "sdc.f2.r3": {
+   "provision": "Art. VIII, §4(2)–(3): en banc cases are decided by a majority of the Members who actually took part in the deliberations and voted. Under the Rules of Court (Rule 56, §7), when the Court en banc is equally divided and no majority is reached after re-deliberation, an original action is dismissed and, in an appealed case, the judgment or order appealed from stands affirmed."
+  },
+  "sdc.f3.r1": {
+   "provision": "Art. VIII, §14: no decision shall be rendered by any court without expressing in it clearly and distinctly the facts and the law on which it is based. The rule lets the parties know why they won or lost, so they may appeal, and it assures that the judge reasoned out the decision. A memorandum decision that adopts the lower court’s findings by reference is allowed only if those findings are attached or readily available (Francisco v. Permskul)."
+  },
+  "sdc.f3.r2": {
+   "provision": "Art. VIII, §14, par. 2: no petition for review or motion for reconsideration of a decision of the court shall be refused due course or denied without stating the legal basis for it. A brief statement of the legal basis is enough; a full restatement of facts and law is not required."
+  },
+  "sdc.f3.r3": {
+   "provision": "Art. VIII, §15: cases must be decided within 24 months from submission for the Supreme Court; 12 months for lower collegiate courts (unless reduced by the Supreme Court); and three months for all other lower courts. A case is submitted when the last pleading, brief or memorandum required is filed. Once the period expires, the Chief Justice or presiding judge issues a certification stating why no decision was rendered. Despite the lapse, the court must still decide without further delay; judges who need more time may ask the Supreme Court for an extension."
+  },
+  "sdc.f4.r1": {
+   "provision": "Art. VII, §4, par. 7: the Supreme Court, sitting en banc, is the sole judge of all contests relating to the election, returns and qualifications of the President or Vice-President, and may promulgate its rules for the purpose. Sitting as such, it is the Presidential Electoral Tribunal (PET)."
+  }
+ },
+ "cases": {
+  "people-v-gacott-1995": {
+   "src": "reviewer",
+   "doctrine": "The first clause of Art. VIII, §11 grants disciplinary power over lower-court judges to the Court en banc, but it does not require every administrative case to be heard and decided en banc; that would be absurd given the Court’s caseload. Only cases involving the dismissal of judges must be decided en banc. Divisions may impose lesser penalties such as fines, reprimand or short suspension.",
+   "facts": "RTC Judge Eustaquio Gacott of Puerto Princesa dismissed an information for violation of the Anti-Dummy Law, on the mistaken belief that the Anti-Dummy Board had been abolished. On the prosecution’s petition, a division of the Supreme Court reversed him and fined him ₱10,000 for gross ignorance of the law. Gacott argued that only the Court en banc could discipline him.",
+   "issue": "Must the administrative penalty on Judge Gacott be imposed by the Court en banc?",
+   "ruling": "No. Only dismissal requires the en banc; a division may fine a judge. His motion was denied (Regalado, J., July 13, 1995).",
+   "mnemonic": {
+    "hook": "A judge waves a sign “ONLY THE WHOLE COURT CAN SCOLD ME!” A three-judge division hands him a small fine ticket anyway; only the big DISMISSED stamp needs all fifteen.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "GACOTT"
+     },
+     {
+      "t": "person",
+      "x": 0.2,
+      "z": -0.2,
+      "role": "judge",
+      "text": "DIV."
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "DIV."
+     },
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.2,
+      "text": "FINE ₱10,000"
+     },
+     {
+      "t": "stamp",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "DISMISSAL = EN BANC"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VIII §11"
+     }
+    ]
+   }
+  },
+  "kilosbayan-v-ermita-2007": {
+   "src": "reviewer",
+   "doctrine": "Only natural-born Filipinos may sit in the Supreme Court. The Court may pass on the qualifications of an appointee (not only the JBC), since the JBC is under its supervision. Citizenship must be proven in a judicial proceeding. Recognition of natural-born status by the Bureau of Immigration and the DOJ cannot amend a final trial-court record that shows one was naturalized.",
+   "facts": "President Arroyo appointed Sandiganbayan Justice Gregory Ong as Associate Justice of the Supreme Court in 2007. Kilosbayan pointed out that the official records, including his birth certificate and an earlier naturalization proceeding, showed him to be a naturalized, not natural-born, Filipino.",
+   "issue": "May Ong assume office as Associate Justice of the Supreme Court?",
+   "ruling": "No. He was enjoined from accepting the appointment until he proves his natural-born status in an appropriate court proceeding (2007).",
+   "mnemonic": {
+    "hook": "Ong arrives at the Supreme Court gate with a birth certificate that says “CHINESE.” The guard blocks him: bring a court ruling saying “natural-born” first.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.7,
+      "closed": true,
+      "text": "SC SEAT"
+     },
+     {
+      "t": "person",
+      "x": -0.1,
+      "z": 0.12,
+      "role": "judge",
+      "text": "G. ONG"
+     },
+     {
+      "t": "scroll",
+      "x": 0.25,
+      "z": 0.2,
+      "y": 0.25,
+      "text": "BIRTH CERT.",
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "KILOSBAYAN"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "GMA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NATURAL-BORN ONLY"
+     }
+    ]
+   }
+  },
+  "meralco-v-pasay-transportation-co-1932": {
+   "src": "reviewer",
+   "doctrine": "Members of the Supreme Court may not sit as a board of arbitrators. If the function is judicial, the law cannot confer it outside the Court’s jurisdiction, and the Court would end up reviewing its own Members’ decisions. If the function is administrative or quasi-judicial, it cannot be imposed on the Court, because judges perform only judicial functions under the separation of powers.",
+   "facts": "Act No. 1446, §11 provided that the Members of the Supreme Court, sitting as a board of arbitrators, would fix the terms on which other transportation companies could use Meralco’s bridge over the Pasig River and the compensation due to Meralco. Meralco asked the Justices to act as arbitrators against Pasay Transportation Co. and others.",
+   "issue": "May the Justices of the Supreme Court sit as a board of arbitrators under Act No. 1446?",
+   "ruling": "No. The Court declined to act; the provision is invalid (Malcolm, J., 1932).",
+   "mnemonic": {
+    "hook": "Meralco offers the Justices hard hats and a clipboard to referee a fight on the Pasig Bridge. The Justices hand them back: we judge cases, we don’t referee bridge traffic.",
+    "props": [
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": 0.1,
+      "s": 0.5,
+      "text": "PASIG BRIDGE"
+     },
+     {
+      "t": "hats",
+      "x": 0.05,
+      "z": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "truck",
+      "x": 0.2,
+      "z": 0.1,
+      "s": 0.6,
+      "text": "PASAY TRANS."
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MERALCO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "NOT ARBITERS"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO NON-JUDICIAL WORK"
+     }
+    ]
+   }
+  },
+  "garcia-v-macaraig-1971": {
+   "src": "claude",
+   "doctrine": "Judges should not perform executive or administrative work outside the Judiciary. A judge who works in the Department of Justice while waiting for his court to be organized blurs the separation of powers; his duty is to do judicial work or prepare for it, not to serve the Executive.",
+   "facts": "Judge Leo Macaraig was appointed to a newly created CFI branch in Laguna, which could not yet function for lack of a courtroom and staff. In the meantime, he worked in the Department of Justice and drew his salary as judge, certifying that he had no pending cases. Garcia filed an administrative complaint.",
+   "issue": "Was it proper for Judge Macaraig to work in the Department of Justice while his court was not yet functioning?",
+   "ruling": "No, it was improper, but he acted in good faith, so the complaint was dismissed with an admonition (Barredo, J., 1971). (Claude’s summary: verify the details.)",
+   "mnemonic": {
+    "hook": "A judge in a robe sits at a Department of Justice desk sharpening executive pencils, while his empty courtroom gathers dust. Wrong desk, Your Honor.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0.1,
+      "z": 0,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": 0.1,
+      "z": -0.15,
+      "role": "judge",
+      "text": "MACARAIG"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": 0.2,
+      "s": 0.45,
+      "text": "DOJ"
+     },
+     {
+      "t": "house",
+      "x": -0.3,
+      "z": 0.1,
+      "s": 0.35
+     },
+     {
+      "t": "cloud",
+      "x": -0.3,
+      "z": 0.1,
+      "y": 0.4,
+      "s": 0.35
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "GARCIA"
+     }
+    ]
+   }
+  },
+  "in-re-gonzalez-1988": {
+   "src": "claude",
+   "doctrine": "A Member of the Supreme Court, who must be a lawyer and is removable only by impeachment, cannot be charged with disbarment during his incumbency, nor with a criminal offense carrying removal as a penalty. Otherwise, the impeachment process would be circumvented. (This reading was later limited by Republic v. Sereno, which allowed quo warranto.)",
+   "facts": "Tanodbayan (Special Prosecutor) Raul Gonzalez forwarded to Justice Marcelo Fernan an anonymous letter-complaint from “concerned employees” seeking his disbarment. The Court treated the matter as an administrative case.",
+   "issue": "May an incumbent Supreme Court Justice be disbarred, or charged in a way that removes him, outside impeachment?",
+   "ruling": "No. The Court held that the proper remedy is impeachment, and required Gonzalez to explain his conduct (per curiam, 1988). (Claude’s summary: verify the details.)",
+   "mnemonic": {
+    "hook": "A disbarment complaint tries to slip under the Justice’s door. A sign says “IMPEACHMENT DOOR ONLY,” so the complaint is turned back.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.65,
+      "closed": true,
+      "text": "IMPEACHMENT ONLY"
+     },
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.2,
+      "text": "DISBARMENT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "FERNAN"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "GONZALEZ"
+     }
+    ]
+   }
+  },
+  "re-coa-opinion-on-computation-of-appraised-value-2012": {
+   "src": "reviewer",
+   "doctrine": "The Court’s use of its own formula to compute the appraised value of properties that retiring Justices may purchase is part of its discretionary authority under fiscal autonomy. COA’s interference violates both the Court’s fiscal autonomy and its independence. The privilege rewards long and faithful service, and the Chief Justice may determine the privileges and benefits of members of the Judiciary.",
+   "facts": "Retiring Justices were allowed to purchase the vehicles and other property assigned to them at an appraised value computed under the Court’s own guidelines. COA opined that the values were too low and should be computed under COA rules, and found underpayments.",
+   "issue": "May COA impose its own formula for appraising properties purchased by retiring Justices?",
+   "ruling": "No. COA’s opinion was set aside, and the Court’s guidelines prevail (2012).",
+   "mnemonic": {
+    "hook": "A retiring Justice buys his old car with a Court-made price tag. A COA auditor sneaks up with a different calculator, but the Judiciary’s piggy bank has its own lock.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6,
+      "text": "SC CAR"
+     },
+     {
+      "t": "sign",
+      "x": 0.15,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "SC FORMULA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor",
+      "text": "COA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "RETIREE"
+     },
+     {
+      "t": "lock",
+      "x": -0.2,
+      "z": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FISCAL AUTONOMY"
+     }
+    ]
+   }
+  },
+  "re-exemption-of-cooperatives-from-court-and-sher-2012": {
+   "src": "reviewer",
+   "doctrine": "The Supreme Court alone promulgates rules on pleading, practice and procedure, including legal fees; the Executive and Congress can no longer share in that power. Fiscal autonomy includes the power to levy, assess and collect fees. A statute exempting cooperatives from court and sheriff’s fees deprives the Court of income and is not allowed.",
+   "facts": "R.A. 6938, as amended by R.A. 9520 (the Philippine Cooperative Code), exempted cooperatives from paying legal fees in court. Cooperatives asked the Court to apply the exemption.",
+   "issue": "Are cooperatives exempt from paying court and sheriff’s fees under the Cooperative Code?",
+   "ruling": "No. The request was denied; the Court’s rules on legal fees prevail (2012).",
+   "mnemonic": {
+    "hook": "Cooperative farmers wave a statute coupon at the court cashier. The cashier points to the sign: only the Court prints coupons here.",
+    "props": [
+     {
+      "t": "coins",
+      "x": 0,
+      "z": 0.15,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0,
+      "s": 0.55,
+      "text": "CASHIER: LEGAL FEES"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CO-OP"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "envelope",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.2,
+      "text": "R.A. 9520"
+     }
+    ]
+   }
+  },
+  "felipe-v-leuterio-1952": {
+   "src": "reviewer",
+   "doctrine": "The Judiciary has no power to reverse the award of the judges of an oratorical contest. Courts do not interfere in literary contests, beauty contests and similar competitions; there is no legal right involved unless fraud or a wrong is shown. Even if it could be heard, the petition ignored the hierarchy of courts.",
+   "facts": "In an oratorical contest, the board of judges awarded first place to one contestant. Nestor Nosce, a third-place finisher, protested that one judge’s score sheet was miscounted, and the CFI judge (Leuterio) ordered the board to change the ranking. Felipe, the board’s chairman, challenged that order.",
+   "issue": "May a court reverse the decision of the board of judges of an oratorical contest?",
+   "ruling": "No. The CFI decision was reversed (Bengzon, J., 1952).",
+   "mnemonic": {
+    "hook": "A trophy on a podium, a teary orator asking a judge in a robe to recount the scores. The judge refuses: courts don’t referee speech contests.",
+    "props": [
+     {
+      "t": "trophy",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.7
+     },
+     {
+      "t": "mic",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "ORATOR"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "LEUTERIO"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO JUSTICIABLE RIGHT"
+     }
+    ]
+   }
+  },
+  "almora-v-dela-rosa-2018": {
+   "src": "reviewer",
+   "doctrine": "The Supreme Court may hear en banc a challenge to the constitutionality of the application or operation of the regulations implementing the drug war campaign. Inherent in that power, it may require the production of information and documents and decide which are relevant. A genuine review of the PNP and DILG circulars must begin with the police reports on the operations that resulted in deaths, consistent with the Court’s power to promulgate rules protecting constitutional rights.",
+   "facts": "Petitioners challenged PNP Command Memorandum Circular No. 16-2016 (Oplan Double Barrel/Tokhang) and a DILG memorandum circular. They alleged that thousands had been killed in police anti-drug operations. During oral arguments, the Court asked the Solicitor General to submit police reports and documents on the deaths.",
+   "issue": "May the Court compel the government to produce police records of drug-war operations?",
+   "ruling": "Yes. The OSG was ordered to submit the documents, and its claim of national-security privilege was rejected (resolution of April 3, 2018).",
+   "mnemonic": {
+    "hook": "A tower of police folders marked “TOKHANG” sits on the Court’s desk. The Solicitor General clutches it tight, but the judge’s magnifier wins.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05,
+      "y": 0.12
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05,
+      "y": 0.24,
+      "text": "POLICE REPORTS"
+     },
+     {
+      "t": "magnifier",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "police",
+      "text": "PNP"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "ALMORA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PRODUCE THE FILES"
+     }
+    ]
+   }
+  },
+  "prudential-bank-v-castro-1988": {
+   "src": "claude-low",
+   "doctrine": "The certification under Art. VIII, §13 attests that the Court’s conclusions were reached in consultation. In an administrative case decided by a per curiam resolution signed by all participating Members, the signatures themselves show that the case was deliberated upon; the absence of a separate certification does not void it. Court deliberations are confidential.",
+   "facts": "The Court dismissed Judge Jose Castro for gross misconduct in a case involving Prudential Bank. His counsel attacked the decision as void, claiming that it lacked the §13 certification and that it was not really deliberated upon.",
+   "issue": "Is the Court’s decision void for lack of a §13 certification?",
+   "ruling": "No. The motion was denied (1988). (Claude’s summary, low confidence: check the full text.)",
+   "mnemonic": {
+    "hook": "A lawyer waves a magnifier at the Court’s decision, hunting for a missing certification sticker, but it is already signed by every Justice in a row.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.25,
+      "text": "PER CURIAM",
+      "s": 0.6
+     },
+     {
+      "t": "magnifier",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CASTRO"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "COUNSEL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "§13 CERTIFICATION"
+     }
+    ]
+   }
+  },
+  "consing-v-court-of-appeals-1989": {
+   "src": "claude-low",
+   "doctrine": "The lack of a certification that a decision of a collegiate court was reached in consultation does not by itself invalidate the decision. The certification is a safeguard, not a jurisdictional requirement; the remedy for non-compliance is administrative.",
+   "facts": "Consing lost an appeal in the Court of Appeals and argued that the decision was void because it lacked the certification required by Art. VIII, §13.",
+   "issue": "Is a Court of Appeals decision void for lack of the §13 certification?",
+   "ruling": "No (1989). (Claude’s summary, low confidence: check the full text.)",
+   "mnemonic": {
+    "hook": "Consing points at a missing sticker on a CA decision. The Court shrugs: a missing sticker doesn’t make the decision vanish.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.25,
+      "text": "CA DECISION",
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.4,
+      "text": "NO STICKER?"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CONSING"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "check",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  "in-re-production-of-court-records-2012": {
+   "src": "reviewer",
+   "doctrine": "Court deliberations, whether on pending or decided cases, cannot be subpoenaed, under the separation of powers and comity; they are covered by judicial privilege. Under the Internal Rules of the Supreme Court, confidential matters include the results of the raffle of cases, actions taken in the Court’s session agenda, and deliberations in court sessions on pending cases. Court officials may testify only on matters that are public or administrative, not on deliberations.",
+   "facts": "During Chief Justice Corona’s impeachment trial, the House prosecutors asked the Senate impeachment court to subpoena Supreme Court records and officials, including the Clerk of Court and Justices, to testify about the Court’s handling of certain cases, such as the TRO in the Gloria Macapagal-Arroyo travel case.",
+   "issue": "May the impeachment court compel the production of Court records and testimony on the Court’s deliberations?",
+   "ruling": "No, as to deliberations and confidential records. The Court allowed only the production of documents that are public records (Feb. 14, 2012).",
+   "mnemonic": {
+    "hook": "A Senate subpoena knocks on the Court’s vault. Inside: CONFIDENTIAL deliberation files behind bars. Only the public bulletin board outside may be photocopied.",
+    "props": [
+     {
+      "t": "chest",
+      "x": 0,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "lock",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "envelope",
+      "x": -0.25,
+      "z": 0.2,
+      "y": 0.2,
+      "text": "SUBPOENA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "IMPEACHMENT CT."
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "JUDICIAL PRIVILEGE"
+     }
+    ]
+   }
+  },
+  "cruz-v-denr-2000": {
+   "src": "reviewer",
+   "doctrine": "When the Justices are equally divided (7–7) even after re-deliberation, the petition is dismissed under the Rules of Court (Rule 56, §7). The law challenged (IPRA) therefore stands, because the votes needed to declare it unconstitutional were not reached.",
+   "facts": "Isagani Cruz and Cesar Europa challenged the Indigenous Peoples’ Rights Act (R.A. 8371) and its rules, arguing that recognizing ancestral domains and lands violated the Regalian Doctrine.",
+   "issue": "Is IPRA unconstitutional?",
+   "ruling": "The Court was split 7–7, even after redeliberation, so the petition was dismissed (per curiam, Dec. 6, 2000).",
+   "mnemonic": {
+    "hook": "A balance scale with seven gavels on each pan, perfectly level. Nothing tips, so the IPRA flag keeps flying.",
+    "props": [
+     {
+      "t": "scales",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": -0.25,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "7 VOTES"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "7 VOTES"
+     },
+     {
+      "t": "flag",
+      "x": 0.35,
+      "z": -0.1,
+      "kind": "x",
+      "text": "IPRA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CRUZ"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "TIE = DISMISSED"
+     }
+    ]
+   }
+  },
+  "miguel-v-jct-group-inc-2005": {
+   "src": "claude-low",
+   "doctrine": "Every decision must state clearly and distinctly the facts and the law on which it is based. A judgment that merely states conclusions, without the facts or legal basis, denies the parties a fair chance to know why they lost and to appeal. It is void and must be redone.",
+   "facts": "Claude believes this was a labor case in which a lower tribunal ruled for one party without explaining the factual and legal basis, and the Supreme Court found the ruling deficient under Art. VIII, §14. Check the full text.",
+   "issue": "Did the decision comply with the requirement to state the facts and the law?",
+   "ruling": "Claude believes it did not (2005). Check the full text.",
+   "mnemonic": {
+    "hook": "A judge hands down a decision that is a blank page with just “YOU LOSE” scribbled on it. The losing party asks “why?” and nobody can answer.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.25,
+      "text": "YOU LOSE.",
+      "s": 0.6
+     },
+     {
+      "t": "bubble",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.5,
+      "r": 0.12
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MIGUEL"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "JCT GROUP"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FACTS + LAW?"
+     }
+    ]
+   }
+  },
+  "nunal-v-coa-1989": {
+   "src": "claude-low",
+   "doctrine": "The requirement to state the facts and the law clearly and distinctly applies to decisions of quasi-judicial bodies such as COA. A decision that disposes of a claim without explaining its basis falls short of due process.",
+   "facts": "Claude believes Nuñal’s claim against the government was denied by COA without an adequate statement of the facts and the law, and Nuñal challenged the denial before the Supreme Court. Check the full text.",
+   "issue": "Did COA’s decision comply with the requirement of stating its factual and legal basis?",
+   "ruling": "Check the full text (1989).",
+   "mnemonic": {
+    "hook": "A COA auditor stamps “DENIED” on Nuñal’s claim with an empty explanation bubble floating above.",
+    "props": [
+     {
+      "t": "stamp",
+      "x": 0,
+      "z": 0.1,
+      "text": "DENIED"
+     },
+     {
+      "t": "bubble",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.5,
+      "r": 0.12
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor",
+      "text": "COA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "NUÑAL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "WHY?"
+     }
+    ]
+   }
+  },
+  "people-v-bugarin-1997": {
+   "src": "claude-low",
+   "doctrine": "A decision of conviction must state clearly and distinctly the facts and the law on which it is based, especially in criminal cases, where life and liberty are at stake. Where the trial court’s decision fails to do so, the appellate court must examine the record itself (or remand), rather than simply rely on the conclusions.",
+   "facts": "Bugarin was convicted by the trial court. Claude believes the appeal raised the trial court’s failure to state the facts and law adequately. Check the full text.",
+   "issue": "Did the trial court’s decision comply with Art. VIII, §14?",
+   "ruling": "Check the full text (1997).",
+   "mnemonic": {
+    "hook": "A trial judge reads a one-line verdict to Bugarin in a cell. The Supreme Court leans in with a magnifier: where’s the rest of the story?",
+    "props": [
+     {
+      "t": "bars",
+      "x": 0,
+      "z": 0,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "prisoner",
+      "text": "BUGARIN"
+     },
+     {
+      "t": "magnifier",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "STATE FACTS + LAW"
+     }
+    ]
+   }
+  },
+  "hernandez-v-court-of-appeals-1993": {
+   "src": "claude-low",
+   "doctrine": "A decision of an appellate court may adopt the findings of the lower court by reference, but the facts and the law relied on must still be clear from the decision. (Claude’s summary, low confidence: check the full text.)",
+   "facts": "Claude does not recall the facts of this case reliably. It is listed under Art. VIII, §14 (requirements as to decisions). Check the full text.",
+   "issue": "Did the decision comply with Art. VIII, §14?",
+   "ruling": "Check the full text (1993).",
+   "mnemonic": {
+    "hook": "Hernandez holds up a decision with a sticky note: “see lower court.” Is a sticky note enough?",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.25,
+      "text": "SEE RTC",
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "HERNANDEZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "CHECK FULL TEXT"
+     }
+    ]
+   }
+  },
+  "yao-v-court-of-appeals-2000": {
+   "src": "claude",
+   "doctrine": "A memorandum decision that merely affirms the lower court’s ruling without stating the facts and law, and without incorporating the lower court’s findings by reference in a way the parties can see, violates Art. VIII, §14 and is void. Memorandum decisions are valid only under the conditions of Francisco v. Permskul and should be used sparingly.",
+   "facts": "The RTC, on appeal, affirmed in a short decision the MeTC’s judgment against Yao, without stating the facts and law and without properly incorporating the MeTC’s findings. The CA upheld it.",
+   "issue": "Is the RTC’s memorandum decision valid?",
+   "ruling": "No. It is void, and the case was remanded to the RTC for a proper decision (2000). (Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "The RTC’s decision is a rubber stamp reading “AFFIRMED” and nothing else. The Supreme Court tosses the stamp back: write the real thing.",
+    "props": [
+     {
+      "t": "stamp",
+      "x": 0,
+      "z": 0.1,
+      "text": "AFFIRMED."
+     },
+     {
+      "t": "cross",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.4,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "YAO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "RTC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FRANCISCO v. PERMSKUL"
+     }
+    ]
+   }
+  },
+  "tichangco-v-enriquez-2004": {
+   "src": "reviewer",
+   "doctrine": "When an appellate court denies due course to a petition for review, it need not restate the facts or the applicable law, because these are already laid out in the decision under review. A statement of the legal basis for denying due course is enough.",
+   "facts": "Petitioners’ petition for review was denied due course in a resolution that stated only the legal basis for the denial, without a full statement of facts and law. They argued that the resolution violated Art. VIII, §14. (Facts are Claude’s summary.)",
+   "issue": "Must a resolution denying due course to a petition for review contain a full statement of facts and law?",
+   "ruling": "No. A statement of the legal basis suffices (2004).",
+   "mnemonic": {
+    "hook": "A clerk stamps “DENIED DUE COURSE: NO REVERSIBLE ERROR” on a petition. That one line of legal basis is enough.",
+    "props": [
+     {
+      "t": "stamp",
+      "x": 0,
+      "z": 0.1,
+      "text": "LEGAL BASIS ✓"
+     },
+     {
+      "t": "scroll",
+      "x": -0.2,
+      "z": 0.15,
+      "y": 0.25,
+      "text": "PETITION",
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "TICHANGCO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VIII §14(2)"
+     }
+    ]
+   }
+  },
+  "martinez-v-court-of-appeals-2001": {
+   "src": "reviewer",
+   "doctrine": "A resolution denying a motion for reconsideration complies with the Constitution if it states that the court found no reason to change its ruling because the movant raised nothing new.",
+   "facts": "Martinez moved for reconsideration of a Court of Appeals decision. The CA denied the motion in a resolution stating that it found no reason to change its ruling, since no new matters were raised. Martinez claimed that the resolution lacked the legal basis required by Art. VIII, §14. (Facts are Claude’s summary.)",
+   "issue": "Is a resolution denying reconsideration because “nothing new was raised” sufficient?",
+   "ruling": "Yes. The requirement was fully complied with (2001).",
+   "mnemonic": {
+    "hook": "Martinez hands the CA a reheated leftover argument. The CA hands it back with a note: “Same dish, same answer.”",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.1,
+      "n": 1
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.45,
+      "text": "NOTHING NEW"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MARTINEZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MR DENIED: OK"
+     }
+    ]
+   }
+  },
+  "re-delays-in-the-sandiganbayan-2001": {
+   "src": "reviewer",
+   "doctrine": "The Sandiganbayan, as a special court, does not fall under Art. VIII, §15(1), which speaks only of the Supreme Court, lower collegiate courts and lower courts. It is a special court of the same level as the Court of Appeals, with the functions of a trial court. Under P.D. 1606 and its own rules, it must render judgment within three months from submission, and it must abide by its own rules.",
+   "facts": "A letter-complaint reported that many cases had remained undecided in the Sandiganbayan for long periods. The Court investigated the delays.",
+   "issue": "Which period governs the Sandiganbayan’s deciding of cases?",
+   "ruling": "The three-month period under P.D. 1606 and the Sandiganbayan’s rules. The Court directed it to comply (2001).",
+   "mnemonic": {
+    "hook": "A Sandiganbayan clock shows three months, not twelve. Piles of undecided cases topple over, and the Supreme Court taps the clock.",
+    "props": [
+     {
+      "t": "clock",
+      "x": -0.15,
+      "z": 0.05,
+      "s": 0.7
+     },
+     {
+      "t": "book",
+      "x": 0.2,
+      "z": 0.1
+     },
+     {
+      "t": "book",
+      "x": 0.2,
+      "z": 0.1,
+      "y": 0.12
+     },
+     {
+      "t": "book",
+      "x": 0.2,
+      "z": 0.1,
+      "y": 0.24,
+      "text": "UNDECIDED"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SB"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "3 MONTHS"
+     }
+    ]
+   }
+  },
+  "office-of-the-court-administrator-v-fuentes-iii-2013": {
+   "src": "reviewer",
+   "doctrine": "Trial judges must decide cases within 90 days from submission (Art. VIII, §15). A judge who, for good reason, cannot comply may ask the Supreme Court for an extension, which the Court may grant at its discretion. Failure to decide on time without an extension is gross inefficiency and warrants sanction.",
+   "facts": "A judicial audit of Judge Fuentes III’s court found many cases undecided beyond the 90-day period, without any request for extension.",
+   "issue": "Is Judge Fuentes administratively liable for failing to decide cases on time?",
+   "ruling": "Yes. He was found liable for gross inefficiency and penalized (2013).",
+   "mnemonic": {
+    "hook": "A judge naps under a tower of dusty case files while an hourglass showing 90 days runs out. An auditor taps him: you could have asked for more time.",
+    "props": [
+     {
+      "t": "hourglass",
+      "x": -0.25,
+      "z": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "book",
+      "x": 0.15,
+      "z": 0.05
+     },
+     {
+      "t": "book",
+      "x": 0.15,
+      "z": 0.05,
+      "y": 0.12
+     },
+     {
+      "t": "book",
+      "x": 0.15,
+      "z": 0.05,
+      "y": 0.24,
+      "text": "90 DAYS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "FUENTES"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor",
+      "text": "OCA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ASK FOR EXTENSION"
+     }
+    ]
+   }
+  },
+  "macalintal-v-presidential-electoral-tribunal-2011": {
+   "src": "reviewer",
+   "doctrine": "The PET is not an agency to which Members of the Court are designated; it is an institution independent of, but not separate from, the Supreme Court. Its power derives from the judicial power expressly granted by Art. VII, §4, par. 7. By the doctrine of necessary implication, the grant includes the means to carry it out, such as creating the PET and promulgating its rules, even without a statute. The Court sitting as PET does not violate Art. VIII, §12, because it performs judicial, not quasi-judicial, functions.",
+   "facts": "Atty. Romulo Macalintal questioned the constitutionality of the PET. He argued that it was created without legislation and that designating the Justices to it violated Art. VIII, §12’s ban on non-judicial work.",
+   "issue": "Is the Presidential Electoral Tribunal constitutional?",
+   "ruling": "Yes. The petition was dismissed (decision in 2010; MR resolved in 2011; check the dates).",
+   "mnemonic": {
+    "hook": "The Supreme Court Justices simply swap their name plates to “PET” at the same table. Same robes, same judicial power, new hat for presidential contests.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.2,
+      "s": 0.5,
+      "text": "SC = PET"
+     },
+     {
+      "t": "hats",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.3,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "PET"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "MACALINTAL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NECESSARY IMPLICATION"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1580 @@
+{
+ "_about": "Part V-C Judiciary, batch B (Jesuit Residence, Cervini, Eliazo: powers of the Supreme Court, Bar, lower courts, JBC). Source: doctrine lines from your DG reviewer where available (src reviewer); the rest are Claude summaries; one 2024 case is pending.",
+ "rooms": {
+  "jesuitres.f1.r1": {
+   "provision": "Art. VIII, §6: the Supreme Court has administrative supervision over all courts and their personnel. No other branch (the Ombudsman, the CSC, Congress) may discipline judges or court personnel for acts related to their official functions without first referring the matter to the Court. §11: the Court en banc may discipline judges of lower courts or order their dismissal."
+  },
+  "jesuitres.f2.r1": {
+   "provision": "Art. VIII, §5(3): the Supreme Court may assign judges of lower courts temporarily to other stations as public interest may require. Such a temporary assignment shall not exceed six months without the consent of the judge concerned."
+  },
+  "jesuitres.f2.r2": {
+   "provision": "Art. VIII, §5(4): the Supreme Court may order a change of venue or place of trial to avoid a miscarriage of justice. It has done so when the lives of the accused or of witnesses were threatened, or because of potential bias, but not for whimsical or flimsy reasons."
+  },
+  "jesuitres.f2.r3": {
+   "provision": "Art. VIII, §5(6): the Supreme Court appoints all officials and employees of the Judiciary in accordance with the Civil Service Law."
+  },
+  "jesuitres.f3.r1": {
+   "provision": "Art. VIII, §5(5): the Supreme Court promulgates rules concerning the protection and enforcement of constitutional rights. Under this power it adopted the Rules on the Writ of Amparo (2007), the Writ of Habeas Data (2008) and Procedure for Environmental Cases (2010: writ of kalikasan, continuing mandamus). Amparo is a remedy against actual or threatened extralegal killings and enforced disappearances, decided on substantial evidence; it is not a tool to recover custody or property."
+  },
+  "jesuitres.f4.r1": {
+   "provision": "Art. VIII, §5(5): the Supreme Court promulgates rules concerning pleading, practice and procedure in all courts. Such rules must provide a simplified and inexpensive procedure for the speedy disposition of cases, be uniform for all courts of the same grade, and not diminish, increase or modify substantive rights. Rules of procedure of special courts and quasi-judicial bodies remain effective unless disapproved by the Supreme Court. Under the 1987 Constitution, Congress no longer shares this power."
+  },
+  "jesuitres.f5.r1": {
+   "provision": "Art. VIII, §5(5): the Supreme Court has exclusive power over admission to the practice of law. Admission to the Bar is a privilege, not a right, burdened with conditions such as good moral character. The Court may discipline lawyers, including suspension and disbarment; disciplinary cases are sui generis, neither civil nor criminal."
+  },
+  "jesuitres.f5.r2": {
+   "provision": "Art. VIII, §5(5): the Supreme Court has power over the integrated bar. Integration of the Bar is the official unification of all Philippine lawyers in the Integrated Bar of the Philippines. Membership and the payment of reasonable dues are conditions for practicing law and remaining on the Roll of Attorneys. The IBP is strictly non-political."
+  },
+  "jesuitres.f5.r3": {
+   "provision": "Art. VIII, §5(5): the Supreme Court promulgates rules on legal assistance to the underprivileged. §16: within 30 days from the opening of each regular session of Congress, the Supreme Court submits to the President and Congress an annual report on the operations and activities of the Judiciary."
+  },
+  "cervini.f1.r1": {
+   "provision": "Art. VIII, §7(2): Congress prescribes the qualifications of judges of lower courts, but no person may be appointed judge unless a citizen of the Philippines and a member of the Bar. §11: lower court judges hold office during good behavior until age 70. §2: Congress may create, reorganize and abolish lower courts, but no reorganization shall undermine the security of tenure of judges. An abolition of courts made in good faith is not a removal (De La Llana v. Alba)."
+  },
+  "eliazo.f1.r1": {
+   "provision": "Art. VIII, §8: the Judicial and Bar Council is under the supervision of the Supreme Court. It is composed of the Chief Justice (ex officio chair), the Secretary of Justice, a representative of Congress (all ex officio), and four regular members appointed by the President with the consent of the Commission on Appointments: a representative of the IBP, a professor of law, a retired Member of the Supreme Court, and a representative of the private sector. Regular members serve four-year staggered terms. The JBC recommends appointees to the Judiciary; it may exercise other functions the Supreme Court assigns."
+  },
+  "eliazo.f2.r1": {
+   "provision": "Art. VIII, §3: appropriations for the Judiciary may not be reduced below the previous year’s, and once approved they are automatically and regularly released. The President cannot veto or impound items in a way that dictates how the Judiciary uses its funds (Bengzon v. Drilon)."
+  }
+ },
+ "cases": {
+  "civil-service-commission-v-andal-2009": {
+   "src": "claude",
+   "doctrine": "Under Art. VIII, §6, the Supreme Court has exclusive administrative supervision over all court personnel. The Civil Service Commission has no jurisdiction to discipline a court employee, even for an offense involving civil service eligibility; it must refer the matter to the Court.",
+   "facts": "Andal, an employee of the Sandiganbayan, was found by the CSC to have had another person take his civil service examination. The CSC charged and dismissed him.",
+   "issue": "Does the CSC have jurisdiction to discipline an employee of the Judiciary?",
+   "ruling": "No. The CSC’s decision was void for lack of jurisdiction; the matter belongs to the Supreme Court (2009). (Claude’s summary: verify the details.)",
+   "mnemonic": {
+    "hook": "A CSC officer reaches over the courthouse fence to grab a court employee by the collar. The Supreme Court’s fence says: OUR STAFF, OUR DISCIPLINE.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.65,
+      "closed": true,
+      "text": "SC SUPERVISION"
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "civilian",
+      "text": "ANDAL"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "auditor",
+      "text": "CSC"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VIII §6"
+     }
+    ]
+   }
+  },
+  "in-re-gadon-2023": {
+   "src": "claude",
+   "doctrine": "The Court may discipline lawyers motu proprio, including for conduct outside the courtroom and on social media. A lawyer who hurls profane, sexist and misogynistic insults at a journalist in a viral video violates the Code of Professional Responsibility and Accountability (courtesy, dignity, no abusive language) and may be disbarred.",
+   "facts": "Atty. Lorenzo “Larry” Gadon posted a viral video in which he cursed and hurled sexist insults at journalist Raissa Robles, who had criticized him. The Court took up the matter on its own initiative.",
+   "issue": "Should Atty. Gadon be disciplined for his statements in the video?",
+   "ruling": "Yes. He was disbarred (per curiam, June 27, 2023). (Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "Gadon screams into a megaphone at a journalist. The megaphone short-circuits, and his lawyer’s badge falls off his chest.",
+    "props": [
+     {
+      "t": "megaphone",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.6
+     },
+     {
+      "t": "medal",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.15,
+      "text": "ATTY."
+     },
+     {
+      "t": "cross",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.4,
+      "s": 0.4
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "GADON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "ROBLES"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "DISBARRED"
+     }
+    ]
+   }
+  },
+  "maceda-v-vasquez-1993": {
+   "src": "claude",
+   "doctrine": "The Ombudsman cannot investigate a judge for acts related to official functions, such as certifying that he had no pending cases, without first referring the complaint to the Supreme Court. Art. VIII, §6 gives the Court exclusive administrative supervision over all courts and personnel; allowing the Ombudsman to proceed would encroach on it.",
+   "facts": "RTC Judge Bonifacio Sanz Maceda was charged before the Ombudsman with falsification for certifying in his certificates of service that he had no cases pending beyond 90 days, when he did. Maceda argued that only the Supreme Court could investigate.",
+   "issue": "May the Ombudsman investigate a judge for falsifying certificates of service?",
+   "ruling": "No, not without first referring the matter to the Supreme Court. The Ombudsman was directed to refer the complaint to the Court (Nocon, J., April 26, 1993). (Facts and ponente are Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "The Ombudsman knocks on Judge Maceda’s chamber with a falsification complaint. A bouncer in a Supreme Court robe stops him: “Send it to us first.”",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.2,
+      "text": "FALSIFICATION"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "MACEDA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "OMBUDSMAN"
+     },
+     {
+      "t": "arrow",
+      "x": 0.2,
+      "z": 0.25,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "REFER TO SC FIRST"
+     }
+    ]
+   }
+  },
+  "in-re-demetria-2001": {
+   "src": "reviewer",
+   "doctrine": "A judge must refrain from influencing in any manner the outcome of litigation pending before another court or agency (Code of Judicial Conduct, Rule 2.04). The slightest interference cannot be tolerated; once a judge uses influence to derail a proceeding for one party’s benefit, public confidence in the Judiciary is eroded.",
+   "facts": "Court of Appeals Justice Demetrio Demetria interceded with a prosecutor on behalf of Yu Yuk Lai, an alleged drug queen, in a pending drug case.",
+   "issue": "Is Justice Demetria liable for interceding in a pending case?",
+   "ruling": "Yes. He was found guilty of violating the Code of Judicial Conduct and dismissed from the service (per curiam, 2001).",
+   "mnemonic": {
+    "hook": "A judge whispers through a tin-can phone to a prosecutor’s office, while a “drug queen” in a crown smiles. The Court cuts the string and removes his robe.",
+    "props": [
+     {
+      "t": "crown",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.3,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": -0.05,
+      "role": "civilian",
+      "text": "YU YUK LAI"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "DEMETRIA"
+     },
+     {
+      "t": "bubble",
+      "x": -0.15,
+      "z": 0.2,
+      "y": 0.5,
+      "r": 0.12
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "RULE 2.04"
+     }
+    ]
+   }
+  },
+  "re-conrado-m-vasquez-jr-2008": {
+   "src": "reviewer",
+   "doctrine": "The Supreme Court has the duty to determine the culpability or innocence of members of the Judiciary involved in a controversy over judicial decisions, and to discipline anyone whose conduct fails the canons of judicial ethics (integrity, independence, impartiality, competence and propriety). Penalties are calibrated to each Justice’s conduct.",
+   "facts": "The Court of Appeals was embroiled in the Meralco-GSIS case, with accusations of bribery and a fight over which Justice should chair the division. The Supreme Court investigated, starting from a letter of Presiding Justice Conrado Vasquez, Jr.",
+   "issue": "Which CA Justices are liable for the irregularities in the Meralco-GSIS case?",
+   "ruling": "Justice Roxas was dismissed, Justice Sabio suspended, Presiding Justice Vasquez and Justice Reyes reprimanded, and Justice Dimaraanan-Vidal admonished (2008).",
+   "mnemonic": {
+    "hook": "A row of CA Justices stands in a lineup, each holding a different-sized penalty card, from a big red DISMISSED to a small yellow ADMONISHED, while a Meralco lightbulb flickers above.",
+    "props": [
+     {
+      "t": "spotlight",
+      "x": 0,
+      "z": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "ROXAS: OUT"
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SABIO: SUSP."
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": -0.2,
+      "role": "judge",
+      "text": "VASQUEZ: REPR."
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "VIDAL: ADMON."
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MERALCO-GSIS"
+     }
+    ]
+   }
+  },
+  "in-re-undated-letter-of-mr-louis-c-biraogo-2009": {
+   "src": "reviewer",
+   "doctrine": "The Court may exercise administrative supervision even over retired personnel for their acts while in service. A Justice who leaked a draft decision is liable for grave misconduct even after retirement; the penalty may be a fine taken from retirement benefits, plus disqualification from public office.",
+   "facts": "A draft ponencia in the Limkaichong citizenship case was leaked before promulgation. Louis Biraogo wrote the Court about it. An investigating committee found that the leak came from Justice Ruben Reyes’s own office.",
+   "issue": "Is Justice Reyes, who had retired, liable for the leak?",
+   "ruling": "Yes. He was found guilty of grave misconduct, fined ₱500,000 to be taken from his retirement benefits, and perpetually disqualified from public office (2009). (Fine amount is Claude’s recollection: verify.)",
+   "mnemonic": {
+    "hook": "A secret draft decision flutters out of a Justice’s window like a paper airplane. Even after he retires to his rocking chair, the fine arrives by mail.",
+    "props": [
+     {
+      "t": "plane",
+      "x": -0.1,
+      "z": 0.1,
+      "y": 0.4,
+      "s": 0.5
+     },
+     {
+      "t": "chair",
+      "x": 0.2,
+      "z": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.2,
+      "z": -0.15,
+      "role": "judge",
+      "text": "J. REYES"
+     },
+     {
+      "t": "envelope",
+      "x": 0.35,
+      "z": 0.25,
+      "y": 0.2,
+      "text": "FINE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "BIRAOGO"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "LEAKED DRAFT"
+     }
+    ]
+   }
+  },
+  "people-v-pilotin-1975": {
+   "src": "claude-low",
+   "doctrine": "The Supreme Court may order a change of venue to avoid a miscarriage of justice, as when the lives of the accused would be in danger if trial were held in the original venue.",
+   "facts": "The accused in a criminal case asked that their trial be transferred, alleging threats to their lives in the province where the case was pending. (Facts are Claude’s summary: verify.)",
+   "issue": "Should the venue of trial be changed to protect the accused?",
+   "ruling": "Yes. The Court ordered a transfer of venue (1975).",
+   "mnemonic": {
+    "hook": "A courthouse in the province has a dark storm cloud over it; the Supreme Court lifts the whole trial onto a truck and drives it to a safer town.",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.25,
+      "z": 0,
+      "s": 0.4
+     },
+     {
+      "t": "cloud",
+      "x": -0.25,
+      "z": 0,
+      "y": 0.45,
+      "s": 0.4
+     },
+     {
+      "t": "truck",
+      "x": 0.15,
+      "z": 0.1,
+      "s": 0.6,
+      "text": "TRIAL"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "prisoner",
+      "text": "PILOTIN"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "THREAT TO ACCUSED"
+     }
+    ]
+   }
+  },
+  "mondiguing-v-abad-1975": {
+   "src": "reviewer",
+   "doctrine": "A change of venue in criminal cases should not be granted for whimsical or flimsy reasons. It is warranted only when there is a real threat to the life of the accused or witnesses or a real danger of a miscarriage of justice.",
+   "facts": "The accused, Mondiguing and others, sought a change of venue of their criminal trial, alleging danger to their lives in the place of trial. (Facts are Claude’s summary: verify.)",
+   "issue": "Should the change of venue be granted?",
+   "ruling": "Check the full text for the disposition (1975). The doctrine is the one in your reviewer.",
+   "mnemonic": {
+    "hook": "Mondiguing points at a tiny harmless lizard and demands a new courthouse. The Court says: show us a real crocodile first.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": 0,
+      "s": 0.4
+     },
+     {
+      "t": "arrow",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MONDIGUING"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "ABAD"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT FOR FLIMSY REASONS"
+     }
+    ]
+   }
+  },
+  "people-v-sola-1981": {
+   "src": "claude",
+   "doctrine": "A change of venue may be ordered to protect the lives of witnesses, when they are afraid to testify where the accused wields power, so that justice is not miscarried.",
+   "facts": "Pablo Sola, a mayor in Negros Occidental, and others were charged with murder. The prosecution witnesses feared for their lives if the trial proceeded in the province, where the accused held political power. (Facts are Claude’s summary: verify.)",
+   "issue": "Should the trial be moved to protect the witnesses?",
+   "ruling": "Yes. The Court ordered a change of venue (1981).",
+   "mnemonic": {
+    "hook": "Witnesses hide behind a sugarcane field from a mayor’s shadow. The Supreme Court moves the witness stand to a safer city.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": 0.05,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": -0.2,
+      "z": 0.2,
+      "role": "civilian",
+      "text": "WITNESS"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "MAYOR SOLA"
+     },
+     {
+      "t": "truck",
+      "x": 0.1,
+      "z": 0.15,
+      "s": 0.5,
+      "text": "NEW VENUE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "THREAT TO WITNESSES"
+     }
+    ]
+   }
+  },
+  "in-the-matter-of-the-writ-of-amparo-and-habeas-d-2011": {
+   "src": "claude",
+   "doctrine": "The writ of amparo determines responsibility and accountability for extralegal killings and enforced disappearances; it does not determine criminal guilt. Command responsibility may be used in amparo proceedings to identify those accountable, including the President as Commander-in-Chief. Presidential immunity from suit ends with the term. Substantial evidence must link the respondent to the violation.",
+   "facts": "Noriel Rodriguez, a community organizer, was abducted by soldiers in Cagayan, held and tortured, then released. He filed petitions for the writs of amparo and habeas data against military officers and President Arroyo.",
+   "issue": "Is Rodriguez entitled to the privilege of the writs of amparo and habeas data, and may the former President be held accountable?",
+   "ruling": "The privilege of the writs was granted against the military respondents. President Arroyo was dropped for lack of substantial evidence of her responsibility, though she was no longer immune (Sereno, J., Nov. 15, 2011). (Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "Rodriguez escapes from a dark van and holds up an umbrella labeled AMPARO. The chain of command climbs up a ladder, but the top rung (the President) has no evidence attached.",
+    "props": [
+     {
+      "t": "truck",
+      "x": -0.2,
+      "z": 0.05,
+      "s": 0.55,
+      "text": "VAN",
+      "c": "#111"
+     },
+     {
+      "t": "shield",
+      "x": 0.05,
+      "z": 0.2,
+      "s": 0.6,
+      "text": "AMPARO"
+     },
+     {
+      "t": "ladder",
+      "x": 0.3,
+      "z": 0,
+      "h": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "RODRIGUEZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "soldier",
+      "text": "MILITARY"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "COMMAND RESPONSIBILITY"
+     }
+    ]
+   }
+  },
+  "deduro-v-vinoya-2023": {
+   "src": "claude",
+   "doctrine": "Red-tagging, vilification, labeling and guilt by association, such as publicly branding someone a communist or terrorist, may constitute a threat to a person’s life, liberty and security. A writ of amparo may issue on that basis.",
+   "facts": "Siegfred Deduro, an activist and former party-list representative, alleged that Army officer Maj. Raymund Vinoya and others red-tagged him through posters and statements linking him to the CPP-NPA. The trial court dismissed his amparo petition.",
+   "issue": "Can red-tagging be a threat to life, liberty and security warranting the writ of amparo?",
+   "ruling": "Yes. The Court held that red-tagging can be such a threat and remanded the case for hearing (Leonen, J., May 2023). (Claude’s summary: verify the exact date and disposition.)",
+   "mnemonic": {
+    "hook": "A poster with a red target painted on Deduro’s face is nailed to a lamppost. The Court hands him an amparo umbrella against the red paint rain.",
+    "props": [
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6,
+      "text": "DEDURO = NPA?",
+      "bg": "#b91c1c",
+      "ink": "#fff"
+     },
+     {
+      "t": "shield",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.55,
+      "text": "AMPARO"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "DEDURO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "soldier",
+      "text": "VINOYA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "RED-TAGGING = THREAT"
+     }
+    ]
+   }
+  },
+  "bautista-v-dannug-salucon-2018": {
+   "src": "reviewer",
+   "doctrine": "The privilege of the writ of amparo may be granted on the totality of the evidence, including relevant circumstantial evidence. Given the evidentiary difficulties in these cases, the Court applies flexible standards; it need not wait for an actual killing or disappearance before acting on credible threats.",
+   "facts": "Atty. Maria Catherine Dannug-Salucon, a lawyer for suspected CPP-NPA members, was placed under surveillance by soldiers and police. Her paralegal was shot dead. She filed for the writs of amparo and habeas data.",
+   "issue": "Is Atty. Dannug-Salucon entitled to the privilege of the writ of amparo even though no killing or disappearance has happened to her?",
+   "ruling": "Yes. The privilege of the writ was granted (2018).",
+   "mnemonic": {
+    "hook": "A lawyer’s office window has binoculars pointing at it from across the street. A shield of AMPARO goes up, built from many small puzzle pieces of circumstantial evidence.",
+    "props": [
+     {
+      "t": "telescope",
+      "x": 0.3,
+      "z": 0.1,
+      "s": 0.6
+     },
+     {
+      "t": "shield",
+      "x": -0.05,
+      "z": 0.15,
+      "s": 0.6,
+      "text": "AMPARO"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "SALUCON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "soldier",
+      "text": "BAUTISTA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "TOTALITY OF EVIDENCE"
+     }
+    ]
+   }
+  },
+  "water-for-all-refund-movement-inc-v-mwss-2023": {
+   "src": "claude-low",
+   "doctrine": "The writ of kalikasan requires an actual or threatened violation of the constitutional right to a balanced and healthful ecology, caused by an unlawful act or omission, involving environmental damage of such magnitude as to prejudice the life, health or property of inhabitants in two or more cities or provinces. (Claude’s summary, low confidence: check the full text.)",
+   "facts": "Water for All Refund Movement, a consumer group, sued MWSS and the Metro Manila water concessionaires (Manila Water and Maynilad), raising their charges to consumers and the delayed sewerage and wastewater projects. Check the full text.",
+   "issue": "Is the group entitled to the remedy it sought against MWSS and the concessionaires?",
+   "ruling": "Check the full text (2023).",
+   "mnemonic": {
+    "hook": "A water faucet drips coins instead of water into a consumer’s bucket, while a sewer pipe nearby is still unbuilt.",
+    "props": [
+     {
+      "t": "coins",
+      "x": 0,
+      "z": 0.15,
+      "n": 4
+     },
+     {
+      "t": "container",
+      "x": 0.25,
+      "z": 0,
+      "s": 0.45,
+      "text": "MWSS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "WATER FOR ALL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "CHECK FULL TEXT"
+     }
+    ]
+   }
+  },
+  "infant-caram-v-segui-2014": {
+   "src": "reviewer",
+   "doctrine": "The writ of amparo provides a rapid remedy against enforced disappearances and extralegal killings. It is not a remedy for regaining parental authority or custody of a child; that requires an action for custody.",
+   "facts": "Christina Caram gave up her child, born out of wedlock, to the DSWD, which declared the child legally available for adoption and placed him with prospective adoptive parents. She later filed a petition for a writ of amparo to get the child back.",
+   "issue": "Is the writ of amparo the proper remedy to recover custody of a child?",
+   "ruling": "No. The petition was denied (Villarama, Jr., J., Aug. 5, 2014). (Ponente is Claude’s recollection: verify.)",
+   "mnemonic": {
+    "hook": "A mother holds an amparo umbrella over a baby crib, but the Court swaps it for a custody file: wrong tool for this job.",
+    "props": [
+     {
+      "t": "bed",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.45
+     },
+     {
+      "t": "shield",
+      "x": -0.2,
+      "z": 0.2,
+      "s": 0.5,
+      "text": "AMPARO?"
+     },
+     {
+      "t": "cross",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.4,
+      "s": 0.4
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CARAM"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "DSWD"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FILE FOR CUSTODY"
+     }
+    ]
+   }
+  },
+  "pimentel-v-legal-education-board-2019": {
+   "src": "reviewer",
+   "doctrine": "The Court’s exclusive power over admission to the practice of law does not extend to admission to the study of law. Legal education is within the State’s police power through the Executive, not a residual power of the Court. LEB’s power is limited to reasonable supervision and regulation, not control (Art. XIV, §4(1)). Some LEB issuances encroached on the Court’s power over the practice of law. The PhilSAT is not unconstitutional on that ground, but making it an exclusionary requirement for admission to law school violates the academic freedom of law schools.",
+   "facts": "R.A. 7662 (Legal Education Reform Act of 1993) created the Legal Education Board. The LEB required the Philippine Law School Admission Test (PhilSAT) as a condition for admission to law school, and issued orders on law school curricula and faculty qualifications. Petitioners challenged the law and the LEB’s issuances.",
+   "issue": "Is the LEB’s regulation of legal education, including the PhilSAT, constitutional?",
+   "ruling": "Partly. R.A. 7662 is valid, but the PhilSAT’s exclusionary use and several LEB issuances were declared unconstitutional (Reyes, J. Jr., J., Sept. 10, 2019).",
+   "mnemonic": {
+    "hook": "A turnstile labeled PHILSAT blocks the law school door. The Court allows the gate itself but removes the lock: schools choose their own students.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.6,
+      "text": "LAW SCHOOL"
+     },
+     {
+      "t": "lock",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.25,
+      "s": 0.45
+     },
+     {
+      "t": "cross",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.45,
+      "s": 0.4
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "PHILSAT"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "PIMENTEL"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "LEB"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ACADEMIC FREEDOM"
+     }
+    ]
+   }
+  },
+  "zaldivar-v-gonzales-1988": {
+   "src": "reviewer",
+   "doctrine": "The Court may discipline members of the Bar under its power to regulate admission to and the practice of law. Disciplinary proceedings are not criminal; they hold officers of the court to account. Discipline may be imposed whether or not the conduct is also contempt. Lawyers may criticize courts, but only within the bounds of fair criticism that preserves the integrity of the Judiciary.",
+   "facts": "While the Court was hearing Zaldivar’s petition against the Tanodbayan, Tanodbayan Raul Gonzalez gave media statements implying that the Court had been pressured or lobbied to issue a TRO in Zaldivar’s favor.",
+   "issue": "May Gonzalez be disciplined as a lawyer for his statements about the Court?",
+   "ruling": "Yes. He was suspended from the practice of law indefinitely (per curiam, Oct. 7, 1988). (Date is Claude’s recollection: verify.)",
+   "mnemonic": {
+    "hook": "The Tanodbayan shouts into a TV microphone that the Court was “bought.” The Court lifts away his lawyer’s badge until further notice.",
+    "props": [
+     {
+      "t": "mic",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.6
+     },
+     {
+      "t": "medal",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.15,
+      "text": "ATTY."
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "GONZALEZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FAIR CRITICISM ONLY"
+     }
+    ]
+   }
+  },
+  "aguirre-v-rana-2003": {
+   "src": "reviewer",
+   "doctrine": "Admission to the Bar is a privilege, not a right. The Court may withhold it, for example from one who lacks good moral character. A bar passer who practices law before taking the lawyer’s oath and signing the Roll of Attorneys engages in unauthorized practice and may be denied admission.",
+   "facts": "Edwin Rana passed the 2000 bar examinations. Before his oath-taking, he appeared as counsel for a candidate before a municipal board of election canvassers. Aguirre opposed his admission.",
+   "issue": "May Rana be admitted to the Bar despite practicing law before taking his oath?",
+   "ruling": "No. He was denied admission to the Bar (Carpio, J., June 10, 2003).",
+   "mnemonic": {
+    "hook": "Rana jumps the gun, arguing in court with a plastic toy badge before the oath ceremony. The Court snaps the real badge back into its box.",
+    "props": [
+     {
+      "t": "medal",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.2,
+      "text": "NOT YET"
+     },
+     {
+      "t": "chest",
+      "x": 0.25,
+      "z": 0.05,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "RANA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "AGUIRRE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PRIVILEGE, NOT RIGHT"
+     }
+    ]
+   }
+  },
+  "garrido-v-garrido-2010": {
+   "src": "claude",
+   "doctrine": "Good moral character is a continuing requirement for membership in the Bar. A lawyer who contracts a bigamous marriage, and a lawyer who knowingly helps him do so, commit gross immorality and may be disbarred.",
+   "facts": "Atty. Juan Garrido, already married, married Atty. Romana Valencia, who knew of his existing marriage and later bore his child. His first wife, Maelotisea Garrido, filed a disbarment complaint against both.",
+   "issue": "Should Attys. Garrido and Valencia be disbarred for gross immorality?",
+   "ruling": "Yes. Both were disbarred (per curiam, Feb. 2, 2010). (Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "A lawyer stands at the altar with two brides, and a second lawyer holds the rings. Both lawyer badges drop into the trash.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.1,
+      "n": 2
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "J. GARRIDO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "VALENCIA"
+     },
+     {
+      "t": "medal",
+      "x": -0.2,
+      "z": 0.25,
+      "y": 0.15,
+      "text": "ATTY."
+     },
+     {
+      "t": "medal",
+      "x": 0.2,
+      "z": 0.25,
+      "y": 0.15,
+      "text": "ATTY."
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "GROSS IMMORALITY"
+     }
+    ]
+   }
+  },
+  "in-re-ong-2014": {
+   "src": "reviewer",
+   "doctrine": "Judges must avoid impropriety and the appearance of impropriety in all their activities (New Code of Judicial Conduct, Canon 4, §1). Although the evidence did not prove corruption or bribery, a Justice’s association with a litigant during the pendency of and after the decision in her case is grossly improper and constitutes gross misconduct.",
+   "facts": "Sandiganbayan Justice Gregory Ong sat in the division that acquitted Janet Lim Napoles in the Kevlar helmet case. Photographs and testimony later showed that he had met with and visited Napoles during and after the case.",
+   "issue": "Is Justice Ong administratively liable for his association with Napoles?",
+   "ruling": "Yes. He was found guilty of gross misconduct, dishonesty and impropriety, and dismissed from the service (per curiam, Sept. 23, 2014).",
+   "mnemonic": {
+    "hook": "A Justice clinks glasses with a woman carrying a Kevlar helmet full of cash. No proof of bribery, but the Court still removes his robe for the photo.",
+    "props": [
+     {
+      "t": "shield",
+      "x": 0.2,
+      "z": 0.1,
+      "s": 0.45,
+      "text": "KEVLAR"
+     },
+     {
+      "t": "moneybag",
+      "x": 0.25,
+      "z": 0.25,
+      "s": 0.6,
+      "text": "₱"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "G. ONG"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "NAPOLES"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "APPEARANCE OF IMPROPRIETY"
+     }
+    ]
+   }
+  },
+  "zoleta-v-sandiganbayan-2015": {
+   "src": "reviewer",
+   "doctrine": "Although Justice Ong was removed from office, his acts as a Sandiganbayan Justice before removal remain valid, because he held office as a de facto officer.",
+   "facts": "Zoleta, convicted by a Sandiganbayan division that included Justice Gregory Ong, argued that the decision was void because Ong was not a natural-born citizen and was later dismissed. (Facts are Claude’s summary: verify.)",
+   "issue": "Is the Sandiganbayan decision void because Justice Ong took part in it?",
+   "ruling": "No. His acts as a de facto officer are valid (2015).",
+   "mnemonic": {
+    "hook": "Zoleta pulls a thread from Ong’s robe hoping the decision unravels, but it is stitched with de facto thread: it holds.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.25,
+      "text": "CONVICTION",
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "ONG (DE FACTO)"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "prisoner",
+      "text": "ZOLETA"
+     },
+     {
+      "t": "check",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "DE FACTO = VALID"
+     }
+    ]
+   }
+  },
+  "in-re-edillon-1978": {
+   "src": "reviewer",
+   "doctrine": "The Court may require all lawyers to be members of the Integrated Bar and to pay reasonable dues, which fund the improvement of the profession, whether or not a lawyer participates in IBP activities. The practice of law is subject to the State’s police power, exercised by the Court. Compulsory dues do not violate freedom of association.",
+   "facts": "Atty. Marcial Edillon refused to pay his IBP membership dues, arguing that compulsory membership and dues violated his constitutional rights to freedom of association and property.",
+   "issue": "May Edillon be disciplined for refusing to pay IBP dues?",
+   "ruling": "Yes. His name was ordered stricken from the Roll of Attorneys (Castro, C.J., Aug. 3, 1978). (He was later reinstated.)",
+   "mnemonic": {
+    "hook": "Edillon slams his wallet shut at the IBP dues booth. The Court erases his name from the big Roll of Attorneys with a giant eraser.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": 0,
+      "z": 0.1,
+      "text": "IBP DUES"
+     },
+     {
+      "t": "eraser",
+      "x": 0.25,
+      "z": 0.2,
+      "text": "ROLL"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "EDILLON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PAY YOUR DUES"
+     }
+    ]
+   }
+  },
+  "in-re-ibp-elections-1989": {
+   "src": "reviewer",
+   "doctrine": "The IBP By-Laws enshrine a “strictly non-political” Integrated Bar, so IBP elections must be decided on merit, not on campaigning or lobbying. Overspending, vote-buying and similar electioneering violate the rule and void the elections.",
+   "facts": "The 1989 IBP national elections were marred by reports of intense campaigning, lavish spending, free trips and other inducements by candidates and their supporters. The Court investigated.",
+   "issue": "Were the 1989 IBP elections valid?",
+   "ruling": "No. They were declared null and void, and the Court ordered a new election and amendments to the IBP By-Laws (per curiam, 1989).",
+   "mnemonic": {
+    "hook": "IBP candidates throw campaign confetti, cash and plane tickets at voters. The Court blows a whistle and voids the whole election.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0,
+      "z": 0.1,
+      "text": "IBP 1989"
+     },
+     {
+      "t": "bills",
+      "x": 0.25,
+      "z": 0.2,
+      "n": 3
+     },
+     {
+      "t": "plane",
+      "x": -0.25,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.4
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "CANDIDATE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NON-POLITICAL BAR"
+     }
+    ]
+   }
+  },
+  "re-nilo-divina-2024": {
+   "src": "pending",
+   "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (Re: Nilo A. Divina, 2024) and add your own digest.",
+   "mnemonic": {
+    "hook": "A law dean stands at a podium labeled DIVINA, holding a law-firm brochure. Fill in what the Court decided about him.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "DIVINA"
+     },
+     {
+      "t": "mic",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ADD DIGEST"
+     }
+    ]
+   }
+  },
+  "de-la-llana-v-alba-1982": {
+   "src": "reviewer",
+   "doctrine": "Congress may reorganize the Judiciary and abolish lower courts. An abolition of courts made in good faith, out of a pressing need for reform, is not a removal of judges and does not violate their security of tenure. Leaving to the President the details of salaries and allowances is not undue delegation, since the law met the completeness and sufficient-standard tests. The principle survives Art. VIII, §2 of the 1987 Constitution: reorganization by itself need not impair security of tenure.",
+   "facts": "B.P. Blg. 129 (Judiciary Reorganization Act of 1980) abolished existing lower courts and created new ones. Judges not appointed to the new courts would be considered separated from the Judiciary. Judge De La Llana and others challenged it as violating security of tenure and as undue delegation to the President.",
+   "issue": "Is B.P. Blg. 129 constitutional?",
+   "ruling": "Yes. The petition was dismissed (Fernando, C.J., March 12, 1982).",
+   "mnemonic": {
+    "hook": "A wrecking ball knocks down an old courthouse and builds a shiny new one. The judges outside complain, but the Court says: tearing down the building isn’t firing you, it’s renovating.",
+    "props": [
+     {
+      "t": "crane",
+      "x": -0.2,
+      "z": 0,
+      "s": 0.55
+     },
+     {
+      "t": "house",
+      "x": 0.2,
+      "z": 0.05,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "B.P. 129"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "DE LA LLANA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ABOLITION ≠ REMOVAL"
+     }
+    ]
+   }
+  },
+  "ocampo-v-secretary-of-justice-1955": {
+   "src": "reviewer",
+   "doctrine": "Congress’s power to create courts below the Supreme Court implies the power to abolish them. An abolition of office in good faith, not for political or personal reasons, is not a removal, because removal implies that the office still exists after the ouster. The abolition need not wait for the end of the judge’s term.",
+   "facts": "R.A. 1186 abolished the positions of judges-at-large and cadastral judges. Judge Ocampo, a cadastral judge, claimed that the law violated his security of tenure. (Facts are Claude’s summary: verify.)",
+   "issue": "Does the abolition of the positions of judges-at-large and cadastral judges violate their security of tenure?",
+   "ruling": "No. The petition was dismissed (1955).",
+   "mnemonic": {
+    "hook": "A chair labeled JUDGE-AT-LARGE is simply carried out of the courtroom. Ocampo protests, but there is no seat left to be removed from.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "arrow",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "OCAMPO"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "R.A. 1186"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "GOOD-FAITH ABOLITION"
+     }
+    ]
+   }
+  },
+  "dulay-v-judicial-and-bar-council-2012": {
+   "src": "reviewer",
+   "doctrine": "The JBC may operate even without a Chief Justice, although a complete body is preferred; it can still recommend nominees. When the Chief Justice cannot act, the most senior Justice who is not an applicant for Chief Justice sits and presides (R.A. 296, §12). The President must appoint Members of the Supreme Court, Chief Justice or Associate Justice alike, from the JBC list.",
+   "facts": "After Chief Justice Corona was removed by impeachment in 2012, the JBC began screening applicants for Chief Justice, with Senior Associate Justice Carpio, himself an applicant, initially set to preside. Dulay questioned the JBC’s composition without a Chief Justice.",
+   "issue": "May the JBC proceed with nominations without a sitting Chief Justice?",
+   "ruling": "Yes. The JBC may proceed, with the most senior non-applicant Justice presiding (2012).",
+   "mnemonic": {
+    "hook": "The JBC table has an empty chief’s chair. The next most senior Justice who isn’t applying slides over, and the meeting goes on.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": 0.15,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": -0.15,
+      "role": "judge",
+      "text": "SENIOR J."
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "DULAY"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "JBC WITHOUT A CJ"
+     }
+    ]
+   }
+  },
+  "citizens-adaza-v-president-aquino-and-jbc-2012": {
+   "src": "reviewer",
+   "doctrine": "Pending petitions cannot delay the process of filling a vacancy in the Supreme Court; the President is constitutionally mandated to fill the vacancy within 90 days from the list. (Doctrine from your reviewer’s brief line; the rest is Claude’s summary.)",
+   "facts": "Citizens led by Adaza questioned the process of choosing a successor to Chief Justice Corona and asked the Court to stop it. (Facts are Claude’s summary: verify.)",
+   "issue": "Should the process of filling the Chief Justice vacancy be stopped pending the petitions?",
+   "ruling": "No (2012). Check the full text.",
+   "mnemonic": {
+    "hook": "A protester lies down in front of the JBC’s appointment conveyor belt. The belt rolls on: a 90-day timer is ticking.",
+    "props": [
+     {
+      "t": "hourglass",
+      "x": 0.25,
+      "z": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.4,
+      "text": "90 DAYS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "ADAZA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "PNOY"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO DELAY"
+     }
+    ]
+   }
+  },
+  "chavez-v-judicial-and-bar-council-2013": {
+   "src": "reviewer",
+   "doctrine": "Congress has only one seat and one vote in the JBC. The use of the singular “a representative of Congress” (verba legis) shows that the framers meant one representative. The Senate and House need not each be represented, since they do not act as separate bodies in the JBC. Seven members (three ex officio from the three branches, plus four regular members) prevent deadlock; two votes for Congress would upset equality among the branches.",
+   "facts": "Since 1994, Congress had sent two representatives to the JBC, one from the Senate and one from the House, each with a full vote. Former Solicitor General Francisco Chavez challenged the practice.",
+   "issue": "Is the practice of having two representatives of Congress in the JBC constitutional?",
+   "ruling": "No. The practice was declared unconstitutional, but only prospectively (Mendoza, J., July 17, 2012; MR denied April 16, 2013).",
+   "mnemonic": {
+    "hook": "Two congressmen try to squeeze onto one JBC chair labeled “A REPRESENTATIVE.” The letter “A” on the chair shows: only one fits.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.25,
+      "s": 0.4,
+      "text": "“A” REP"
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": -0.1,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": -0.1,
+      "role": "senator",
+      "text": "HOUSE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CHAVEZ"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "7 NOT 8"
+     }
+    ]
+   }
+  },
+  "umali-v-judicial-and-bar-council-2017": {
+   "src": "reviewer",
+   "doctrine": "Chavez v. JBC applies under stare decisis: Congress has only one seat in the JBC. The JBC cannot be faulted for complying with the Constitution and Chavez, and its six-month rotation between the Senate and House representatives is proper. Representing Congress in the JBC is not a primary legislative function, so each House need not be separately represented.",
+   "facts": "After Chavez, the Senate and the House alternated their representative in the JBC every six months. Rep. Reynaldo Umali, chair of the House Committee on Justice, challenged the rotation, asking that both Houses be given a full vote again.",
+   "issue": "Is the JBC’s rotation scheme for Congress’s representative valid?",
+   "ruling": "Yes. The petition was dismissed (2017).",
+   "mnemonic": {
+    "hook": "A revolving door at the JBC table lets one congressman in every six months. Umali bangs on the glass, but the door only spins one at a time.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": 0,
+      "s": 0.6,
+      "text": "ROTATION"
+     },
+     {
+      "t": "calendar",
+      "x": 0.25,
+      "z": 0.2,
+      "text": "6 MONTHS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "UMALI"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "STARE DECISIS"
+     }
+    ]
+   }
+  },
+  "jardeleza-v-judicial-and-bar-council-2014": {
+   "src": "reviewer",
+   "doctrine": "The Supreme Court has supervisory authority over the JBC (Art. VIII, §8), including seeing whether the JBC complies with its own rules. Invoking the unanimity rule against an applicant was improper because it was vague and unfair. Due process applies in JBC proceedings when objections to an application are raised: the applicant must be told the charges and given a chance to answer.",
+   "facts": "Solicitor General Francis Jardeleza applied for Associate Justice. Chief Justice Sereno objected to his integrity, citing his handling of an international arbitration case, and invoked the JBC’s unanimity rule to exclude him from the shortlist, without giving him a fair chance to respond.",
+   "issue": "Was Jardeleza denied due process when he was excluded from the shortlist?",
+   "ruling": "Yes. The Court ordered him included in the list, and President Aquino later appointed him (Mendoza, J., Aug. 19, 2014).",
+   "mnemonic": {
+    "hook": "The Chief Justice waves a single red “VETO” card to knock Jardeleza off a shortlist. The Court snatches the card: tell him why and let him answer first.",
+    "props": [
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.55,
+      "text": "UNANIMITY RULE",
+      "bg": "#b91c1c",
+      "ink": "#fff"
+     },
+     {
+      "t": "scroll",
+      "x": 0.25,
+      "z": 0.2,
+      "y": 0.25,
+      "text": "SHORTLIST",
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "JARDELEZA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SERENO"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "DUE PROCESS IN JBC"
+     }
+    ]
+   }
+  },
+  "villanueva-v-judicial-and-bar-council-2015": {
+   "src": "reviewer",
+   "doctrine": "The JBC may promulgate its own rules and criteria to carry out its mandate, since the Constitution prescribes no specific process. Its five-year service requirement for first-level judges applying to second-level courts does not violate equal protection: it rests on a reasonable classification to gauge proven competence. The policy is necessary and incidental to the JBC’s constitutional function, but it must be published.",
+   "facts": "Judge Ferdinand Villanueva, a presiding judge of an MCTC for less than five years, applied to the RTC. The JBC excluded him under its policy requiring at least five years of service as a first-level judge.",
+   "issue": "Is the JBC’s five-year requirement valid?",
+   "ruling": "Yes, it is valid, though the JBC was directed to comply with publication requirements (Reyes, J., April 7, 2015). (Ponente is Claude’s recollection: verify.)",
+   "mnemonic": {
+    "hook": "A young judge tries to climb from the first rung to the second on the judicial ladder. A sign on the rung says “5 YEARS FIRST.”",
+    "props": [
+     {
+      "t": "ladder",
+      "x": 0,
+      "z": 0,
+      "h": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": 0.2,
+      "s": 0.45,
+      "text": "5 YEARS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "VILLANUEVA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "JBC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "REASONABLE CLASSIFICATION"
+     }
+    ]
+   }
+  },
+  "aguinaldo-v-aquino-2016": {
+   "src": "reviewer",
+   "doctrine": "The JBC only recommends nominees; it cannot encroach on the President’s power to appoint. Clustering nominees into separate lists for each vacancy unduly restricts the President’s choice. The JBC must submit at least three nominees per vacancy, but for several vacancies of the same rank it may submit a single list. The power to appoint includes the power to set the appointees’ order of seniority by the order and date of appointments.",
+   "facts": "Six vacancies opened in the Sandiganbayan. The JBC submitted six separate shortlists (“clusters”), one per vacancy. President Aquino appointed six Justices, disregarding the clusters for some of them. The appointments were challenged.",
+   "issue": "Were the appointments valid despite disregarding the JBC’s clustering?",
+   "ruling": "Yes. The clustering was invalid, and the appointments were upheld (Leonardo-De Castro, J., Nov. 29, 2016; MR resolved 2017).",
+   "mnemonic": {
+    "hook": "The JBC hands the President six separate tiny menus, one per seat. The President combines them into one big menu and orders six dishes.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": -0.2,
+      "z": 0.25,
+      "s": 0.45,
+      "text": "LIST 1"
+     },
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.25,
+      "s": 0.45,
+      "text": "LIST 2"
+     },
+     {
+      "t": "scroll",
+      "x": 0.2,
+      "z": 0.25,
+      "s": 0.45,
+      "text": "LIST 3"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "PNOY"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "JBC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO CLUSTERING"
+     }
+    ]
+   }
+  }
+ }
+}
