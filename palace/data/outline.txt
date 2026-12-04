@@ -1,0 +1,542 @@
+# Consti 1 (Gatmaytan, 1st Sem 2026) finals memory palace outline.
+# Source: 00_CONSTI1 Syllabus (DanGat). Excluded per Sir: IV-A Territory, IV-B-1 Citizenship, Constitutional Commissions.
+#
+# D | district-id | District name | syllabus part
+# B | building-id | Topic (building)          (building-id must exist in js/campus.js)
+# F | Floor name
+# R | Room name                               (optional: cases directly under F get a room named after the floor)
+# C | Case name | citation | optional key     (key links the same case across several rooms)
+# READ | reading / statute shown on the room plaque
+# NOTE | short note shown on the room plaque
+
+D | prelim | Preliminary Readings & Basic Concepts | I
+B | gate2 | Basic Concepts
+F | Preliminary Readings
+R | Constitutions, Courts & Rights
+C | Obergefell v. Hodges | 576 U.S. 644 (2015)
+C | 303 Creative LLC v. Elenis | U.S. Supreme Court, June 30, 2023
+C | Dobbs v. Jackson Women's Health Organization | U.S. Supreme Court (2022)
+READ | Gatmaytan, The Philippines' Authoritarian Constitution, in Emergencies and Executions 281-312 (2023)
+
+D | interpret | Interpreting the Constitution | II
+B | oldrizal | Interpreting the Constitution
+F | Nature & Supremacy of the Constitution
+READ | Gatmaytan, P&S, Introduction and Chapter 1
+READ | Gatmaytan, LME, Chapters 2 to 3
+C | Manila Prince Hotel v. GSIS | 267 SCRA 408 (1997)
+C | Perfecto v. Meer | G.R. No. L-2314 (1950)
+C | Endencia v. David | 93 Phil. 696 (1953)
+C | Francisco v. House of Representatives | 415 SCRA 44 (2003)
+C | In Re Supreme Court Judicial Independence v. Judiciary Development Fund | UDK-15143 (Resolution), January 21, 2015
+F | Interpretation
+C | Nitafan v. Commissioner of Internal Revenue | 152 SCRA 284 (1987)
+C | Filoteo Jr. v. Sandiganbayan | 263 SCRA 222 (1996)
+C | J.M. Tuason & Co., Inc. v. Land Tenure Administration | 31 SCRA 413 (1970)
+F | Adoption and Amendment of the Constitution
+READ | Mendoza, Congress as a Constituent Assembly, 91 Phil. L.J. 236-240 (2018)
+READ | Gatmaytan, Changing Constitutions: Judicial Review and Redemption in the Philippines (2017)
+C | Santiago v. COMELEC | G.R. No. 127325, March 19, 1997
+C | Gonzales v. COMELEC | 21 SCRA 774 (1967)
+C | Tolentino v. COMELEC | 41 SCRA 702 (1971)
+C | Planas v. COMELEC | 49 SCRA 105 (1973) (main opinion)
+C | Javellana v. Executive Secretary | 50 SCRA 30 (1973) (Concepcion, Makasiar, Zaldivar opinions)
+C | Lambino v. COMELEC | 505 SCRA 160 (2006)
+
+D | jr | Judicial Review | III
+B | delacosta | A. Separation of Powers
+F | Separation of Powers
+C | In Re: Laureta and Maravilla | 148 SCRA 382 (1987)
+C | Demetria v. Alba | 148 SCRA 208 (1987)
+B | arete | B. Theory and Justification of Judicial Review
+F | Theory and Justification
+C | Angara v. Electoral Commission | 63 Phil. 139 (1936)
+B | matteoricci | C. Justiciable and Political Questions
+F | Justiciable and Political Questions
+C | Miranda v. Aguirre | G.R. No. 133064, September 16, 1999
+C | Torrecampo v. MWSS | G.R. No. 188296, May 30, 2011
+B | rizal | D. Requisites of Judicial Review
+F | The Requisites in General
+READ | Gatmaytan, P&S, Chapter 4
+C | KAPIT v. City of Manila | G.R. No. 261892, June 3, 2026
+C | White Light Corporation v. City of Manila | G.R. No. 122846, January 20, 2009
+F | 1. Actual Case or Controversy
+R | Prematurity
+C | PACU v. Secretary of Education | 97 Phil. 806 (1955)
+C | Montesclaros v. COMELEC | G.R. No. 152295, July 9, 2002
+C | Lozano v. Nograles | G.R. Nos. 187883 & 187910 (Resolution), June 16, 2009
+C | Philippine Constitution Association v. Philippine Government | G.R. No. 218406, November 29, 2016
+R | Mootness
+C | Atlas Fertilizer v. Secretary of DAR | G.R. No. 93100, June 19, 1997
+C | Lacson v. Perez | G.R. Nos. 147780, 147781, 147799 & 147810, May 10, 2001
+C | Sanlakas v. Executive Secretary | G.R. No. 159085, February 3, 2004
+F | 2. Proper Party
+R | Proper Party in General
+C | Joya v. PCGG | G.R. 96541, August 24, 1993
+C | CHR Employees Association v. CHR | G.R. 155336, November 25, 2004
+C | Automotive Industry Workers Alliance v. Romulo | G.R. 157509, January 18, 2005
+R | Citizen Standing
+C | Tanada v. Tuvera | 136 SCRA 27 (1985)
+C | Chavez v. PEA and Amari | G.R. 133250, July 9, 2002
+R | Associational Standing
+C | KMU Labor Center v. Garcia | G.R. 115381, December 23, 1994
+C | IBP v. Zamora | 338 SCRA 81 (2000)
+C | Executive Secretary v. Court of Appeals | 429 SCRA 781, May 25, 2004
+C | GMA Network, Inc. v. COMELEC | G.R. No. 205357, September 2, 2014
+R | Taxpayer's Standing
+C | Information Technology Foundation of the Philippines v. COMELEC | G.R. No. 159139, January 13, 2004
+R | Voter's Standing
+C | Tolentino v. COMELEC | G.R. No. 148334, January 21, 2004
+R | Legislative Standing
+C | Ople v. Torres | 293 SCRA 141 (1998)
+R | Governmental Standing
+C | People v. Vera | 65 Phil. 56 (1937)
+R | Standing for Future Generations and Fauna
+READ | Gatmaytan, The Illusion of Intergenerational Equity: Oposa v. Factoran as Pyrrhic Victory (2018)
+C | Resident Marine Mammals of the Protected Seascape Tanon Strait v. Secretary Reyes | G.R. No. 180771/181527, April 21, 2015
+F | 3. Earliest Opportunity
+C | Falcis III v. Civil Registrar General | G.R. No. 217910, September 3, 2019
+F | 4. Necessity of Deciding Constitutional Questions
+C | Arceta v. Mangrobang | G.R. No. 152895, June 15, 2004
+
+D | people | People & Government | IV
+B | faber | B-2. Suffrage
+F | Suffrage (Art. V, Secs. 1-2)
+READ | Art. V, Sections 1-2
+READ | R.A. No. 9189 (Overseas Absentee Voting Act), as amended by R.A. No. 10590
+C | Gallego v. Verra | 73 Phil. 453 (1941)
+C | Romualdez v. RTC | 226 SCRA 408 (1993)
+C | AKBAYAN v. COMELEC | 355 SCRA 318 (2001)
+C | Kabataan Party List v. COMELEC | G.R. No. 221318, December 16, 2015
+C | Palatino v. COMELEC | G.R. No. 189868, December 15, 2009
+C | Ceniza v. COMELEC | 95 SCRA 703 (1980)
+C | Macalintal v. COMELEC | 405 SCRA 614 (2003)
+B | xavier | C. Government
+F | Government of the Philippines, Defined
+C | U.S. v. Dorr | G.R. No. 1051 (1903)
+F | Governmental and Proprietary Functions
+C | Laurel v. Desierto | G.R. No. 145368, April 12, 2002
+F | De Facto and De Jure Government
+C | Co Kim Cham v. Valdez Tan Keh | 75 Phil. 113 (1945)
+F | Revolutionary Government
+C | Republic v. Sandiganbayan (Revolutionary Government) | G.R. No. 104768, July 21, 2003 | republic-sb-104768
+F | Parens Patriae
+C | SPARK (Samahan ng mga Progresibong Kabataan) v. Quezon City | G.R. No. 225442, August 8, 2017
+B | kostka | C. State Immunity & Inherent Powers
+F | Immunity from Suit
+READ | E.O. No. 292 (1987), Book I, Sections 10-11
+C | Philippine Agila Satellite Inc. v. Trinidad-Lichauco | G.R. No. 142362, May 3, 2006
+C | Minucher v. Court of Appeals | G.R. No. 142396, February 11, 2003
+C | GTZ v. Court of Appeals | G.R. No. 152318, April 16, 2009
+C | Vigilar v. Aquino | G.R. No. 180388, January 18, 2011
+C | Arigo v. Swift | G.R. No. 206510, September 16, 2014
+F | Money Claims
+C | Republic v. Fetalvero | G.R. No. 198008, February 4, 2019
+F | Inherent Powers of the State
+C | Rubi v. Provincial Board | 39 Phil. 660 (1919)
+C | Agustin v. Edu | 88 SCRA 195 (1979)
+C | Zabal v. Duterte | G.R. No. 238467, February 12, 2019
+C | Iloilo I Electric Cooperative, Inc. v. Executive Secretary | G.R. No. 264260, July 30, 2024
+
+D | congress | Congress | V-A
+B | beg | 1. Power, Composition, Qualification & Term
+F | a. Senate & b. House of Representatives
+R | Party-List Representation
+C | Atong Paglaum, Inc. v. COMELEC | G.R. No. 203766, April 2, 2013
+C | Abang Lingkod Party-List v. COMELEC | G.R. No. 206952, October 22, 2013
+C | Ang Ladlad LGBT Party v. COMELEC | G.R. No. 190582, April 8, 2010
+C | Lokin, Jr. v. COMELEC | G.R. No. 193808, June 26, 2012
+C | Lico v. COMELEC | G.R. No. 205505, September 29, 2015
+C | An Waray Party-List v. COMELEC | G.R. No. 268546, August 6, 2024
+C | Coalition of Associations of Senior Citizens v. COMELEC | G.R. No. 206844-45, July 23, 2013
+C | COCOFED v. COMELEC | G.R. No. 207026, August 6, 2013
+C | Duterte Youth v. COMELEC | G.R. No. 261123, August 24, 2024
+C | Araro v. COMELEC | G.R. No. 192803, December 10, 2013
+C | Aksyon Magsasaka-Partido Tinig ng Masa v. COMELEC | G.R. No. 207134, June 16, 2015
+C | Albano v. COMELEC | G.R. No. 257610, January 24, 2023
+R | Residence Qualification
+C | Aquino v. COMELEC | 248 SCRA 400 (1995)
+C | Marcos v. COMELEC | 248 SCRA 300 (1995)
+C | Mangudadatu v. COMELEC | G.R. Nos. 260219 & 260231, April 22, 2025
+B | coveredcourts | 2. Election
+F | a. Regular & b. Special Election
+READ | R.A. No. 6645 (1987)
+READ | R.A. No. 7166 (1991)
+C | Tolentino v. COMELEC | 420 SCRA 438, January 21, 2004
+C | Banas-Nograles v. COMELEC | G.R. No. 246328, September 10, 2019
+C | Hagedorn v. House of Representatives | G.R. No. 275800, April 22, 2025
+B | mvp | 3. Organization and Sessions
+F | a. Election of Officers
+C | Santiago v. Guingona | G.R. No. 134577, November 18, 1998
+C | Baguilat v. Alvarez | G.R. No. 227757, July 25, 2017
+F | b. Quorum
+C | Avelino v. Cuenco | 83 Phil. 17 (1949)
+C | Tinio v. Duterte | G.R. Nos. 236118 & 236295, January 24, 2023
+F | c. Rules of Proceedings
+C | Pacete v. Commission on Appointments | 40 SCRA 58 (1971)
+C | Arroyo v. De Venecia | G.R. No. 127255, August 14, 1997
+F | d. Discipline of Members
+C | Alejandrino v. Quezon | 46 Phil. 83 (1924)
+C | Osmena v. Pendatun | 109 Phil. 863 (1960)
+C | De Venecia v. Sandiganbayan | G.R. No. 130240, February 5, 2002
+C | Pobre v. Defensor-Santiago | A.C. 7399, August 25, 2009
+C | Pimentel v. Senate Committee of the Whole | G.R. No. 187714, March 8, 2011
+F | e. Journal and Record
+R | 1. The Enrolled Bill Theory
+NOTE | Focus only on the enrolled bill theory.
+C | Council of Teachers and Staff of Colleges and Universities of the Philippines v. Secretary of Education | G.R. No. 216930 et al., October 9, 2018
+R | 2. Probative Value of the Journal
+C | United States v. Pons | 34 Phil. 729 (1916)
+R | 3. Matters to be Entered in the Journal
+NOTE | Black-letter topic: no assigned cases.
+R | 4. Journal Entry Rule v. Enrolled Bill Theory
+C | Astorga v. Villegas | 56 SCRA 714 (1974)
+C | Morales v. Subido | 27 SCRA 131 (1969)
+R | 5. Congressional Record
+NOTE | Black-letter topic: no assigned cases.
+F | f. Session
+R | 1. Regular Sessions
+NOTE | Black-letter topic: no assigned cases.
+R | 2. Special Sessions
+NOTE | Black-letter topic: no assigned cases.
+R | 3. Joint Sessions
+NOTE | Black-letter topic: no assigned cases.
+B | gonzaga | 4. Salaries, Privileges and Disqualifications
+F | a. Salaries
+C | PHILCONSA v. Mathay | 18 SCRA 300 (1966)
+C | Ligot v. Mathay | 56 SCRA 823 (1974)
+F | b. Freedom from Arrest
+C | People v. Jalosjos | G.R. No. 132875-76, February 3, 2000
+C | Trillanes IV v. Pimentel, Sr. | G.R. No. 179817, June 27, 2008
+F | c. Speech and Debate Clause
+C | Jimenez v. Cabangbang | 17 SCRA 876 (1966)
+C | Trillanes IV v. Castillo-Marigomen | G.R. No. 223451, March 14, 2018
+F | d. Disqualifications
+READ | R.A. No. 10530 (2013)
+C | Adaza v. Pacana, Jr. | 135 SCRA 431 (1985)
+C | Puyat v. De Guzman | 113 SCRA 31 (1982)
+C | Pangilinan v. Cayetano (2018 Notice) | G.R. Nos. 238875 & 239483 (Notice), August 7, 2018
+C | Liban v. Gordon | G.R. No. 175352, July 15, 2009 and January 18, 2011
+F | e. Duty to Disclose
+NOTE | Black-letter topic: no assigned cases.
+B | bellarmine | 5. Electoral Tribunals
+F | Electoral Tribunals
+READ | Gatmaytan, House Rules: The Rule of Law after Reyes v. COMELEC (2017)
+C | Abbas v. SET | 166 SCRA 651 (1988)
+C | Bondoc v. Pineda | 201 SCRA 792 (1991)
+C | Reyes v. COMELEC | G.R. No. 207264, June 25, 2013
+C | Codilla v. De Venecia | G.R. 150605, December 10, 2002
+C | Velasco v. Speaker | G.R. No. 211140, January 12, 2016
+C | Reyes v. HRET | G.R. No. 221193, October 16, 2018
+C | Pimentel v. HRET | G.R. No. 141489, November 29, 2002
+C | Abayon v. HRET | G.R. No. 222236, May 3, 2016
+B | berchmans | 6. Commission on Appointments
+F | Commission on Appointments
+C | Daza v. Singson | 180 SCRA 496 (1989)
+C | Coseteng v. Mitra, Jr. | 187 SCRA 377 (1990)
+C | Drilon v. De Venecia | G.R. No. 180055, July 31, 2009
+C | Guingona v. Gonzales | 214 SCRA 789 (1992)
+B | henrysy | 7. Powers of Congress
+F | a. General Plenary Powers
+C | Sema v. COMELEC | G.R. No. 177597, July 16, 2008
+C | Torralba v. Sibagat | 147 SCRA 390 (1987)
+F | b. Limitations on the Legislative Power
+R | 1. Substantive Limitations
+READ | Gatmaytan, P&S, 31-37
+R | 2. Procedural Limitations
+C | ABAKADA GURO Party List v. Purisima | G.R. No. 166715, August 14, 2008
+B | morolorenzo | 8. Legislative Process
+F | a. Requirements as to Bills
+R | 1. Titles of Bills
+C | Lidasan v. COMELEC | 21 SCRA 479 (1967)
+C | Cruz v. Paras | 123 SCRA 569 (1983)
+C | Giron v. COMELEC | G.R. No. 188179, January 22, 2013
+R | 2a. Appropriation Laws
+C | Demetria v. Alba | 148 SCRA 208 (1987)
+C | Guingona v. Carague | 196 SCRA 221 (1991)
+C | PHILCONSA v. Enriquez | G.R. No. 113105, August 19, 1994
+C | LAMP v. Secretary of Budget | G.R. No. 164987, April 24, 2012
+C | Belgica v. Executive Secretary | G.R. No. 208566, November 19, 2013
+C | Belgica v. Executive Secretary | G.R. No. 210503, October 8, 2019
+C | Araullo v. Aquino III | G.R. No. 209287, July 1, 2014
+C | Macalintal v. COMELEC | G.R. No. 263590, June 27, 2023 (substantive issues)
+C | Dela Cruz v. Ochoa | G.R. No. 219683, January 23, 2018
+C | Pichay, Jr. v. Office of the Deputy Executive Secretary | G.R. No. 196425, July 24, 2012
+C | Nazareth v. Villar | G.R. No. 188635, January 29, 2013
+C | Madera v. COA | G.R. No. 244128, September 8, 2020
+R | 2b. Tax Laws
+C | Tolentino v. Secretary of Finance | G.R. No. 115455, August 25, 1994
+C | Lung Center v. Quezon City | G.R. No. 144104, June 29, 2004
+C | Garcia v. Executive Secretary | 211 SCRA 219 (1992)
+C | John Hay PAC v. Lim | G.R. No. 119775, October 24, 2003
+R | 2c. Appellate Jurisdiction of the Supreme Court
+C | Fabian v. Desierto | G.R. No. 129742, September 16, 1998
+C | Carpio-Morales v. Court of Appeals | G.R. No. 217126-27, November 10, 2015
+F | b. Procedure for the Passage of Bills
+C | Tolentino v. Secretary of Finance | G.R. No. 115455, August 25, 1994
+C | Gonzales v. Macaraig | G.R. No. 87636, November 19, 1990
+C | Bengzon v. Drilon | 208 SCRA 133 (1992)
+C | Miller v. Mardo | 2 SCRA 898 (1961)
+C | Ang Nars Party-List v. Executive Secretary | G.R. No. 215746, October 8, 2019
+C | Kida v. Senate | G.R. No. 196271, October 18, 2011 (certification that the bill is urgent)
+F | c. Effectivity of Laws
+READ | Executive Order No. 200, June 18, 1987
+C | Tanada v. Tuvera | G.R. No. L-63915, April 24, 1985 and December 29, 1986
+F | d. Question Hour
+NOTE | Black-letter topic: no assigned cases.
+F | e. Legislative Investigation
+C | Balag v. Senate | G.R. No. 234608, July 3, 2018
+C | In Re Sabio | G.R. No. 174340, October 17, 2006
+C | Ong v. Senate Tricomm | G.R. No. 2754569 (as printed in the syllabus), May 6, 2025
+C | Bengzon v. Senate Blue Ribbon Committee | 203 SCRA 767 (1991)
+C | Senate of the Philippines v. Ermita | G.R. No. 169777, April 20, 2006
+C | Gudani v. Senga | G.R. No. 170165, August 15, 2006
+C | Neri v. Senate Committee on Accountability of Public Officers and Investigations | G.R. No. 180643, March 25, 2008 and September 4, 2008
+C | Garcillano v. House of Representatives Committee on Public Information | G.R. No. 170338, December 23, 2008
+C | Senate of the Philippines v. Medialdea | G.R. No. 257608, July 5, 2022
+C | Ong v. Senate of the Philippines | G.R. No. 257401, March 28, 2023
+C | AKBAYAN v. Aquino | G.R. No. 170516, July 16, 2008
+C | Agcaoili, Jr. v. Farinas (4th issue) | G.R. No. 232395, July 3, 2018 | agcaoili-2018
+B | grandstand | 9. Other Powers of Congress
+F | Elections, Disability & Martial Law
+R | a. Board of Canvassers for Presidential Election
+C | Pimentel v. Congress | G.R. No. 163783, June 22, 2004
+R | b. Special Election for President & c. Disability of the President
+NOTE | Black-letter topics: no assigned cases.
+R | d. Revoking or Extending Martial Law / Suspension of the Writ
+C | Padilla v. Congress | G.R. No. 231671, July 25, 2017
+R | e. Presidential Amnesties
+NOTE | Black-letter topic: no assigned cases.
+F | Treaties & Other Powers
+R | f. Concurrence in and Withdrawal from Treaties
+C | Pimentel v. Executive Secretary | G.R. No. 158088, July 6, 2005
+C | Bayan Muna v. Romulo | G.R. No. 159618, February 1, 2011
+C | Saguisag v. Ochoa | G.R. No. 212426, 212444, January 12, 2016 and July 26, 2016
+C | Pangilinan v. Cayetano (2021) | G.R. Nos. 238875, 239483 & 240954, March 16, 2021
+R | g. War, h. Emergency Powers, i. Natural Resources, j. Amendment
+NOTE | Black-letter topics: no assigned cases.
+F | k. Power of Impeachment
+C | Francisco v. House of Representatives | 415 SCRA 44 (2003)
+C | Gutierrez v. House of Representatives Committee on Justice | G.R. No. 193459, February 15, 2011
+C | Corona v. Senate | G.R. No. 200242, July 17, 2012
+C | Republic v. Sereno | G.R. No. 237428, May 11, 2018
+C | Re: Letter of Mrs. Ma. Cristina Roco Corona | A.M. No. 20-07-10-SC, January 12, 2021
+C | Duterte v. House of Representatives | G.R. No. 278353, July 25, 2025 and January 28, 2026
+C | Generillo, Jr. v. Senate of the Philippines | G.R. No. 278311, April 22, 2026
+C | Torreon v. House of Representatives Committee on Justice | G.R. No. E-05546 (2026)
+
+D | exec | The Executive Department | V-B
+B | leong | 1. The President
+F | a. Qualifications, Election, Term and Oath
+READ | Gatmaytan, Hard Cases Make Bad Movies, 94 Phil. L.J. 493 (2021)
+C | Pormento v. Estrada | G.R. No. 191988, August 31, 2010
+C | Pamatong v. Duterte | G.R. No. 239339, January 22, 2019
+C | Buenafe v. COMELEC | G.R. Nos. 260374 & 260426, June 28, 2022
+F | b. Privileges and Salary
+C | Republic v. Sandiganbayan (Presidential Salary) | G.R. No. 152154, July 15, 2003 | republic-sb-152154
+C | Marcos, Jr. v. Republic | G.R. No. 189434, March 12, 2014
+F | c. Succession & d. Removal
+R | Succession
+C | Estrada v. Arroyo | G.R. No. 146738, March 2, 2001
+C | De Leon v. Duterte | G.R. No. 252118, May 8, 2020
+R | Removal
+NOTE | Black-letter topic: no assigned cases.
+F | e. Prohibitions & f. Exceptions
+C | Civil Liberties Union v. Executive Secretary | 194 SCRA 317 (1991)
+C | Cruz v. COA | G.R. No. 138489, November 29, 2001
+C | National Amnesty Commission v. COA | G.R. No. 156982, September 8, 2004
+B | seca | 2a-c. Executive Power, Control & Supervision
+F | a. Executive Power
+READ | Gatmaytan, Judicial Historical Revisionism in the Philippines (2023)
+C | Marcos v. Manglapus | G.R. No. 88211, September 15, 1989
+C | Province of North Cotabato v. GRP Peace Panel on Ancestral Domain | G.R. No. 183591, October 14, 2008
+C | DENR v. DENR Region 12 Employees | G.R. No. 149724, August 19, 2003
+C | Banda v. Ermita | G.R. No. 166620, April 20, 2010
+C | Biraogo v. Philippine Truth Commission of 2010 | 637 SCRA 78 (2010)
+F | b. Control of Executive Departments
+C | Blaquera v. Alcala | G.R. No. 109406, September 11, 1998
+C | Hutchison Ports v. SBMA | G.R. No. 131367, August 31, 2000
+C | NEA v. COA | 377 SCRA 233 (2002)
+C | Zabal v. Duterte | G.R. No. 238467, February 12, 2019
+F | c. General Supervision over Local Governments
+C | Pimentel v. Aguirre | G.R. No. 132988, July 19, 2000
+B | secb | 2d. Power of Appointment
+F | Appointments & Confirmation
+C | Sarmiento v. Mison | 156 SCRA 549 (1987)
+C | Calderon v. Carale | G.R. No. 91636, April 23, 1992
+C | Manalo v. Sistoza | G.R. No. 107369, August 11, 1999
+C | Soriano v. Lista | G.R. No. 153881, March 24, 2003
+C | Pimentel v. Ermita | G.R. 164978, October 13, 2005
+C | General v. Urra | G.R. No. 191560, March 29, 2011
+C | De Castro v. JBC | G.R. No. 191002, March 17, 2010
+F | Limits, Removal & Ad Interim Appointments
+C | De Rama v. Court of Appeals | G.R. No. 131136, February 28, 2001
+C | Velicaria-Garafil v. Office of the President | G.R. No. 203372, June 16, 2015
+C | Matibag v. Benipayo | G.R. No. 149036, April 2, 2002
+C | Larin v. Executive Secretary | G.R. No. 112745, October 16, 1997
+F | The Funa Cases, Gaminde, Ifurung & Gonzales III
+C | Funa v. COA Chair | G.R. No. 192791, April 24, 2012
+C | Funa v. Agra | G.R. No. 191644, February 19, 2013
+C | Funa v. Civil Service Commission | G.R. No. 191672, November 25, 2014
+C | Gaminde v. COA | G.R. No. 140335, December 13, 2000
+C | Ifurung v. Carpio Morales | G.R. No. 232131, April 24, 2018
+C | Gonzales III v. Office of the President | G.R. No. 196231, September 4, 2012 and January 28, 2014
+B | gesu | 2e. Executive Clemency
+F | The Confessionals
+C | Barrioquinto v. Fernandez | G.R. L-1278, January 21, 1949
+C | Vera v. People | 7 SCRA 152 (1963)
+C | Cristobal v. Labrador | 71 Phil. 34 (1941)
+C | Monsanto v. Factoran | G.R. 78239, February 9, 1989
+C | Torres v. Gonzales | 152 SCRA 273 (1987)
+C | Risos-Vidal v. COMELEC | G.R. No. 206666, January 21, 2015
+C | Trillanes IV v. Medialdea | G.R. No. 241494, April 3, 2024
+B | observatory | 2f-g. Commander-in-Chief & Emergency Powers
+F | f. Calling-Out Power
+C | IBP v. Zamora | G.R. No. 141284, August 15, 2000
+C | Ampatuan v. Puno | G.R. No. 190259, June 7, 2011
+C | Sanlakas v. Executive Secretary | G.R. No. 159085, February 3, 2004
+F | f. Martial Law & the Writ of Habeas Corpus
+C | Fortun v. Macapagal-Arroyo | G.R. No. 190293, March 20, 2012
+C | Lagman v. Medialdea | G.R. No. 231658, July 4, 2017
+C | Padilla v. Congress | G.R. No. 231671, July 25, 2017
+C | Lagman v. Pimentel III | G.R. No. 235935, February 6, 2018
+C | Lagman v. Medialdea | G.R. No. 243522, February 19, 2019
+F | f. Military Tribunals & Courts-Martial
+C | Olaguer v. Military Commission No. 34 | G.R. No. L-54558, L-69882, May 22, 1987
+C | In Re De Villa | G.R. No. 158802, November 17, 2004
+F | g. Emergency Powers
+READ | Declaration of State of Imminent Disaster Act, R.A. No. 12287 (2025)
+C | David v. Arroyo | G.R. No. 171396, May 3, 2006
+B | jgsom | 2h-j. Loans, Foreign Affairs & Legislation
+F | h. Contracting and Guaranteeing Foreign Loans
+C | Constantino v. Cuisia | G.R. No. 106064, October 13, 2005
+C | Colmenares v. Duterte | G.R. Nos. 245981 & 246594, August 9, 2022
+F | i. Foreign Affairs
+C | Nicolas v. Romulo | G.R. No. 175888, February 11, 2009
+C | Go Tek v. Deportation Board | 79 SCRA 17 (1977)
+F | j. Legislation
+R | 1. Address Congress
+NOTE | Black-letter topic: no assigned cases.
+R | 2. Preparation and Submission of the Budget
+NOTE | Black-letter topic: no assigned cases.
+R | 3. Veto Power
+NOTE | Black-letter topic: no assigned cases.
+R | 4. Emergency Powers
+NOTE | Black-letter topic: no assigned cases.
+B | pldtctc | 2k. Presidential Immunity from Suit
+F | k. Immunity from Suit
+C | Beltran v. Macasiar | G.R. No. 82585, November 14, 1988
+C | Gloria v. Court of Appeals | G.R. No. 119903, August 15, 2000
+C | De Lima v. Duterte | G.R. No. 227635, October 15, 2019 and November 3, 2020 (Leonen, J., dissenting)
+B | secc | 3. The Vice President
+F | a. Qualifications, Election, Term and Oath
+C | Marcos v. Robredo | P.E.T. Case No. 005, February 16, 2021
+F | b. Privileges, c. Prohibitions & d. Succession
+NOTE | Black-letter topics: no assigned cases.
+
+D | judiciary | The Judicial Department | V-C
+B | faura | 1-2. Judicial Power & the Supreme Court
+F | 1. Judicial Power
+NOTE | Black-letter topic: Art. VIII, Sec. 1.
+F | 2a-b. Composition & Modes of Sitting
+C | People v. Gacott | G.R. No. 116049, July 13, 1995
+F | 2c-e. Appointments, Non-Judicial Work & Salary
+R | c. Appointments and Qualifications
+C | Kilosbayan v. Ermita | G.R. No. 177721, July 3, 2007
+R | d. No Non-Judicial Work for Judges
+C | Meralco v. Pasay Transportation Co. | 57 Phil. 600 (1932)
+C | Garcia v. Macaraig | 30 SCRA 106 (1971)
+R | e. Salary
+C | Nitafan v. Commissioner of Internal Revenue | 152 SCRA 284 (1987)
+F | 2f-g. Tenure & Removal
+C | In Re Gonzalez | 160 SCRA 771 (1988)
+C | Republic v. Sereno | G.R. No. 237428, May 11, 2018 and June 19, 2018
+B | sdc | 2h-o. Supreme Court: Autonomy, Jurisdiction & Decisions
+F | h. Fiscal Autonomy
+READ | R.A. No. 12233 (2025)
+C | Re: COA Opinion on Computation of Appraised Value of Properties Purchased by SC Justices | A.M. No. 11-7-10-SC, July 31, 2012
+C | Re: Exemption of Cooperatives from Court and Sheriff's Fees | A.M. No. 12-2-03-0, March 13, 2012
+F | i-k. Jurisdiction, Deliberations & Voting
+R | i. Jurisdiction
+C | Felipe v. Leuterio | 91 Phil. 482 (1952)
+C | Almora v. Dela Rosa | G.R. No. 234359, April 3, 2018
+R | j. Deliberations
+C | Prudential Bank v. Castro | 158 SCRA 646 (1988)
+C | Consing v. Court of Appeals | 177 SCRA 14 (1989)
+C | In Re: Production of Court Records (Corona Impeachment Subpoenas) | February 14, 2012
+R | k. Voting
+C | Cruz v. DENR | G.R. No. 135385, December 6, 2000
+F | l-n. Decisions, Reconsideration & Periods
+R | l. Requirements as to Decisions
+READ | Gatmaytan, LME, Chapter 7
+C | Miguel v. JCT Group, Inc. | G.R. No. 157752, March 16, 2005
+C | Nunal v. COA | 169 SCRA 356 (1989)
+C | People v. Bugarin | 273 SCRA 384 (1997)
+C | Hernandez v. Court of Appeals | 228 SCRA 429 (1993)
+C | Yao v. Court of Appeals | G.R. No. 132428, October 24, 2000
+R | m. Petition for Review / Motion for Reconsideration
+C | Tichangco v. Enriquez | G.R. No. 150629, June 30, 2004
+C | Martinez v. Court of Appeals | G.R. No. 123547, May 21, 2001
+R | n. Periods for Deciding Cases
+C | Re: Delays in the Sandiganbayan | A.M. No. 00-8-05-SC, November 28, 2001
+C | Office of the Court Administrator v. Fuentes III | A.M. No. RTJ-13-2342, March 6, 2013
+F | o. Presidential Electoral Tribunal
+C | Macalintal v. Presidential Electoral Tribunal | G.R. No. 191818, June 7, 2011
+C | Marcos v. Robredo | P.E.T. Case No. 005, February 16, 2021
+B | jesuitres | 2p-q. Administrative Powers of the Supreme Court
+F | p1. Supervision of Lower Courts
+READ | A.M. No. 18-01-05-SC, October 2, 2018
+C | Civil Service Commission v. Andal | G.R. No. 185749, December 16, 2009
+C | In Re Gadon | A.C. No. 13521, June 27, 2023
+C | Maceda v. Vasquez | G.R. No. 102781, April 22, 1993
+C | In Re Demetria | A.M. No. 00-7-09-CA, March 27, 2001
+C | Re: Conrado M. Vasquez, Jr. | A.M. No. 08-8-11-CA, September 9, 2008
+C | In Re: Undated Letter of Mr. Louis C. Biraogo | A.M. No. 09-2-19-SC, February 24, 2009
+F | p2-4. Assignment of Judges, Change of Venue & Appointments
+R | 2. Temporary Assignment of Judges
+NOTE | Black-letter topic: no assigned cases.
+R | 3. Change of Venue or Place of Trial
+C | People v. Pilotin | 65 SCRA 635 (1975)
+C | Mondiguing v. Abad | 68 SCRA 14 (1975)
+C | People v. Sola | 103 SCRA 393 (1981)
+R | 4. Appointment of Officials and Employees of the Judiciary
+NOTE | Black-letter topic: no assigned cases.
+F | p5. Rules on Constitutional Rights
+READ | R.A. No. 10353 (2012)
+C | In the Matter of the Writ of Amparo and Habeas Data for Noriel H. Rodriguez | G.R. No. 191805 & 193160, November 15, 2011
+C | Deduro v. Vinoya | G.R. No. 254753, July 4, 2023
+C | Bautista v. Dannug-Salucon | G.R. No. 221862, January 23, 2018
+C | Water for All Refund Movement, Inc. v. MWSS | G.R. No. 212581, March 28, 2023
+C | Infant Caram v. Segui | G.R. No. 193652, August 5, 2014
+C | Agcaoili, Jr. v. Farinas (1st to 3rd issues) | G.R. No. 232395, July 3, 2018 | agcaoili-2018
+F | p6. Rules on Pleading, Practice and Procedure
+C | Pimentel v. Legal Education Board | G.R. No. 230642, September 10, 2019
+F | p7-9. The Bar & q. Report on the Judiciary
+R | 7. Admission to the Practice of Law
+C | Zaldivar v. Gonzales | 166 SCRA 316 (1988)
+C | Aguirre v. Rana | Bar Matter No. 1036, June 10, 2003
+C | Garrido v. Garrido | A.C. No. 6593, February 4, 2010
+C | In Re: Ong | A.M. No. SB-14-21-J, September 23, 2014
+C | Zoleta v. Sandiganbayan | G.R. No. 185224, July 29, 2015
+R | 8. Integration of the Bar
+C | In re: Edillon | 84 SCRA 554 (1978)
+C | In re: IBP Elections | Bar Matter No. 491, October 6, 1989
+C | Re: Nilo Divina | A.M. No. 23-04-05-SC, July 30, 2024
+R | 9. Legal Assistance to the Underprivileged & q. Report on the Judiciary
+NOTE | Black-letter topics: no assigned cases.
+B | cervini | 3-4. Lower Courts
+F | a. Qualifications & Appointment, b. Tenure
+READ | R.A. No. 11459 (2019)
+C | De La Llana v. Alba | 122 SCRA 291 (1982)
+C | Ocampo v. Secretary of Justice | G.R. No. L-7910, January 18, 1955
+B | eliazo | 5-6. Judicial and Bar Council & Automatic Release
+F | 5. The Judicial and Bar Council
+READ | Gatmaytan & Magno, Averting Diversity: Nominations and Appointments to the Supreme Court (1988-2008) (2017)
+C | Dulay v. Judicial and Bar Council | G.R. No. 202143, July 3, 2012 (Extended Resolution)
+C | Citizens Adaza v. President Aquino and JBC | G.R. No. 202263, July 17, 2012 (Resolution)
+C | Chavez v. Judicial and Bar Council | G.R. No. 202242, April 16, 2013 (read Leonen, J., dissent)
+C | Umali v. Judicial and Bar Council | G.R. No. 228628, July 25, 2017
+C | Jardeleza v. Judicial and Bar Council | G.R. No. 213181, August 19, 2014
+C | Villanueva v. Judicial and Bar Council | G.R. No. 211833, April 7, 2015
+C | Aguinaldo v. Aquino | G.R. No. 224302, November 29, 2016 and August 8, 2017
+F | 6. Automatic Release of Appropriations for the Judiciary
+C | Bengzon v. Drilon | 208 SCRA 133 (1992)

@@ -7,7 +7,7 @@ A walkable and drivable Three.js city, modeled on the Ateneo de Manila (Loyola H
 | Area | Decision |
 |---|---|
 | Coverage | Cumulative (whole semester). **Excluded per Sir:** Constitutional Commissions, Citizenship, Territory. |
-| Source of truth for the syllabus | Zen will upload the finals syllabus. The midterm half already comes from `Consti1_Midterm_Digest_Masterfile.pdf`. |
+| Source of truth for the syllabus | `Consti1_Syllabus_DanGat.pdf`, transcribed to `palace/data/outline.txt` (the city's structure). |
 | Map | Hybrid: Ateneo campus layout, with Constitution-themed districts and buildings. |
 | Movement | Outside: walk or drive (toggle). Inside buildings: walk only. |
 | Look | Realistic-ish: textures, real-time shadows and day lighting, kept light enough for a MacBook browser. |
@@ -30,7 +30,26 @@ District  = broad Part of the syllabus      (e.g., Judicial Review)
 
 The address works as a recall chain: "Gesù → 2nd floor → Room 3 → the karaoke machine = *Fortun v. GMA*."
 
-## Proposed campus mapping (DRAFT; Zen to correct)
+## Stage 1 status: SHIPPED (the skeleton)
+- 7 districts, 31 buildings, 120 rooms and 304 case placements (290 unique cases), all taken from the syllabus.
+- Excluded: IV-A Territory, IV-B-1 Citizenship, and the final "Constitutional Commissions" block.
+- **Correction:** *Funa v. COA*, *Funa v. CSC*, *Gaminde* and *Ifurung* are listed under Executive › Power of Appointment, so they **stay** (in SEC-B).
+- Where the same case appears in two places, it gets two loci linked by "Also appears at" (for example, *IBP v. Zamora* under associational standing and under the calling-out power).
+- Edit the mapping in `palace/js/campus.js` and the structure in `palace/data/outline.txt`, then run `python3 tools/build_palace.py`.
+
+## Campus mapping as built (see palace/js/campus.js)
+| Landmark | Topic |
+|---|---|
+| Gate 2 Pavilion | I. Basic Concepts |
+| Old Rizal Library | II. Interpreting the Constitution |
+| Dela Costa / Areté / Matteo Ricci | III-A Separation of Powers / III-B Theory / III-C Political Questions |
+| Rizal Library | III-D Requisites of Judicial Review (5 floors; Proper Party is 8 standing rooms) |
+| Faber / Xavier / Kostka | Suffrage / Government / State Immunity and Inherent Powers |
+| Blue Eagle Gym, Covered Courts, MVP Center, Gonzaga, Bellarmine, Berchmans, Henry Sy, Moro Lorenzo, Grandstand | Congress 1-9 (composition, election, organization, privileges, electoral tribunals, Commission on Appointments, powers, legislative process, other powers and impeachment) |
+| Leong, SEC-A, SEC-B, Gesù, Manila Observatory, JGSOM, PLDT-CTC, SEC-C | President, executive power and control, appointment, clemency (the confessionals), Commander-in-Chief and emergency powers, loans and foreign affairs, immunity, Vice President |
+| Faura, SDC, Jesuit Residence, Cervini, Eliazo | Judicial power and the SC, SC autonomy and decisions, SC administrative powers, lower courts, JBC and automatic release |
+
+## Original draft mapping (superseded)
 
 | District (syllabus Part) | Ateneo landmark | Why it sticks |
 |---|---|---|

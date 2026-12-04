@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consti 1 Memory Palace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a campus you walk at night before finals: calm wayfinding, not a video-game HUD.
+   IDEA: university wayfinding signage. White sign panels, a blue header band and district colour chips.
+   PICTURE: the 3D campus fills the screen, and the signage floats at the edges.
+   COLOUR and TYPE: Ateneo blue #1d3f8f, white panels, ink #111317, district colours as the only accents. Archivo for signs, Source Serif 4 for case text.
+   LAYOUT: breadcrumb top-left, minimap top-right, prompt bottom-centre, toolbar bottom-left, drawers slide in from the right. */
+:root{--blue:#1d3f8f;--ink:#111317;--mute:#5b6470;--panel:#fbfaf6;--line:#e4e0d6;--ok:#15803d;--warn:#b45309;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#0d1117;font:15px/1.45 Archivo,"Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block;outline:none;touch-action:none}
+button{font:inherit;cursor:pointer}
+.panel{background:var(--panel);border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,.28),0 0 0 1px rgba(0,0,0,.06)}
+.kbd{display:inline-block;min-width:22px;padding:1px 6px;border-radius:5px;background:#eceae3;border:1px solid #d4d0c5;border-bottom-width:2px;font:600 12px/18px Archivo,sans-serif;text-align:center;color:#2b2f35}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:3px 9px;border-radius:999px;color:#fff;font-weight:700;font-size:12px;white-space:nowrap}
+.hidden{display:none!important}
+
+/* HUD */
+#crumb{position:fixed;left:14px;top:14px;max-width:min(560px,calc(100vw - 260px));padding:10px 14px 11px;border-left:6px solid var(--blue)}
+#crumb .where{font-weight:800;font-size:18px;line-height:1.15;text-wrap:balance}
+#crumb .path{color:var(--mute);font-size:13px;margin-top:3px}
+#mini{position:fixed;right:14px;top:14px;width:208px;padding:6px}
+#mini canvas{display:block;width:196px;height:196px;border-radius:7px;background:#5b7f43;cursor:pointer}
+#mini .cap{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);padding:5px 3px 1px}
+#prompt{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);padding:10px 16px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center;max-width:calc(100vw - 32px)}
+#prompt .sub{font-weight:500;color:var(--mute);font-size:13px}
+#toolbar{position:fixed;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100vw - 28px)}
+#toolbar button{display:flex;align-items:center;gap:7px;padding:8px 11px;border:0;border-radius:9px;background:var(--panel);box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:13px;min-height:40px}
+#toolbar button.on{background:var(--blue);color:#fff}
+#toolbar button.on .kbd{background:#2c55b5;border-color:#1a3a86;color:#fff}
+#tourbar{position:fixed;left:50%;top:14px;transform:translateX(-50%);width:min(460px,calc(100vw - 500px));min-width:300px;padding:9px 12px;display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center}
+#tourbar .n{font:800 22px/1 Archivo;color:var(--blue)}
+#tourbar .t{font-weight:800;line-height:1.2;font-size:14px}
+#tourbar .s{color:var(--mute);font-size:12px}
+#tourbar .btns{display:flex;gap:4px}
+#tourbar button{border:0;background:#eceae3;border-radius:7px;padding:6px 9px;font-weight:700;min-height:34px}
+#tourbar button.go{background:var(--blue);color:#fff}
+#toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);padding:9px 16px;font-weight:700;pointer-events:none;transition:opacity .3s}
+#reticle{position:fixed;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:rgba(255,255,255,.85);box-shadow:0 0 0 2px rgba(0,0,0,.35);pointer-events:none}
+
+/* Overlays */
+.veil{position:fixed;inset:0;background:rgba(10,14,22,.55);display:grid;place-items:center;padding:16px;z-index:10}
+.modal{width:min(640px,100%);max-height:min(82vh,760px);display:flex;flex-direction:column;overflow:hidden}
+.modal header{padding:14px 18px;background:var(--blue);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.modal header h2{margin:0;font-size:18px}
+.modal header button{border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:7px;padding:6px 10px;font-weight:700}
+.modal .body{padding:14px 18px;overflow:auto}
+input[type=search]{width:100%;font:16px Archivo,sans-serif;padding:12px 14px;border-radius:9px;border:2px solid var(--line);background:#fff;outline:none}
+input[type=search]:focus{border-color:var(--blue)}
+.results{list-style:none;margin:10px 0 0;padding:0}
+.results li{padding:9px 10px;border-radius:8px;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.results li.sel,.results li:hover{background:#e9eefb}
+.results .ty{font:700 11px Archivo;padding:3px 7px;border-radius:5px;color:#fff;margin-top:2px;min-width:62px;text-align:center}
+.results .l{font-weight:700}
+.results .d{color:var(--mute);font-size:13px}
+
+#start{background:radial-gradient(ellipse at 30% 20%,rgba(29,63,143,.55),rgba(8,12,20,.88))}
+#start .card{width:min(760px,100%);padding:clamp(20px,4vw,38px);display:grid;gap:16px}
+#start h1{margin:0;font-size:clamp(30px,5vw,46px);line-height:1.05;text-wrap:balance}
+#start .lede{margin:0;color:#3d4249;font-size:16px;max-width:60ch}
+#start .stats{display:flex;flex-wrap:wrap;gap:6px}
+#start .keys{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px 18px;font-size:14px}
+#start .keys div{display:flex;gap:8px;align-items:center}
+#start .go{display:flex;flex-wrap:wrap;gap:10px}
+.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:800;font-size:15px;min-height:46px;background:#eceae3}
+.btn.primary{background:var(--blue);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px}
+
+.drawer{position:fixed;right:14px;top:252px;bottom:72px;width:min(400px,calc(100vw - 28px));display:flex;flex-direction:column;overflow:hidden;z-index:5}
+.drawer header{padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.drawer header h2{margin:0;font-size:17px;line-height:1.2}
+.drawer header button{border:0;background:#eceae3;border-radius:7px;padding:6px 10px;font-weight:700}
+.drawer .body{padding:12px 16px;overflow:auto;flex:1}
+.bar{height:8px;border-radius:5px;background:#e8e4da;overflow:hidden;display:flex}
+.bar i{display:block;height:100%}
+.drow{padding:9px 0;border-bottom:1px solid var(--line)}
+.drow .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px;font-weight:700;cursor:pointer}
+.num{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:600;white-space:nowrap;font-size:13px}
+.brow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:6px 0 6px 10px;font-size:13px;cursor:pointer;border-radius:6px}
+.brow:hover{background:#f0ede4}
+.case h3{margin:0 0 4px;font-size:20px;line-height:1.2}
+.case .cite{color:var(--mute);font-size:13px}
+.case .sec{margin-top:12px}
+.case .sec b{display:block;font-size:12px;letter-spacing:.02em;color:var(--blue);margin-bottom:2px}
+.case .sec p{margin:0;font:16px/1.5 "Source Serif 4",Georgia,serif}
+.seg{display:flex;gap:6px;margin-top:12px}
+.seg button{flex:1;border:2px solid var(--line);background:#fff;border-radius:9px;padding:9px 6px;font-weight:700;min-height:44px}
+.seg button.on[data-s="0"]{border-color:#6b7280;background:#f3f4f6}
+.seg button.on[data-s="1"]{border-color:var(--warn);background:#fff7ed;color:var(--warn)}
+.seg button.on[data-s="2"]{border-color:var(--ok);background:#f0fdf4;color:var(--ok)}
+.linkish{border:0;background:none;color:var(--blue);font-weight:700;padding:2px 0;text-align:left;text-decoration:underline}
+.floors{display:grid;gap:6px}
+.floors button{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;text-align:left;border:2px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px;min-height:48px}
+.floors button.cur{border-color:var(--blue);background:#eef2fc}
+.floors .fn{font:800 20px Archivo;color:var(--blue);width:34px}
+#bigmap .modal{width:min(1000px,100%);max-height:94vh}
+#bigmap canvas{width:100%;height:auto;display:block;border-radius:8px;background:#5b7f43;cursor:crosshair}
+#maptip{position:fixed;pointer-events:none;padding:7px 10px;font-size:13px;z-index:20;max-width:300px}
+#loading{position:fixed;inset:0;display:grid;place-items:center;background:#0d1117;color:#e5e7eb;z-index:30;font-weight:700}
+#loading .bar{width:220px;margin-top:12px;background:#253042}
+#loading .bar i{background:#6b8fe0;transition:width .2s}
+@media (max-width:760px){#prompt{bottom:118px}#tourbar{top:auto;bottom:66px;width:calc(100vw - 28px);min-width:0}#crumb{max-width:calc(100vw - 150px)}#mini{width:128px}#mini canvas{width:116px;height:116px}.drawer{top:auto;height:62vh}#toolbar .lbl{display:none}}
+@media (prefers-reduced-motion:reduce){#toast{transition:none}}
+</style>
+</head>
+<body>
+<div id="loading"><div><div>Building Loyola Heights, Constitutional Edition…</div><div class="bar"><i id="loadbar" style="width:5%"></i></div></div></div>
+<canvas id="c" tabindex="0"></canvas>
+
+<div id="hud" class="hidden">
+  <div id="crumb" class="panel"><div class="where" id="where">Katipunan Avenue</div><div class="path" id="path">Outside Gate 2</div></div>
+  <div id="mini" class="panel"><canvas id="minimap" width="392" height="392" title="Open the campus map (M)"></canvas><div class="cap"><span id="minicap">Campus</span><span id="modecap">Walking</span></div></div>
+  <div id="tourbar" class="panel hidden">
+    <div class="n" id="tourn">1</div>
+    <div><div class="t" id="tourt"></div><div class="s" id="tours"></div></div>
+    <div class="btns"><button id="tourprev" title="Previous stop (B)">‹</button><button id="tourgo" class="go" title="Teleport to this stop (G)">Go</button><button id="tournext" title="Next stop (N)">›</button></div>
+  </div>
+  <div id="prompt" class="panel hidden"></div>
+  <div id="toolbar">
+    <button id="b-search"><span class="kbd">/</span><span class="lbl">Search</span></button>
+    <button id="b-tour"><span class="kbd">T</span><span class="lbl">Tour</span></button>
+    <button id="b-progress"><span class="kbd">P</span><span class="lbl">Progress</span></button>
+    <button id="b-map"><span class="kbd">M</span><span class="lbl">Map</span></button>
+    <button id="b-drive"><span class="kbd">C</span><span class="lbl">Drive</span></button>
+    <button id="b-exit" class="hidden"><span class="kbd">X</span><span class="lbl">Exit building</span></button>
+    <button id="b-help"><span class="kbd">H</span><span class="lbl">Help</span></button>
+  </div>
+  <div id="toast" class="panel" style="opacity:0"></div>
+  <div id="reticle"></div>
+</div>
+
+<div id="start" class="veil hidden">
+  <div class="card panel">
+    <h1>Loyola Heights, Constitutional Edition</h1>
+    <p class="lede">Your Consti 1 finals syllabus as a campus you can walk and drive. Each district is a part of the syllabus, each building a topic, each floor a subtopic and each room a doctrine, with its cases on pedestals in syllabus order.</p>
+    <div class="stats" id="stats"></div>
+    <div class="legend" id="legend"></div>
+    <div class="keys">
+      <div><span class="kbd">W A S D</span> walk or drive</div>
+      <div><span class="kbd">Mouse</span> look (click the view to lock; drag also works)</div>
+      <div><span class="kbd">Shift</span> run or boost</div>
+      <div><span class="kbd">E</span> enter, open or use</div>
+      <div><span class="kbd">C</span> get in or out of the car</div>
+      <div><span class="kbd">T</span> guided tour, <span class="kbd">N</span>/<span class="kbd">B</span> next or back</div>
+      <div><span class="kbd">/</span> search and teleport</div>
+      <div><span class="kbd">F</span> mark a case mastered</div>
+    </div>
+    <div class="go"><button class="btn primary" id="startnew">Start at Gate 2</button><button class="btn hidden" id="startcont">Continue where you left off</button><button class="btn" id="starttour">Start the guided tour</button></div>
+  </div>
+</div>
+
+<div id="searchv" class="veil hidden"><div class="modal panel"><header><h2>Search and teleport</h2><button data-close>Esc</button></header><div class="body"><input type="search" id="q" placeholder="Case, doctrine, room or building, e.g. 'calling-out', 'Lagman', 'Gesù'" autocomplete="off"><ul class="results" id="results"></ul></div></div></div>
+<div id="liftv" class="veil hidden"><div class="modal panel"><header><h2 id="lifth">Lift</h2><button data-close>Esc</button></header><div class="body"><div class="floors" id="floors"></div></div></div></div>
+<div id="helpv" class="veil hidden"><div class="modal panel"><header><h2>How to use the palace</h2><button data-close>Esc</button></header><div class="body" id="helpbody"></div></div></div>
+<div id="bigmap" class="veil hidden"><div class="modal panel"><header><h2>Campus map: click a building to go there</h2><button data-close>Esc</button></header><div class="body"><canvas id="mapc" width="1600" height="1500"></canvas><div class="legend" id="legend2" style="margin-top:10px"></div></div></div></div>
+<div id="maptip" class="panel hidden"></div>
+
+<aside id="progressd" class="drawer panel hidden"><header><h2>Progress</h2><button data-close>Close</button></header><div class="body" id="progbody"></div></aside>
+<aside id="cased" class="drawer panel hidden"><header><h2 id="casehead">Case</h2><button data-close>Close</button></header><div class="body case" id="casebody"></div></aside>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
