@@ -1,0 +1,1556 @@
+{
+ "_about": "Part V-A Congress, batch A (composition, elections, organization, journals). Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "beg.f1.r1": {
+   "provision": "Art. VI, §5(1)–(2): the House has not more than 250 members unless fixed by law, elected from legislative districts and through a party-list system of registered national, regional and sectoral parties. Party-list representatives make up 20% of the House. R.A. 7941: a party with 2% of party-list votes gets one guaranteed seat, with a cap of three seats; remaining seats are allocated by the BANAT formula. Atong Paglaum (2013): national and regional parties need not represent the marginalized; sectoral parties do, and their nominees must belong to the sector or have a track record of advocacy."
+  },
+  "beg.f1.r2": {
+   "provision": "Art. VI, §6: a Representative must be a natural-born citizen, at least 25 years old on election day, able to read and write, and (except party-list representatives) a registered voter in the district and a resident of it for at least one year immediately before the election. §3: a Senator must be natural-born, at least 35, literate, a registered voter, and a resident of the Philippines for at least two years. Terms: Senators serve 6 years, at most two consecutive terms (§4); Representatives serve 3 years, at most three consecutive terms (§7); voluntary renunciation does not interrupt the term."
+  },
+  "coveredcourts.f1.r1": {
+   "provision": "Art. VI, §8: unless otherwise provided by law, the regular election of Senators and Representatives is held on the second Monday of May. §9: a vacancy may be filled by a special election, and the person elected serves only the unexpired term. R.A. 6645, as amended by R.A. 7166: COMELEC calls and holds the special election when the vacancy occurs at least 18 months (Senate) or one year (House) before the next regular election."
+  },
+  "mvp.f1.r1": {
+   "provision": "Art. VI, §16(1): the Senate elects its President and the House its Speaker by a majority vote of all their respective Members. Each House chooses such other officers as it deems necessary. The Constitution says nothing about how minority leaders are chosen; that is left to each House."
+  },
+  "mvp.f2.r1": {
+   "provision": "Art. VI, §16(2): a majority of each House constitutes a quorum to do business, but a smaller number may adjourn from day to day and compel the attendance of absent Members. A quorum is based on the Members within the Court’s coercive jurisdiction (Avelino v. Cuenco)."
+  },
+  "mvp.f3.r1": {
+   "provision": "Art. VI, §16(3): each House may determine the rules of its proceedings. Courts will not void an act merely because a House violated its own internal rules, unless constitutional requirements or private rights are at stake."
+  },
+  "mvp.f4.r1": {
+   "provision": "Art. VI, §16(3): each House may punish its Members for disorderly behavior and, with the concurrence of two-thirds of all its Members, suspend or expel a Member. A suspension cannot exceed 60 days. §11: no Member may be questioned or held liable in any other place for any speech or debate in Congress or its committees."
+  },
+  "mvp.f5.r1": {
+   "provision": "The enrolled bill, signed by the Senate President and the Speaker, certified by the secretaries of both Houses and approved by the President, is conclusive proof of its due enactment. Courts accept it out of respect for a co-equal branch (Mabanag v. Lopez Vito; Arroyo v. De Venecia)."
+  },
+  "mvp.f5.r2": {
+   "provision": "Art. VI, §16(4): each House keeps a Journal of its proceedings and publishes it from time to time, except parts that in its judgment require secrecy. The Journal is conclusive on the courts as to the matters it records, and courts take judicial notice of it (U.S. v. Pons)."
+  },
+  "mvp.f5.r3": {
+   "provision": "Matters that must be entered in the Journal: (1) the yeas and nays on the third and final reading of a bill (Art. VI, §26(2)); (2) the yeas and nays on any question at the request of one-fifth of the Members present (§16(4)); (3) the yeas and nays when a vetoed bill is reconsidered (§27(1)); and (4) the President’s objections to a vetoed bill (§27(1))."
+  },
+  "mvp.f5.r4": {
+   "provision": "Journal entry rule v. enrolled bill theory: as a rule, the enrolled bill prevails over the Journal. But the Journal controls on matters the Constitution requires it to record, and when the presiding officers withdraw their attestation, the courts may consult the Journal (Astorga v. Villegas). Courts will not go behind an enrolled bill to correct alleged drafting errors (Morales v. Subido)."
+  },
+  "mvp.f5.r5": {
+   "provision": "Art. VI, §16(4): each House also keeps a Record of its proceedings. The Congressional Record is the verbatim transcript of floor debates, unlike the Journal, which summarizes official acts. It is a useful aid for interpreting a law’s intent."
+  },
+  "mvp.f6.r1": {
+   "provision": "Art. VI, §15: Congress convenes once every year on the fourth Monday of July for its regular session, unless a different date is fixed by law. It continues as long as it sees fit until 30 days before the opening of its next regular session, excluding Saturdays, Sundays and legal holidays."
+  },
+  "mvp.f6.r2": {
+   "provision": "Art. VI, §15: the President may call a special session at any time. Congress also convenes without a call: on the third day after the offices of President and Vice-President both become vacant (Art. VII, §10), and within 24 hours after a proclamation of martial law or suspension of the writ if it is not in session (Art. VII, §18)."
+  },
+  "mvp.f6.r3": {
+   "provision": "Joint sessions: canvassing the votes for President and Vice-President and breaking a tie (Art. VII, §4); confirming a Vice-President nominee (§9) and deciding the President’s disability (§11), voting separately; revoking or extending martial law or the suspension of the writ, voting jointly (§18); declaring a state of war by ⅔ of both Houses voting separately (Art. VI, §23(1)); and proposing constitutional amendments (Art. XVII)."
+  }
+ },
+ "cases": {
+  "atong-paglaum-inc-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "The party-list system aims to democratize political power. It is open to national, regional and sectoral parties; national and regional parties need not represent the marginalized and underrepresented or organize along sectoral lines. Sectoral parties must represent their sector, and their nominees must belong to it or have a track record of advocacy for it. A party is not disqualified if at least one nominee remains qualified.",
+   "facts": "For the 2013 elections, COMELEC denied or cancelled the registration of 52 party-list groups, mostly for failing to represent a marginalized sector or for their nominees’ lack of qualifications under Ang Bagong Bayani and BANAT. The groups sought certiorari.",
+   "issue": "Did COMELEC gravely abuse its discretion in disqualifying the groups?",
+   "ruling": "No, since COMELEC followed prevailing jurisprudence. But the Court laid down six new parameters and remanded all 54 petitions to COMELEC to apply them (Carpio, J., April 2, 2013).",
+   "mnemonic": {
+    "hook": "A party-list bus finally lets in not just sector jeepneys but national and regional parties too. The conductor holds a six-step ticket: the six parameters.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0,
+      "z": 0.05,
+      "text": "PARTY-LIST BUS",
+      "c": "#2980b9"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "NATIONAL"
+     },
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0.3,
+      "role": "juan",
+      "s": 0.7,
+      "text": "SECTOR"
+     },
+     {
+      "t": "sign",
+      "x": 0.38,
+      "z": 0.25,
+      "s": 0.6,
+      "text": "6 PARAMETERS"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge",
+      "text": "CARPIO"
+     }
+    ]
+   }
+  },
+  "abang-lingkod-party-list-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "Proof of a track record is not required for a sectoral party’s registration; a sectoral party need only show that it represents the marginalized and underrepresented. Due process requires only an opportunity to be heard, not a formal hearing.",
+   "facts": "Abang Lingkod, a party of peasant farmers and fisherfolk, had joined the 2010 elections. In reviewing its continuing qualification for 2013, COMELEC cancelled its registration for failing to prove a track record, partly because some submitted photos looked edited.",
+   "issue": "Did COMELEC gravely abuse its discretion in cancelling Abang Lingkod’s registration?",
+   "ruling": "Yes. Petition granted and registration reinstated (2013). Due process was observed, but track record is not a requirement after Atong Paglaum.",
+   "mnemonic": {
+    "hook": "A farmer shows COMELEC his calloused hands instead of a photo album. COMELEC rips up the album, but the Court says no album is needed.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "juan",
+      "text": "ABANG LINGKOD"
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.2,
+      "open": true,
+      "text": "TRACK RECORD?"
+     },
+     {
+      "t": "cross",
+      "x": 0,
+      "z": 0.25,
+      "y": 0.2,
+      "s": 0.45
+     },
+     {
+      "t": "check",
+      "x": 0.35,
+      "z": 0.2,
+      "y": 0.15,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NOT REQUIRED"
+     }
+    ]
+   }
+  },
+  "ang-ladlad-lgbt-party-v-comelec-2010": {
+   "src": "midterm",
+   "doctrine": "COMELEC cannot deny party-list registration on religious or moral grounds. Relying on the Bible and the Koran violates the non-establishment clause, and moral disapproval is not a legitimate state interest under equal protection. The sectors listed in R.A. 7941 are not exclusive; LGBT people may form a party.",
+   "facts": "Ang Ladlad, an LGBT organization, applied for party-list registration in 2009. COMELEC denied it, citing the Bible and the Koran and calling the group immoral, and said it failed to show a nationwide membership.",
+   "issue": "Did COMELEC violate the Constitution in denying Ang Ladlad’s registration?",
+   "ruling": "Yes. Petition granted; COMELEC was directed to accredit Ang Ladlad (Del Castillo, J., April 8, 2010).",
+   "mnemonic": {
+    "hook": "COMELEC waves a holy book to block a rainbow flag from the ballot. The judge snaps the book shut: no religion at the registration desk.",
+    "props": [
+     {
+      "t": "flag",
+      "x": -0.3,
+      "z": 0.15,
+      "kind": "x",
+      "text": "🏳️‍🌈 LADLAD"
+     },
+     {
+      "t": "book",
+      "x": 0.05,
+      "z": 0.15,
+      "text": "SCRIPTURE"
+     },
+     {
+      "t": "cross",
+      "x": 0.05,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.45
+     },
+     {
+      "t": "ballot",
+      "x": 0.35,
+      "z": 0.2,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NON-ESTABLISHMENT"
+     }
+    ]
+   }
+  },
+  "lokin-jr-v-comelec-2012": {
+   "src": "midterm",
+   "doctrine": "COMELEC has jurisdiction over intra-party leadership disputes as an incident of its power to register and regulate political parties, including deciding who may submit a party-list group’s nominees.",
+   "facts": "Two rival factions of the party-list group CIBAC each filed a certificate of nomination for the 2010 elections. Pia Derla’s faction filed one that included Luis Lokin, Jr. COMELEC upheld the National Council’s nominations and expunged Derla’s certificate.",
+   "issue": "Did COMELEC have jurisdiction, and did it gravely abuse its discretion in expunging Derla’s certificate?",
+   "ruling": "COMELEC had jurisdiction and did not gravely abuse its discretion. Petition dismissed (2012).",
+   "mnemonic": {
+    "hook": "Two CIBAC factions tug a single nomination envelope. COMELEC, as referee of party leadership, hands it to the National Council.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "text": "CIBAC NOMINEES"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "DERLA / LOKIN"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "NATIONAL COUNCIL"
+     },
+     {
+      "t": "stamp",
+      "x": 0,
+      "z": -0.2,
+      "text": "COMELEC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "INTRA-PARTY = COMELEC"
+     }
+    ]
+   }
+  },
+  "lico-v-comelec-2015": {
+   "src": "midterm",
+   "doctrine": "Once a party-list nominee has been proclaimed, taken the oath and assumed office, questions about his membership and qualifications belong to the HRET, not COMELEC. COMELEC may still decide the party’s leadership dispute.",
+   "facts": "Atty. Isidro Lico was the first nominee of Ating Koop and became its Representative. A rival faction (the Rimas Group) later expelled him from the party, and COMELEC upheld the expulsion while recognizing that faction’s leadership.",
+   "issue": "Does COMELEC have jurisdiction to rule on the expulsion of a sitting member of the House?",
+   "ruling": "No. Petition granted; the COMELEC resolutions upholding Lico’s expulsion were annulled (Sereno, C.J., 2015).",
+   "mnemonic": {
+    "hook": "Ating Koop tries to kick Lico out of his House seat. A gate labelled HRET stands between COMELEC and the House chamber.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": 0.15,
+      "role": "senator",
+      "text": "LICO",
+      "s": 0.7
+     },
+     {
+      "t": "gate",
+      "x": -0.1,
+      "z": -0.1,
+      "s": 0.75,
+      "closed": true,
+      "text": "HRET ONLY"
+     },
+     {
+      "t": "stamp",
+      "x": -0.42,
+      "z": 0.15,
+      "text": "COMELEC"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "SITTING MEMBER"
+     }
+    ]
+   }
+  },
+  "an-waray-party-list-v-comelec-2024": {
+   "src": "midterm",
+   "doctrine": "COMELEC has exclusive jurisdiction to cancel a party-list group’s registration (R.A. 7941, §6). HRET jurisdiction attaches only to contests about individual nominees who have become Members, which requires a valid proclamation, a valid oath and assumption of office.",
+   "facts": "An Waray won one guaranteed seat and an additional seat in the 2013 party-list elections. Its registration was later challenged before COMELEC, which cancelled it; An Waray argued that only the HRET could act once its nominees were proclaimed.",
+   "issue": "Which body has jurisdiction over the cancellation of a party-list group’s registration?",
+   "ruling": "COMELEC, not the HRET, because the cancellation concerns the group, not an individual Member (2024).",
+   "mnemonic": {
+    "hook": "An Waray’s registration certificate goes to COMELEC’s desk, while the HRET only handles the individual Members already seated in the chamber.",
+    "props": [
+     {
+      "t": "stamp",
+      "x": -0.1,
+      "z": 0.15,
+      "text": "CANCEL REG."
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "AN WARAY"
+     },
+     {
+      "t": "desk",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "senator",
+      "text": "MEMBER",
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "PARTY = COMELEC"
+     }
+    ]
+   }
+  },
+  "coalition-of-associations-of-senior-citizens-v-c-2013": {
+   "src": "midterm",
+   "doctrine": "Cancelling a party-list group’s registration for a ground COMELEC raised on its own, without notice or an opportunity to be heard, violates due process. An unimplemented term-sharing agreement among nominees does not justify cancellation.",
+   "facts": "The SENIOR CITIZENS party-list won a seat in 2010. Its nominees signed an “Irrevocable Covenant” to share the 3-year term, but it was never implemented. For the 2013 elections, COMELEC cancelled the group’s registration on the basis of the agreement, without first hearing it on that point.",
+   "issue": "Did COMELEC gravely abuse its discretion in cancelling the registration?",
+   "ruling": "Yes. The petitions were granted and the cancellation was annulled (Leonardo-De Castro, J., 2013).",
+   "mnemonic": {
+    "hook": "Two senior citizens tear a term-sharing ticket in half, but never ride with it. COMELEC cancels their bus pass without asking them, and the Court restores it.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "SENIOR CITIZENS",
+      "hair": "#ddd"
+     },
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "text": "TERM SHARING"
+     },
+     {
+      "t": "clock",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NO NOTICE = NO DUE PROCESS"
+     }
+    ]
+   }
+  },
+  "cocofed-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "A party-list group must submit at least five nominees before the election (R.A. 7941, §8). The requirement is mandatory, and failing it is a valid ground for cancellation; Atong Paglaum’s sixth parameter does not excuse it.",
+   "facts": "COCOFED, representing coconut farmers, submitted only two nominees for the 2013 party-list elections. COMELEC cancelled its registration.",
+   "issue": "Did COMELEC gravely abuse its discretion in cancelling COCOFED’s registration?",
+   "ruling": "No. Petition dismissed (Brion, J., Aug. 6, 2013).",
+   "mnemonic": {
+    "hook": "A coconut farmer shows up at the ballot with only two coconuts in a basket meant for five. COMELEC sends him home.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "juan",
+      "text": "COCOFED"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.2,
+      "s": 0.6,
+      "text": "🥥🥥 _ _ _"
+     },
+     {
+      "t": "ballot",
+      "x": 0.3,
+      "z": 0.05
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "AT LEAST 5 NOMINEES"
+     }
+    ]
+   }
+  },
+  "duterte-youth-v-comelec-2024": {
+   "src": "midterm",
+   "doctrine": "Rules on the substitution of party-list nominees are substantive and remain mandatory even after the election. Otherwise a party could simply wait until after the election to substitute its nominees and avoid COMELEC’s deadlines.",
+   "facts": "COMELEC Resolution No. 10690 set deadlines for withdrawing and substituting party-list nominees. After the 2022 elections, P3PWD party-list replaced its entire slate of nominees past the deadline, and COMELEC approved it. Duterte Youth challenged the approval.",
+   "issue": "Was COMELEC’s approval of P3PWD’s late substitution valid?",
+   "ruling": "No. The substitution petition was granted and COMELEC’s minute resolution was voided (2024). The Court relaxed standing because of transcendental importance.",
+   "mnemonic": {
+    "hook": "P3PWD swaps its whole team after the final whistle. The referee’s clock already says time’s up: no substitutions after the game.",
+    "props": [
+     {
+      "t": "clock",
+      "x": 0,
+      "z": 0.1
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "P3PWD"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "DUTERTE YOUTH"
+     },
+     {
+      "t": "stamp",
+      "x": 0.1,
+      "z": -0.25,
+      "text": "VOID"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "DEADLINE IS SUBSTANTIVE"
+     }
+    ]
+   }
+  },
+  "araro-v-comelec-2013": {
+   "src": "midterm",
+   "doctrine": "The divisor for computing a party-list group’s vote share is the total valid votes cast for party-list candidates, including votes for groups later disqualified but excluding invalid or spoiled ballots. A later disqualification cannot retroactively void votes cast in good faith.",
+   "facts": "ARARO ranked 50th in the 2010 party-list elections and argued that the divisor should include all votes cast, including those not cast for any party-list group, which would change the seat allocation.",
+   "issue": "What is the proper divisor for determining a party-list group’s percentage of votes?",
+   "ruling": "The case was moot, but the Court laid down the formula: valid party-list votes, including those for groups later disqualified (Leonen, J., 2013).",
+   "mnemonic": {
+    "hook": "A calculator divides a pile of ballots. Spoiled ballots go to the trash; votes for later-disqualified parties stay in the pile.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": -0.2,
+      "z": 0.05,
+      "text": "VALID VOTES"
+     },
+     {
+      "t": "fire",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "envelope",
+      "x": 0.3,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.6,
+      "text": "SPOILED"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "DIVISOR"
+     }
+    ]
+   }
+  },
+  "aksyon-magsasaka-partido-tinig-ng-masa-v-comelec-2015": {
+   "src": "midterm",
+   "doctrine": "As a rule, a proclamation based on an incomplete canvass is void. But under §233 of the Omnibus Election Code, COMELEC may proclaim winners if the missing returns would not affect the results.",
+   "facts": "In the 2013 party-list canvass, COMELEC, as the National Board of Canvassers, proclaimed initial winners and allocated seats before all returns were counted. AKMA-PTM and ABANTE KA, which narrowly missed seats, questioned the early proclamation.",
+   "issue": "Did COMELEC gravely abuse its discretion by proclaiming winners on an incomplete canvass?",
+   "ruling": "No. Petition dismissed (2015).",
+   "mnemonic": {
+    "hook": "COMELEC proclaims winners while a few ballot boxes are still on the truck. The math says those boxes can’t change the podium.",
+    "props": [
+     {
+      "t": "truck",
+      "x": -0.2,
+      "z": 0.05,
+      "text": "LATE RETURNS",
+      "s": 0.8
+     },
+     {
+      "t": "trophy",
+      "x": 0.25,
+      "z": 0.1
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "AKMA-PTM"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "§233 OEC"
+     }
+    ]
+   }
+  },
+  "albano-v-comelec-2023": {
+   "src": "midterm",
+   "doctrine": "The phrase in R.A. 7941, §8, barring a person who lost in the immediately preceding election from being a party-list nominee, violates equal protection; it rests on no substantial distinction. Congress may set party-list qualifications, but not arbitrarily.",
+   "facts": "R.A. 7941, §8, and COMELEC Resolution No. 10717 disqualified candidates who lost in the 2019 elections from being nominated by party-list groups in 2022. Glenn Albano, a losing 2019 candidate nominated by a sectoral party, challenged the ban.",
+   "issue": "Is the ban on losing candidates as party-list nominees constitutional?",
+   "ruling": "No. Petitions granted; the phrase and the implementing COMELEC provisions were declared unconstitutional (2023).",
+   "mnemonic": {
+    "hook": "A loser’s badge gets stamped on Albano’s forehead to keep him off the party-list. The Court peels it off: losing isn’t a disqualification.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": -0.05,
+      "role": "civilian",
+      "text": "ALBANO"
+     },
+     {
+      "t": "medal",
+      "x": -0.3,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.7,
+      "text": "LOSER"
+     },
+     {
+      "t": "cross",
+      "x": -0.3,
+      "z": 0.2,
+      "y": 0.45,
+      "s": 0.45
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "R.A. 7941 §8"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "EQUAL PROTECTION"
+     }
+    ]
+   }
+  },
+  "aquino-v-comelec-1995": {
+   "src": "midterm",
+   "doctrine": "A congressional candidate who fails the one-year residency requirement is disqualified. COMELEC keeps jurisdiction even after the election, since the HRET acquires jurisdiction only over Members. The ineligibility of the winner does not entitle the second placer to be declared elected.",
+   "facts": "Agapito Aquino filed a COC for Representative of Makati’s new second district, stating he had lived there for 10 months; he later amended it to one year and 13 days. He leased a condominium there, while his domicile was in Concepcion, Tarlac. He won, but COMELEC suspended his proclamation and disqualified him.",
+   "issue": "Did Aquino satisfy the one-year residency requirement, and should the second placer be proclaimed?",
+   "ruling": "No on both. Petition dismissed (Kapunan, J., 1995).",
+   "mnemonic": {
+    "hook": "Aquino rents a Makati condo for 10 months and calls it home. His real house is in Tarlac, and the runner-up can’t climb into his seat either.",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.3,
+      "z": -0.05,
+      "s": 0.55
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "TARLAC"
+     },
+     {
+      "t": "house",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.45,
+      "c": "#ecf0f1"
+     },
+     {
+      "t": "calendar",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "10 MOS."
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": -0.25,
+      "role": "senator",
+      "text": "AQUINO"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO 2ND PLACER"
+     }
+    ]
+   }
+  },
+  "marcos-v-comelec-1995": {
+   "src": "midterm",
+   "doctrine": "Residence for election purposes means domicile. A domicile of origin is not lost by marriage or by living elsewhere unless all three requisites of a change are shown; Imelda Marcos’s domicile in Tacloban/Tolosa, Leyte, was never abandoned. An honest mistake in the COC does not defeat the actual period of residence.",
+   "facts": "Imelda Romualdez-Marcos filed her COC for Representative of Leyte’s First District, initially stating she had lived there for 7 months. Rival Cirilo Montejo sought her disqualification. COMELEC ruled she lacked the one-year residency and later suspended her proclamation although she won.",
+   "issue": "Did Imelda Marcos satisfy the one-year residency requirement?",
+   "ruling": "Yes. Petition granted; COMELEC’s resolutions were set aside and it was ordered to proclaim her (Kapunan, J., 1995).",
+   "mnemonic": {
+    "hook": "Imelda’s shoes have been parked in Tacloban since childhood. Marriage moved her body to Manila, but her shoes never left Leyte.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "TACLOBAN"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "IMELDA",
+      "c": "#c0392b",
+      "hair": "#111"
+     },
+     {
+      "t": "heart",
+      "x": 0.05,
+      "z": 0.2,
+      "y": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "DOMICILE OF ORIGIN"
+     }
+    ]
+   }
+  },
+  "mangudadatu-v-comelec-2025": {
+   "src": "midterm",
+   "doctrine": "An incumbent elected official who keeps discharging duties in his locality cannot validly acquire a new domicile elsewhere just to meet a residency requirement. The Court abandoned the second-placer rule: when a winner’s COC is cancelled, the Local Government Code’s rules on succession apply.",
+   "facts": "Pax Ali Mangudadatu, the sitting mayor of Datu Abdullah Sangki, Maguindanao, filed a COC for governor of Sultan Kudarat, claiming residence in Lutayan for 1 year and 8 months. A rival sought to cancel his COC for false material representation.",
+   "issue": "Did COMELEC gravely abuse its discretion in cancelling the COC, and who takes over?",
+   "ruling": "No grave abuse; the cancellation stands. The second-placer rule was abandoned in favor of succession under the LGC (April 22, 2025).",
+   "mnemonic": {
+    "hook": "A mayor sits on his own town’s chair while pretending to live in the next province. The second placer reaches for the seat, but the vice-governor steps in.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.25,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0.15,
+      "role": "senator",
+      "text": "MAYOR PAX ALI",
+      "s": 0.7
+     },
+     {
+      "t": "house",
+      "x": 0.25,
+      "z": 0,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "SULTAN KUDARAT?"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO 2ND PLACER: SUCCESSION"
+     }
+    ]
+   }
+  },
+  "banas-nograles-v-comelec-2019": {
+   "src": "midterm",
+   "doctrine": "“Unless otherwise provided by law” in Art. VI, §8 covers only two situations: when a law itself fixes another election date, or when a law delegates the setting of the date to COMELEC. Without either, COMELEC cannot fix its own date for a congressional election.",
+   "facts": "R.A. 11243 (2019) created a lone legislative district for General Santos City, effective in the next national and local elections. COMELEC Resolution No. 10524 nonetheless scheduled an election for the new district on its own timetable. Rep. Bañas-Nograles of South Cotabato’s First District challenged it.",
+   "issue": "Could COMELEC set the date of the new district’s first election?",
+   "ruling": "No. Petition granted and Resolution No. 10524 declared void (2019).",
+   "mnemonic": {
+    "hook": "COMELEC pencils in its own election day on the calendar, but the Constitution’s calendar already circles the second Monday of May.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": 0,
+      "z": 0.05,
+      "text": "2nd MON. OF MAY"
+     },
+     {
+      "t": "stamp",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "RES. 10524 VOID"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "BAÑAS-NOGRALES"
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "GENSAN DISTRICT"
+     }
+    ]
+   }
+  },
+  "hagedorn-v-house-of-representatives-2025": {
+   "src": "midterm",
+   "doctrine": "Under R.A. 6645, as amended by R.A. 7166, COMELEC must call and hold a special election to fill a permanent vacancy in Congress, even without a House or Senate resolution certifying the vacancy. Appointing a “legislative caretaker” is no substitute.",
+   "facts": "Rep. Edward Hagedorn of Palawan’s Third District died in October 2023. Instead of a special election, the House designated Speaker Romualdez as caretaker of the district. Petitioners sought to compel a special election.",
+   "issue": "Must COMELEC hold a special election even without a House certification of vacancy?",
+   "ruling": "Yes. The case was moot by 2025, but the Court ruled to set controlling principles (April 22, 2025).",
+   "mnemonic": {
+    "hook": "Palawan’s House seat sits empty while the Speaker drapes a CARETAKER sign over it. COMELEC is handed a ballot box and told to call the special election itself.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": 0.2,
+      "s": 0.5,
+      "text": "CARETAKER"
+     },
+     {
+      "t": "ballot",
+      "x": 0.3,
+      "z": 0.15,
+      "text": "SPECIAL ELECTION"
+     },
+     {
+      "t": "cross",
+      "x": -0.2,
+      "z": 0.25,
+      "y": 0.4,
+      "s": 0.4
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "R.A. 7166"
+     }
+    ]
+   }
+  },
+  "santiago-v-guingona-1998": {
+   "src": "midterm",
+   "doctrine": "The Constitution requires the Senate President to be elected by a majority of all Senators but is silent on the minority leader. Senators who did not vote for the winner do not automatically become the minority, nor is the losing candidate automatically minority leader; choosing officers is an internal matter for the Senate.",
+   "facts": "When the 11th Congress opened in 1998, Senator Fernan was elected Senate President, 20–2. Senators Tatad and Santiago, who voted for Tatad, claimed to be the minority, with Tatad as its leader. The senators of the LAMMP party, a minority of the chamber, instead chose Senator Guingona as minority leader.",
+   "issue": "Did Guingona usurp the position of minority leader?",
+   "ruling": "No. Petition dismissed (Panganiban, J., Nov. 18, 1998).",
+   "mnemonic": {
+    "hook": "Tatad and Santiago plant a MINORITY flag on two chairs, but the rest of the minority picks Guingona. The Constitution’s rulebook page on minority leaders is blank.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.3,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "chair",
+      "x": -0.05,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": 0.15,
+      "role": "senator",
+      "text": "TATAD",
+      "s": 0.7
+     },
+     {
+      "t": "book",
+      "x": 0.35,
+      "z": 0.2,
+      "open": true,
+      "text": "MINORITY LEADER: ___"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "senator",
+      "text": "GUINGONA"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "INTERNAL MATTER"
+     }
+    ]
+   }
+  },
+  "baguilat-v-alvarez-2017": {
+   "src": "midterm",
+   "doctrine": "Electing and recognizing the House Minority Leader is an internal legislative matter under the House’s sole control. Without a clear showing of grave abuse of discretion, the Court will not intrude, and mandamus does not lie because no law specifically requires the House to recognize a particular member.",
+   "facts": "At the opening of the 17th Congress in 2016, Rep. Danilo Suarez, allegedly backed by members “lent” by the supermajority, was recognized as Minority Leader. Rep. Teddy Baguilat, who had run for Speaker, claimed he should be Minority Leader and sought mandamus.",
+   "issue": "Can the Court compel the House to recognize Baguilat as Minority Leader?",
+   "ruling": "No. Petition dismissed (Perlas-Bernabe, J., July 25, 2017).",
+   "mnemonic": {
+    "hook": "Baguilat knocks on the Court’s door with a mandamus hammer, but the House’s door is locked from the inside: its own rules, its own minority.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0.05,
+      "z": -0.05,
+      "s": 0.8,
+      "closed": true,
+      "text": "HOUSE RULES"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.05,
+      "role": "senator",
+      "text": "BAGUILAT"
+     },
+     {
+      "t": "gavel",
+      "x": -0.2,
+      "z": 0.25
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "SUAREZ"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NO MANDAMUS"
+     }
+    ]
+   }
+  },
+  "avelino-v-cuenco-1949": {
+   "src": "midterm",
+   "doctrine": "A majority of “each House” for quorum means a majority of the Members within the coercive jurisdiction of the House, not of all elected Members. With 23 Senators in the country (one was abroad), 12 constituted a quorum, so Cuenco’s election as Senate President was valid.",
+   "facts": "On February 21, 1949, as Senators Tañada and Sanidad were about to air charges against Senate President Avelino, Avelino and his allies walked out. The 12 Senators who remained elected Mariano Cuenco as acting Senate President. One of the 24 Senators was in the United States.",
+   "issue": "Was there a quorum, and is Cuenco the lawful Senate President?",
+   "ruling": "The Court first declined jurisdiction (6–4), then on reconsideration took it and held that 12 of 23 Senators was a quorum, so Cuenco was validly elected (1949).",
+   "mnemonic": {
+    "hook": "Avelino storms out of the Senate hall, while 12 senators keep counting heads. The 24th senator is sunbathing in America, so 12 out of 23 is enough.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "senator",
+      "text": "CUENCO",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.45,
+      "z": 0.2,
+      "role": "senator",
+      "text": "AVELINO",
+      "s": 0.8
+     },
+     {
+      "t": "arrow",
+      "x": -0.3,
+      "z": 0.3,
+      "y": 0.1,
+      "ry": 3.14,
+      "s": 0.6
+     },
+     {
+      "t": "plane",
+      "x": 0.35,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.4,
+      "s": 0.55,
+      "text": "12 OF 23"
+     }
+    ]
+   }
+  },
+  "tinio-v-duterte-2023": {
+   "src": "midterm",
+   "doctrine": "Once a quorum is validly established and recorded in the Journal at the start of a session, it is presumed to continue unless a member raises a point of order and a roll call shows otherwise under the House rules.",
+   "facts": "Petitioners, including Rep. Antonio Tinio and other legislators, challenged the TRAIN Act (R.A. 10963), arguing that the House ratified the bicameral conference report without a quorum and in violation of its rules.",
+   "issue": "Was the TRAIN Act validly enacted?",
+   "ruling": "Yes. The petitions were denied; quorum was presumed to continue, and the enrolled bill was conclusive (2023).",
+   "mnemonic": {
+    "hook": "At roll call, the House is full. Some lawmakers sneak out for merienda, but nobody calls a recount, so the quorum stands.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "chair",
+      "x": 0.05,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "chair",
+      "x": 0.3,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.2,
+      "role": "senator",
+      "text": "TINIO"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "TRAIN LAW"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "QUORUM PRESUMED"
+     }
+    ]
+   }
+  },
+  "pacete-v-commission-on-appointments-1971": {
+   "src": "midterm",
+   "doctrine": "Courts may interpret the internal rules of the Commission on Appointments when their construction affects private rights. A motion for reconsideration filed by a single member, never voted on, does not undo a confirmation, and it lapses when Congress adjourns sine die.",
+   "facts": "Felizardo Pacete was given an ad interim appointment as municipal judge of Pigcawayan, Cotabato, in 1964. The Commission on Appointments confirmed it, but a senator then filed a motion to reconsider that was never acted on. The Commission’s secretary refused to issue a certificate of confirmation.",
+   "issue": "Did the unacted motion for reconsideration set aside Pacete’s confirmation?",
+   "ruling": "No. Mandamus and prohibition granted; the certificate of confirmation must be issued (Fernando, J., 1971).",
+   "mnemonic": {
+    "hook": "A lone senator throws a motion pebble at Pacete’s confirmation certificate, but the pebble drops harmlessly when Congress’s session clock runs out.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "text": "CONFIRMED ✓"
+     },
+     {
+      "t": "gate",
+      "x": 0.35,
+      "z": -0.1,
+      "s": 0.7,
+      "text": "CA"
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": 0.2,
+      "role": "senator",
+      "text": "MOVANT",
+      "s": 0.7
+     },
+     {
+      "t": "clock",
+      "x": -0.3,
+      "z": 0.2,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.25,
+      "role": "judge",
+      "text": "PACETE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT VOTED = NO EFFECT"
+     }
+    ]
+   }
+  },
+  "arroyo-v-de-venecia-1997": {
+   "src": "midterm",
+   "doctrine": "An act of Congress cannot be voided merely because a House violated its own internal rules of procedure. Such rules are not constitutional requirements, and the enrolled bill is conclusive on the courts.",
+   "facts": "Rep. Joker Arroyo and other House members challenged R.A. 8240, the “sin tax” law on beer and cigarettes. They claimed the bicameral report was approved in a rush, while Arroyo was asking whether there was a quorum, in violation of House rules.",
+   "issue": "Was R.A. 8240 invalidly enacted because the House violated its rules?",
+   "ruling": "No. Petition dismissed (Mendoza, J., Aug. 14, 1997).",
+   "mnemonic": {
+    "hook": "The Speaker bangs the gavel on the sin-tax law while Arroyo is still asking “Is there a quorum?” A beer bottle and cigarette sit on the enrolled bill, which is still conclusive.",
+    "props": [
+     {
+      "t": "gavel",
+      "x": 0,
+      "z": 0.15
+     },
+     {
+      "t": "scroll",
+      "x": 0.3,
+      "z": 0.05,
+      "text": "R.A. 8240 SIN TAX"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "ARROYO"
+     },
+     {
+      "t": "bubble",
+      "x": -0.42,
+      "z": -0.1,
+      "r": 0.15,
+      "y": 0.75
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "INTERNAL RULES ≠ CONSTITUTION"
+     }
+    ]
+   }
+  },
+  "alejandrino-v-quezon-1924": {
+   "src": "midterm",
+   "doctrine": "Each department is distinct and not directly subject to another’s control. The Court cannot compel the Senate by mandamus to reinstate a suspended Senator, even if the suspension may have been beyond the Senate’s power.",
+   "facts": "In 1924 the Senate, through a resolution, deprived Senator Jose Alejandrino, an appointive senator, of his privileges and salary for one year for disorderly conduct after he assaulted a fellow senator. Alejandrino sought mandamus and injunction against the Senate President and members.",
+   "issue": "Can the Court order the Senate to restore Alejandrino’s privileges?",
+   "ruling": "No. Petition dismissed for lack of jurisdiction (Malcolm, J., 1924).",
+   "mnemonic": {
+    "hook": "Alejandrino tries to climb back into his Senate chair, but the Court can only watch through a window; it has no key to the Senate’s door.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "lock",
+      "x": 0.2,
+      "z": 0.15,
+      "y": 0.3,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0,
+      "role": "senator",
+      "text": "ALEJANDRINO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NO MANDAMUS VS. SENATE"
+     }
+    ]
+   }
+  },
+  "osmena-v-pendatun-1960": {
+   "src": "midterm",
+   "doctrine": "Parliamentary immunity protects Members from being questioned in any other place for speeches in Congress, but they may still be disciplined by their own House. Each House is the judge of what is disorderly behavior, and the courts will not interfere.",
+   "facts": "On June 23, 1960, Rep. Sergio Osmeña, Jr. delivered a privilege speech accusing President Garcia of selling pardons and favors. The House created a special committee, found him guilty of disorderly behavior and suspended him for 15 months. Osmeña sought to stop it.",
+   "issue": "Can the House discipline Osmeña for his speech, and can the Court review it?",
+   "ruling": "Yes, the House may discipline him; the Court will not interfere. Petition dismissed (Bengzon, J., 1960).",
+   "mnemonic": {
+    "hook": "Osmeña blasts the President through a megaphone in the House. Outside, the courthouse can’t touch him, but inside, his colleagues lock him out for 15 months.",
+    "props": [
+     {
+      "t": "megaphone",
+      "x": -0.2,
+      "z": 0.15,
+      "text": "PARDONS FOR SALE!"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "OSMEÑA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "GARCIA"
+     },
+     {
+      "t": "calendar",
+      "x": 0.25,
+      "z": 0.2,
+      "text": "15 MOS."
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "HOUSE DISCIPLINES ITS OWN"
+     }
+    ]
+   }
+  },
+  "de-venecia-v-sandiganbayan-2002": {
+   "src": "midterm",
+   "doctrine": "The suspension pendente lite of a public officer charged under the Anti-Graft Law (R.A. 3019, §13) is mandatory and preventive, not a penalty. Applying it to a Member of Congress does not encroach on the House’s power to discipline its Members, which is punitive.",
+   "facts": "Rep. Ceferino Paredes, Jr. was charged before the Sandiganbayan with violating R.A. 3019. The Sandiganbayan ordered Speaker Jose de Venecia to suspend him for 90 days. The Speaker resisted, invoking the House’s exclusive power to discipline its members.",
+   "issue": "Can the Sandiganbayan order the suspension of a sitting Member of Congress?",
+   "ruling": "Yes. The suspension is preventive and valid (2002).",
+   "mnemonic": {
+    "hook": "The Sandiganbayan hands the Speaker a 90-day pause button for Rep. Paredes. The Speaker protests, but a pause is not a punishment.",
+    "props": [
+     {
+      "t": "clock",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.3,
+      "s": 0.5,
+      "text": "90-DAY PAUSE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "DE VENECIA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "PAREDES"
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.38,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.3,
+      "s": 0.5,
+      "text": "PREVENTIVE"
+     }
+    ]
+   }
+  },
+  "pobre-v-defensor-santiago-2009": {
+   "src": "midterm",
+   "doctrine": "A Member of Congress cannot be questioned in any other place for any speech or debate in Congress (Art. VI, §11). The Court cannot discipline a senator-lawyer for statements made in a privilege speech, though such statements may be dealt with by her own chamber.",
+   "facts": "In a 2006 privilege speech, Senator Miriam Defensor-Santiago said she wanted to “spit on the face” of Chief Justice Panganiban and called the Supreme Court a “court of idiots.” Antero Pobre filed a disbarment complaint against her.",
+   "issue": "Can the Court discipline Senator Santiago as a lawyer for her privilege speech?",
+   "ruling": "No. The complaint was dismissed, though the Court strongly disapproved of her language (Velasco, J., 2009).",
+   "mnemonic": {
+    "hook": "Miriam rants inside a soundproof bubble on the Senate floor. Pobre bangs on the glass, but whatever she said inside, the Court can’t sanction.",
+    "props": [
+     {
+      "t": "bubble",
+      "x": -0.15,
+      "z": 0,
+      "r": 0.32
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0,
+      "role": "senator",
+      "text": "SANTIAGO",
+      "s": 0.65,
+      "c": "#8e44ad"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "POBRE"
+     },
+     {
+      "t": "envelope",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "DISBARMENT"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "SPEECH & DEBATE"
+     }
+    ]
+   }
+  },
+  "pimentel-v-senate-committee-of-the-whole-2011": {
+   "src": "midterm",
+   "doctrine": "The Senate may refer an ethics complaint against a senator to the Committee of the Whole, but due process requires that the rules governing that committee be published before it proceeds. The transfer from the Ethics Committee did not violate equal protection.",
+   "facts": "Senator Lacson exposed a ₱200-million double insertion for the C-5 Road Extension in the 2008 budget, allegedly benefiting Senator Manuel Villar. The ethics complaint against Villar was moved from the Ethics Committee to the Senate Committee of the Whole, which adopted the Ethics Committee’s rules but did not publish them.",
+   "issue": "Was the referral to the Committee of the Whole valid?",
+   "ruling": "Granted in part: the referral takes effect only upon publication of the Committee of the Whole’s rules (Carpio, J., March 8, 2011).",
+   "mnemonic": {
+    "hook": "A C-5 road appears twice in the budget. Villar’s case is wheeled into a huge committee room, but the door won’t open until its rulebook is printed.",
+    "props": [
+     {
+      "t": "truck",
+      "x": -0.2,
+      "z": 0.05,
+      "text": "C-5 × 2",
+      "s": 0.8
+     },
+     {
+      "t": "printer",
+      "x": 0.25,
+      "z": 0.15,
+      "text": "PUBLISH RULES"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "VILLAR"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.25,
+      "role": "senator",
+      "text": "PIMENTEL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "COMMITTEE OF THE WHOLE"
+     }
+    ]
+   }
+  },
+  "council-of-teachers-and-staff-of-colleges-and-un-2018": {
+   "src": "midterm",
+   "doctrine": "Under the enrolled bill doctrine, a bill signed by the presiding officers and the President is conclusive proof of due enactment unless the attestation is withdrawn. The K to 12 laws are valid exercises of police power, pass the rational basis test and do not violate academic freedom.",
+   "facts": "R.A. 10533 (Enhanced Basic Education Act of 2013) added kindergarten and two years of senior high school. Teachers’ groups and others challenged it and related laws and issuances, raising defects in its enactment, undue delegation and violations of rights.",
+   "issue": "Is the K to 12 law validly enacted and constitutional?",
+   "ruling": "Yes. The consolidated petitions were denied (Jardeleza, J., Oct. 9, 2018).",
+   "mnemonic": {
+    "hook": "Teachers try to peek behind the signed K-12 law, but the Speaker’s and Senate President’s signatures glue the pages shut: enrolled bill.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.15,
+      "text": "K TO 12 LAW"
+     },
+     {
+      "t": "stamp",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "SIGNED ✓✓"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "COTESCUP"
+     },
+     {
+      "t": "ladder",
+      "x": 0.3,
+      "z": -0.1,
+      "h": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "ENROLLED BILL"
+     }
+    ]
+   }
+  },
+  "united-states-v-pons-1916": {
+   "src": "midterm",
+   "doctrine": "Courts must take judicial notice of legislative journals, and the journals are conclusive. Courts will not admit outside evidence to contradict a journal’s clear statement of when the legislature adjourned.",
+   "facts": "Juan Pons was convicted under Act No. 2381, an anti-opium law passed during a 1914 special session that had to end by midnight of February 28. Pons argued the Act was actually passed after midnight on March 1, so it was void, and offered outside evidence.",
+   "issue": "May the courts look beyond the legislative journal to determine when Act No. 2381 was passed?",
+   "ruling": "No. The journal showed passage on February 28; the conviction was affirmed (1916).",
+   "mnemonic": {
+    "hook": "The legislature’s clock hands are frozen at 11:59 PM in the journal. Pons points to a different clock, but the Court reads only the journal.",
+    "props": [
+     {
+      "t": "clock",
+      "x": -0.2,
+      "z": 0.1
+     },
+     {
+      "t": "book",
+      "x": 0.2,
+      "z": 0.15,
+      "open": true,
+      "text": "JOURNAL: FEB 28"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "prisoner",
+      "text": "PONS"
+     },
+     {
+      "t": "pill",
+      "x": -0.4,
+      "z": 0.25,
+      "text": "OPIUM"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "JOURNAL IS CONCLUSIVE"
+     }
+    ]
+   }
+  },
+  "astorga-v-villegas-1974": {
+   "src": "midterm",
+   "doctrine": "Attestation by the presiding officers is only a mode of authentication, not an essential part of enactment. When the Senate President and the Chief Executive withdrew their signatures after discovering the enrolled text was not what the Senate approved, the Court could consult the Journal, which showed the bill was not duly passed.",
+   "facts": "House Bill No. 9266, redefining the powers of Manila’s Vice-Mayor, was amended on the Senate floor (Tolentino amendments), but the enrolled copy carried committee amendments instead. It was signed as R.A. 4065. Senate President Puyat and President Macapagal later withdrew their signatures, and Mayor Villegas refused to follow the law.",
+   "issue": "Was R.A. 4065 validly enacted?",
+   "ruling": "No. It was declared not duly enacted and never became law (1974).",
+   "mnemonic": {
+    "hook": "The Senate President uses an eraser on his own signature on a bill. With the stamp gone, the judge opens the Journal and finds the bill never truly passed.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": -0.1,
+      "z": 0.05,
+      "text": "R.A. 4065"
+     },
+     {
+      "t": "eraser",
+      "x": -0.1,
+      "z": 0.2,
+      "y": 0.25,
+      "rz": 0.4,
+      "text": "SIGNATURE"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "open": true,
+      "text": "JOURNAL"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "PUYAT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT DULY ENACTED"
+     }
+    ]
+   }
+  },
+  "morales-v-subido-1969": {
+   "src": "midterm",
+   "doctrine": "Courts cannot go behind an enrolled bill to correct an alleged deletion made during engrossment. The remedy for such errors lies with Congress, not with judicial reading of drafts or page proofs.",
+   "facts": "The Police Act of 1966 (R.A. 4864) set qualifications for chiefs of police. Morales, who lacked a college degree, claimed a phrase allowing high school graduates with police experience had been deleted without authority during engrossment, and sought to be appointed chief of police of Manila.",
+   "issue": "Can the Court look behind the enrolled bill to restore the deleted phrase?",
+   "ruling": "No. The motions for reconsideration were denied (Castro, J., 1969).",
+   "mnemonic": {
+    "hook": "Morales digs through Congress’s wastebasket for a crumpled draft. The judge points to the enrolled bill on the wall: that’s the only text that counts.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0.25,
+      "z": 0.05,
+      "text": "R.A. 4864 (ENROLLED)"
+     },
+     {
+      "t": "chest",
+      "x": -0.2,
+      "z": 0.1,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "police",
+      "text": "MORALES"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO PEEKING BEHIND"
+     }
+    ]
+   }
+  }
+ }
+}
