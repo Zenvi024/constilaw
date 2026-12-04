@@ -1,0 +1,1474 @@
+{
+ "_about": "Part III: Judicial Review. Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "delacosta.f1.r1": {
+   "provision": "Separation of powers: legislative power is vested in Congress (Art. VI, §1), executive power in the President (Art. VII, §1), and judicial power in the courts (Art. VIII, §1). Each department is supreme within its own sphere and must be left alone to discharge its duties, subject to checks and balances. Congress may not delegate its powers without a complete law and a sufficient standard."
+  },
+  "arete.f1.r1": {
+   "provision": "Art. VIII, §1(2): judicial power includes the duty to settle actual controversies involving legally demandable and enforceable rights, and to determine whether any branch committed grave abuse of discretion amounting to lack or excess of jurisdiction. §5(2)(a): the Supreme Court reviews the constitutionality of any treaty, law, ordinance or regulation. Angara: judicial review asserts the supremacy of the Constitution, not of the Court."
+  },
+  "matteoricci.f1.r1": {
+   "provision": "Political questions are those which, under the Constitution, are to be decided by the people in their sovereign capacity, or over which full discretionary authority has been delegated to the Legislature or the Executive; they concern the wisdom, not the legality, of a measure (Tañada v. Cuenco). The expanded certiorari power (Art. VIII, §1(2)) narrows the doctrine: grave abuse of discretion is always reviewable."
+  },
+  "rizal.f1.r1": {
+   "provision": "The four requisites of judicial review: (1) an actual case or controversy, ripe for adjudication; (2) the question is raised by a proper party with standing; (3) it is raised at the earliest opportunity; and (4) the constitutional question is the very lis mota of the case."
+  },
+  "rizal.f2.r1": {
+   "provision": "Ripeness: a case is ripe when the challenged act has been accomplished or performed by a branch of government and has a direct adverse effect on the challenger, who has sustained or is immediately in danger of sustaining an injury. Courts cannot rule on bills, proposals or hypothetical questions: that would be an advisory opinion."
+  },
+  "rizal.f2.r2": {
+   "provision": "Mootness: a case is moot when supervening events leave no justiciable controversy, so a ruling would have no practical effect. The Court may still decide a moot case if (1) there is a grave violation of the Constitution; (2) the situation is exceptional and of paramount public interest; (3) the issue needs controlling principles to guide the bench, bar and public; or (4) it is capable of repetition yet evading review."
+  },
+  "rizal.f3.r1": {
+   "provision": "Proper party (direct injury test): one who has a personal and substantial interest in the case, having sustained or being in immediate danger of sustaining a direct injury from the challenged act. The injury must be personal and distinct from a generalized grievance shared by the public."
+  },
+  "rizal.f3.r2": {
+   "provision": "Citizen standing: a citizen may sue without showing personal injury when asserting a public right, such as the right to information or the publication of laws. The Court may relax standing rules for issues of transcendental importance."
+  },
+  "rizal.f3.r3": {
+   "provision": "Associational standing: an association may sue on behalf of its members where it and its members are, in effect, identical, or where it has a substantial relation to the third parties whose rights are at stake."
+  },
+  "rizal.f3.r4": {
+   "provision": "Taxpayer standing: a taxpayer may sue when public funds are illegally disbursed or deflected to an illegal purpose, or wasted through the enforcement of an invalid or unconstitutional law."
+  },
+  "rizal.f3.r5": {
+   "provision": "Voter standing: a voter may question the validity of election laws and processes that directly affect the right of suffrage. The Court may relax standing for voters’ suits."
+  },
+  "rizal.f3.r6": {
+   "provision": "Legislative standing: a member of Congress may sue to protect the prerogatives, powers and privileges of Congress, for example against executive acts that usurp legislative power."
+  },
+  "rizal.f3.r7": {
+   "provision": "Governmental standing: the State itself may challenge the validity of its own laws when their enforcement would injure the public interest, such as through the illegal expenditure of public funds (People v. Vera)."
+  },
+  "rizal.f3.r8": {
+   "provision": "Future generations and fauna: Oposa v. Factoran recognized intergenerational responsibility. The Rules of Procedure for Environmental Cases (2010), Rule 2, §5, allow a citizen suit by any Filipino on behalf of others, including minors and generations yet unborn. Animals themselves cannot sue; their human stewards may."
+  },
+  "rizal.f4.r1": {
+   "provision": "Earliest opportunity: the constitutional question must be raised at the earliest possible opportunity, ordinarily in the pleadings before a competent court that can resolve it. Respect the hierarchy of courts; the Supreme Court is not a trier of facts."
+  },
+  "rizal.f5.r1": {
+   "provision": "Lis mota: the Court will not pass on a constitutional question unless it is the very cause of the case and resolving it is unavoidable. Laws are presumed constitutional, and courts avoid constitutional rulings when the case can be decided on other grounds."
+  }
+ },
+ "cases": {
+  "in-re-laureta-and-maravilla-1987": {
+   "src": "midterm",
+   "doctrine": "Separation of powers requires that each department be left alone to discharge its duties. The Supreme Court is supreme in the judicial sphere; no other office (here, the Tanodbayan) may review its judgments, and freedom of speech does not shield contemptuous threats against its members.",
+   "facts": "After the Court dismissed Maravilla-Ilustre’s case by minute resolutions, she and her lawyer, Atty. Laureta, sent nearly identical letters to the Justices of the First Division calling the dismissal unjust and deliberate, and threatening to expose them. She then filed a complaint against the Justices with the Tanodbayan.",
+   "issue": "Should Maravilla-Ilustre and Atty. Laureta be held liable for contempt and misconduct?",
+   "ruling": "Yes (Per Curiam, 1987). Maravilla-Ilustre was held in contempt and fined; Atty. Laureta was suspended from law practice. The Tanodbayan has no power to review decisions of the Supreme Court.",
+   "mnemonic": {
+    "hook": "An angry letter-writer sends threat envelopes to the judges and runs to the Tanodbayan’s window. A gate slams: no other branch reviews the Supreme Court.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": -0.3,
+      "z": 0.2,
+      "text": "THREAT"
+     },
+     {
+      "t": "envelope",
+      "x": -0.05,
+      "z": 0.25,
+      "text": "“UNJUST!”",
+      "rz": 0.4
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MARAVILLA",
+      "hair": "#3b2414"
+     },
+     {
+      "t": "gate",
+      "x": 0.3,
+      "z": -0.15,
+      "s": 0.8,
+      "closed": true,
+      "text": "TANODBAYAN"
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": 0.15,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "CONTEMPT"
+     }
+    ]
+   }
+  },
+  "demetria-v-alba-1987": {
+   "src": "midterm",
+   "doctrine": "Congress cannot give the President a blanket power to transfer funds. §44 of P.D. 1177, which let the President move any appropriated fund to any program regardless of savings, was an undue delegation of legislative power and violated the rule that only savings may be used to augment items (1973 Const., Art. VIII, §16(5); now Art. VI, §25(5)).",
+   "facts": "Taxpayers and assemblymen challenged the first paragraph of §44 of the Budget Reform Decree of 1977 (P.D. 1177), which allowed the President to transfer funds from any executive department to any program in the General Appropriations Act. Respondents argued the case was moot after the 1973 Constitution was replaced.",
+   "issue": "Is the case moot, and is §44 of P.D. 1177 constitutional?",
+   "ruling": "Not moot, since the 1987 Constitution carries over the same rule. The first paragraph of §44 is unconstitutional (Fernan, J., Feb. 27, 1987).",
+   "mnemonic": {
+    "hook": "The President wields a giant shovel, tossing coins from one budget bucket to another. Congress’s purse padlock pops open: an undue delegation.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "president",
+      "text": "P.D. 1177"
+     },
+     {
+      "t": "coins",
+      "x": -0.1,
+      "z": 0.1,
+      "n": 5
+     },
+     {
+      "t": "coins",
+      "x": 0.25,
+      "z": 0.1,
+      "n": 2
+     },
+     {
+      "t": "arrow",
+      "x": 0.08,
+      "z": 0.25,
+      "y": 0.3,
+      "s": 0.6
+     },
+     {
+      "t": "lock",
+      "x": 0.4,
+      "z": -0.15,
+      "s": 0.9
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "ONLY SAVINGS!"
+     }
+    ]
+   }
+  },
+  "angara-v-electoral-commission-1936": {
+   "src": "midterm",
+   "doctrine": "The judiciary is the only organ that can determine the proper allocation of powers among the departments. When it does so, it does not assert its superiority over the other branches; it asserts the supremacy of the Constitution. The Electoral Commission has exclusive jurisdiction over election contests of Assembly members.",
+   "facts": "Jose Angara won as assemblyman for Tayabas’s first district and was confirmed by National Assembly Resolution No. 8 on Dec. 3, 1935. On Dec. 8, Ynsua filed a protest with the Electoral Commission, which on Dec. 9 fixed that date as the deadline for protests. Angara sought prohibition, arguing that the Assembly’s confirmation cut off any later protest.",
+   "issue": "Does the Supreme Court have jurisdiction over the Electoral Commission, and did the Commission act within its powers?",
+   "ruling": "Yes, the Court has jurisdiction, but the Commission acted within its exclusive power to hear the protest. Petition denied (Laurel, J., 1936).",
+   "mnemonic": {
+    "hook": "Justice Laurel stands on a ladder as referee between the Assembly and the Electoral Commission, holding up the Constitution scroll, not himself, as the boss.",
+    "props": [
+     {
+      "t": "ladder",
+      "x": 0,
+      "z": -0.05,
+      "h": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.05,
+      "z": 0.05,
+      "role": "judge",
+      "text": "LAUREL",
+      "y": 0.3,
+      "s": 0.8
+     },
+     {
+      "t": "scroll",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "CONSTITUTION SUPREME"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "ASSEMBLY"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "ELECTORAL COMM."
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "ANGARA"
+     }
+    ]
+   }
+  },
+  "miranda-v-aguirre-1999": {
+   "src": "midterm",
+   "doctrine": "Whether Congress may downgrade a city without a plebiscite is a justiciable question, not a political one. A plebiscite is mandatory for converting an independent component city into a component city, since it substantially alters the city’s status (Art. X, §10).",
+   "facts": "R.A. 7720 converted Santiago, Isabela into an independent component city, ratified in a 1994 plebiscite. In 1998, R.A. 8528 deleted “an independent” from its charter, making it a component city of Isabela, with no plebiscite. Mayor Jose Miranda and Santiago voters challenged R.A. 8528.",
+   "issue": "Do the petitioners have standing, is the issue justiciable, and does R.A. 8528 require a plebiscite?",
+   "ruling": "Yes on all three. R.A. 8528 is unconstitutional for lacking a plebiscite (Puno, J., 1999).",
+   "mnemonic": {
+    "hook": "The City of Santiago is being shoved down a ladder (independent to component), but a ballot box blocks the step: no plebiscite, no downgrade.",
+    "props": [
+     {
+      "t": "ladder",
+      "x": -0.1,
+      "z": -0.05,
+      "h": 0.7
+     },
+     {
+      "t": "house",
+      "x": -0.1,
+      "z": 0.15,
+      "y": 0.35,
+      "s": 0.45
+     },
+     {
+      "t": "arrow",
+      "x": 0.12,
+      "z": 0.2,
+      "y": 0.3,
+      "rz": -1.6,
+      "s": 0.6
+     },
+     {
+      "t": "ballot",
+      "x": 0.3,
+      "z": 0.15,
+      "text": "PLEBISCITE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "MAYOR MIRANDA"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.35,
+      "s": 0.65,
+      "text": "JUSTICIABLE"
+     }
+    ]
+   }
+  },
+  "torrecampo-v-mwss-2011": {
+   "src": "midterm",
+   "doctrine": "Political questions concern the wisdom, not the legality, of a measure. Choosing the route of a government road project is a question of executive policy; absent grave abuse of discretion, the Court will not substitute its judgment.",
+   "facts": "Barangay Captain Torrecampo sought to stop the DPWH’s C-5 Road Extension Project along Tandang Sora, arguing it would damage MWSS aqueducts serving 8 million residents, and proposing the RIPADA area in UP Diliman as a better route. He went directly to the Supreme Court for an injunction.",
+   "issue": "Should the Court enjoin the C-5 Road Extension Project?",
+   "ruling": "No. Dismissed (Carpio, J., 2011). The choice of route is an executive policy decision, and no grave abuse of discretion was shown.",
+   "mnemonic": {
+    "hook": "Torrecampo waves a map with a better road, but the judge shrugs and points to a sign: WISDOM, NOT LEGALITY. The truck rolls on along the executive’s route.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0.1,
+      "z": 0.1,
+      "text": "C-5 EXTENSION"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0,
+      "role": "civilian",
+      "text": "TORRECAMPO"
+     },
+     {
+      "t": "book",
+      "x": -0.2,
+      "z": 0.3,
+      "open": true,
+      "text": "BETTER ROUTE?"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "WISDOM ≠ LEGALITY"
+     }
+    ]
+   }
+  },
+  "kapit-v-city-of-manila-2026": {
+   "src": "midterm",
+   "doctrine": "Controversy alone does not suspend procedural rules. Without the essential requisites of judicial review (an actual case, standing, respect for the hierarchy of courts and no forum shopping), ruling on the merits would be judicial overreach. Dismissal for mootness says nothing about an ordinance’s constitutionality.",
+   "facts": "The MMDA adopted a No Contact Apprehension Policy (NCAP), using cameras instead of traffic enforcers, and several cities passed ordinances implementing it. Petitioners, including transport groups, challenged the city ordinances. The ordinances were suspended in 2022 and replaced by the 2023 Metro Manila Traffic Code.",
+   "issue": "Do the petitions present an actual, justiciable controversy?",
+   "ruling": "No. The petitions were dismissed without prejudice to future challenges if NCAP is revived in a way that creates an actual case.",
+   "mnemonic": {
+    "hook": "A traffic camera (spotlight) is switched off and wrapped in a 2023 traffic code. The judge refuses to rule on a camera that no longer shoots.",
+    "props": [
+     {
+      "t": "spotlight",
+      "x": -0.1,
+      "z": 0,
+      "s": 0.9
+     },
+     {
+      "t": "cross",
+      "x": -0.1,
+      "z": 0.1,
+      "y": 0.45,
+      "s": 0.5
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "MMTC 2023"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "KAPIT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "NO ACTUAL CASE"
+     }
+    ]
+   }
+  },
+  "white-light-corporation-v-city-of-manila-2009": {
+   "src": "midterm",
+   "doctrine": "Standing has exceptions: overbreadth, taxpayer suits, third-party standing and transcendental importance. Motel owners may assert their patrons’ rights because they suffer injury in fact, have a close relation to their patrons, and the patrons face hindrances in suing themselves.",
+   "facts": "Manila Ordinance No. 7774 (1992) prohibited short-time admission and “wash-up” rates in motels, inns and similar establishments. White Light Corp. and other motel operators challenged it, asserting their own rights and those of their customers.",
+   "issue": "Do the motel operators have standing to assert their patrons’ constitutional rights, and is the ordinance valid?",
+   "ruling": "Yes, they have standing through third-party standing and overbreadth. The ordinance is an unreasonable exercise of police power and is void (Tinga, J., 2009).",
+   "mnemonic": {
+    "hook": "A motel’s neon sign blinks WASH-UP RATE, crossed out by the mayor. The motel owner holds a megaphone for his shy guests in the bed behind him.",
+    "props": [
+     {
+      "t": "bed",
+      "x": 0.15,
+      "z": -0.05,
+      "s": 0.75
+     },
+     {
+      "t": "clock",
+      "x": 0.15,
+      "z": 0.25,
+      "y": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": 0.25,
+      "s": 0.6,
+      "text": "WASH-UP RATE"
+     },
+     {
+      "t": "cross",
+      "x": -0.2,
+      "z": 0.3,
+      "y": 0.5,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "WHITE LIGHT"
+     },
+     {
+      "t": "megaphone",
+      "x": 0.42,
+      "z": 0.2,
+      "text": "3RD PARTY"
+     }
+    ]
+   }
+  },
+  "pacu-v-secretary-of-education-1955": {
+   "src": "midterm",
+   "doctrine": "An issue is ripe only when there is an actual controversy in which a party has suffered or will imminently suffer injury. Courts do not decide constitutional questions in the abstract.",
+   "facts": "The Philippine Association of Colleges and Universities (PACU) challenged Act No. 2706, as amended, which required private schools to obtain government permits and gave the Secretary of Education power to regulate them. PACU argued it violated due process and parents’ rights and was an undue delegation.",
+   "issue": "Can PACU validly challenge the constitutionality of the statutes?",
+   "ruling": "No, as to the permit requirement: none of the schools had been denied a permit or threatened with closure, so there was no justiciable controversy (Bengzon, J., 1955).",
+   "mnemonic": {
+    "hook": "A school building waits for a permit that nobody has denied yet. The judge looks at an empty calendar: nothing has happened, so the case isn’t ripe.",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.1,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "stamp",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "PERMIT?"
+     },
+     {
+      "t": "calendar",
+      "x": 0.35,
+      "z": -0.2,
+      "text": "—"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.15,
+      "role": "civilian",
+      "text": "PACU"
+     },
+     {
+      "t": "person",
+      "x": 0.05,
+      "z": -0.38,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.38,
+      "s": 0.6,
+      "text": "NOT RIPE"
+     }
+    ]
+   }
+  },
+  "montesclaros-v-comelec-2002": {
+   "src": "midterm",
+   "doctrine": "The Court cannot review proposed bills. A bill creates no legally demandable rights or duties; judicial review is available only once it becomes law. Ruling on a bill would be an advisory opinion and would intrude on Congress.",
+   "facts": "Twenty-year-old youths sought to stop the postponement of the May 6, 2002 SK elections and the lowering of the SK age limit from 21 to below 18, which were contained in a pending bill. They asked the Court to compel elections by July 15, 2002.",
+   "issue": "Can the Court exercise judicial review over the pending bill?",
+   "ruling": "No. Dismissed (Carpio, J., 2002). There was no actual controversy, and petitioners had no personal and substantial interest.",
+   "mnemonic": {
+    "hook": "SK kids on a calendar wave at a bill still asleep in its cradle. The judge whispers: “Shh, it isn’t a law yet.”",
+    "props": [
+     {
+      "t": "bed",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.15,
+      "s": 0.6,
+      "text": "SK BILL"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0,
+      "role": "civilian",
+      "text": "AGE 20",
+      "s": 0.8
+     },
+     {
+      "t": "calendar",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "SK POLLS?"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "NO ADVISORY OPINIONS"
+     }
+    ]
+   }
+  },
+  "lozano-v-nograles-2009": {
+   "src": "midterm",
+   "doctrine": "Judicial power extends only to actual cases and controversies that are ripe. A House resolution merely proposing to convene Congress to amend the Constitution creates no actual injury.",
+   "facts": "Citizens and taxpayers sought to nullify House Resolution No. 1109, which called on Congress to convene to consider proposals to amend or revise the Constitution by a ¾ vote of all members, hoping to get a definitive reading of Art. XVII, §1.",
+   "issue": "Do the petitions present an actual case ripe for adjudication?",
+   "ruling": "No. Dismissed (Puno, C.J., 2009). The resolution was a mere proposal with no direct adverse effect, and the petitioners lacked standing.",
+   "mnemonic": {
+    "hook": "Lawmakers hold up a half-built plan (H.R. 1109) for a Charter-change house. The judge won’t inspect a building that hasn’t been built.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0.1,
+      "z": -0.05,
+      "s": 0.55,
+      "c": "#bdc3c7"
+     },
+     {
+      "t": "crane",
+      "x": 0.4,
+      "z": -0.1,
+      "s": 0.5
+     },
+     {
+      "t": "scroll",
+      "x": -0.2,
+      "z": 0.15,
+      "text": "H. RES. 1109"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "LOZANO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.2,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NOT RIPE"
+     }
+    ]
+   }
+  },
+  "philippine-constitution-association-v-philippine-2016": {
+   "src": "midterm",
+   "doctrine": "A case is ripe only when the challenged act has been accomplished and has a direct adverse effect on the challenger. The peace agreements with the MILF needed implementing legislation (the Bangsamoro Basic Law), which had not been enacted.",
+   "facts": "Following the voided MOA-AD (2008), the government resumed talks with the MILF and signed the Framework Agreement on the Bangsamoro (FAB) and the Comprehensive Agreement on the Bangsamoro (CAB). Petitioners, including PHILCONSA, challenged both as unconstitutional.",
+   "issue": "Are the FAB and CAB constitutional?",
+   "ruling": "The petitions were dismissed as not ripe, because the BBL had not been enacted and the agreements had no direct effect yet (2016).",
+   "mnemonic": {
+    "hook": "A peace dove carries the CAB treaty, but the BBL bridge to it hasn’t been built. The judge won’t walk on a bridge that doesn’t exist.",
+    "props": [
+     {
+      "t": "dove",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.3
+     },
+     {
+      "t": "scroll",
+      "x": -0.3,
+      "z": 0.05,
+      "text": "FAB + CAB"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.6,
+      "text": "BBL: NOT YET"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.25,
+      "role": "civilian",
+      "text": "PHILCONSA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NOT RIPE"
+     }
+    ]
+   }
+  },
+  "atlas-fertilizer-v-secretary-of-dar-1997": {
+   "src": "midterm",
+   "doctrine": "When a challenged statute is amended so that the questioned provisions no longer apply, the constitutional challenge becomes moot and the Court will not exercise judicial review.",
+   "facts": "Atlas Fertilizer and other aquaculture firms challenged provisions of the Comprehensive Agrarian Reform Law (R.A. 6657) that covered aquaculture lands, fishponds and prawn farms, arguing that agrarian reform under Art. XIII covers only agricultural lands. Congress later passed R.A. 7881, exempting fishponds and prawn farms.",
+   "issue": "Are the CARL provisions covering aquaculture constitutional?",
+   "ruling": "Undecided. The petition was dismissed as moot because R.A. 7881 removed fishponds and prawn farms from CARL coverage (1997).",
+   "mnemonic": {
+    "hook": "A prawn jumps out of a fishpond that Congress already erased from the land reform map. Nothing left to decide: MOOT.",
+    "props": [
+     {
+      "t": "island",
+      "x": -0.05,
+      "z": 0.05,
+      "s": 0.8
+     },
+     {
+      "t": "eraser",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "R.A. 7881"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "ATLAS"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "MOOT"
+     }
+    ]
+   }
+  },
+  "lacson-v-perez-2001": {
+   "src": "midterm",
+   "doctrine": "When the subject of the petition has been lifted or extinguished, the petition becomes moot and academic.",
+   "facts": "On May 1, 2001, President Arroyo declared a “state of rebellion” in Metro Manila (Proc. 38) after a mob tried to storm Malacañang, and ordered the AFP and PNP to suppress it. Warrantless arrests of alleged leaders followed. Lacson and others sought prohibition, mandamus and habeas corpus.",
+   "issue": "Are the petitions moot?",
+   "ruling": "Yes. The state of rebellion was lifted, and the government said it would obtain regular warrants. Dismissed (2001).",
+   "mnemonic": {
+    "hook": "The President’s rebellion siren is switched off and unplugged. Lacson’s handcuffs fall open: nothing left to fight about.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.4,
+      "z": -0.15,
+      "role": "president",
+      "text": "GMA"
+     },
+     {
+      "t": "megaphone",
+      "x": -0.1,
+      "z": 0.15,
+      "text": "REBELLION OFF"
+     },
+     {
+      "t": "chain",
+      "x": 0.25,
+      "z": 0.2,
+      "broken": true
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "LACSON"
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": -0.4,
+      "s": 0.7,
+      "text": "LIFTED = MOOT"
+     }
+    ]
+   }
+  },
+  "joya-v-pcgg-1993": {
+   "src": "midterm",
+   "doctrine": "A constitutional question must be raised by a proper party: one with a material interest that will be affected by the act. Without a clear legal right, a petitioner cannot invoke judicial review, and a taxpayer suit fails when no public funds are spent.",
+   "facts": "The PCGG, with President Aquino’s approval, consigned 82 Old Masters paintings and antique silverware seized from Malacañang and the Metropolitan Museum to Christie’s of New York for auction. Petitioners, as citizens and taxpayers, sought to stop the sale, arguing the items were cultural treasures.",
+   "issue": "Are the petitioners proper parties to challenge the auction?",
+   "ruling": "No. Dismissed (Bellosillo, J., 1993). The items were not shown to be the petitioners’ property or public cultural treasures, and no public funds were spent.",
+   "mnemonic": {
+    "hook": "An auctioneer’s gavel hovers over Marcos paintings. Joya raises a paddle, but he isn’t a bidder or an owner: NOT A PROPER PARTY.",
+    "props": [
+     {
+      "t": "gavel",
+      "x": 0.1,
+      "z": 0.15
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.05,
+      "s": 0.8,
+      "text": "OLD MASTERS"
+     },
+     {
+      "t": "chest",
+      "x": 0.35,
+      "z": -0.1,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.05,
+      "role": "civilian",
+      "text": "JOYA"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NO STANDING"
+     }
+    ]
+   }
+  },
+  "chr-employees-association-v-chr-2004": {
+   "src": "midterm",
+   "doctrine": "A proper party has sustained, or is in immediate danger of sustaining, a personal and substantial injury from the act challenged. An employees’ association whose members’ benefits come from the same fund being tapped has standing.",
+   "facts": "Using authority in the 1998 General Appropriations Act for offices with fiscal autonomy, the CHR upgraded and reclassified senior positions without DBM approval. The CHR Employees Association (CHREA) challenged the scheme, fearing it would drain the Personnel Services funds from which rank-and-file benefits were paid.",
+   "issue": "Did CHREA have legal standing to challenge the CHR resolutions?",
+   "ruling": "Yes. The upgrading threatened its members’ benefits (Chico-Nazario, J., 2004). On the merits, the CHR does not enjoy fiscal autonomy like the constitutional commissions, so the upgrading needed DBM approval.",
+   "mnemonic": {
+    "hook": "The CHR bosses climb a ladder of upgrades while rank-and-file employees watch their piggy bank shrink. Their injury is real, so they get to sue.",
+    "props": [
+     {
+      "t": "ladder",
+      "x": -0.1,
+      "z": -0.05,
+      "h": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.1,
+      "z": 0.1,
+      "role": "lawyer",
+      "s": 0.7,
+      "y": 0.35,
+      "text": "CHR BOSS"
+     },
+     {
+      "t": "piggy",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "STAFF FUND"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "CHREA"
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": -0.38,
+      "s": 0.6,
+      "text": "DIRECT INJURY"
+     }
+    ]
+   }
+  },
+  "automotive-industry-workers-alliance-v-romulo-2005": {
+   "src": "midterm",
+   "doctrine": "A proper party is essential. Labor unions that suffer no direct injury from an executive order moving the NLRC’s administrative supervision to the Labor Secretary lack standing, and taxpayer standing fails when no illegal disbursement of public funds is shown.",
+   "facts": "Ten labor unions challenged Executive Order No. 185, which transferred administrative supervision over the NLRC from its Chairperson to the Secretary of Labor, arguing it amended the Labor Code by executive fiat.",
+   "issue": "Do the labor unions have standing to challenge E.O. 185?",
+   "ruling": "No. Dismissed (Chico-Nazario, J., 2005). The Secretary’s supervision does not reach NLRC decisions, so the unions’ rights are unaffected.",
+   "mnemonic": {
+    "hook": "Ten union flags march on the Labor Secretary’s desk, but the desk drawer marked NLRC DECISIONS stays locked. No direct injury, no standing.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0.1,
+      "z": -0.05,
+      "s": 0.8
+     },
+     {
+      "t": "lock",
+      "x": 0.1,
+      "z": 0.15,
+      "y": 0.4,
+      "s": 0.6
+     },
+     {
+      "t": "flag",
+      "x": -0.42,
+      "z": 0.1,
+      "kind": "x",
+      "text": "UNION"
+     },
+     {
+      "t": "flag",
+      "x": -0.3,
+      "z": 0.3,
+      "kind": "x",
+      "text": "UNION"
+     },
+     {
+      "t": "sign",
+      "x": 0.38,
+      "z": -0.35,
+      "s": 0.6,
+      "text": "E.O. 185"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NO DIRECT INJURY"
+     }
+    ]
+   }
+  },
+  "tanada-v-tuvera-1985": {
+   "src": "midterm",
+   "doctrine": "A citizen has standing to compel the performance of a public duty that enforces a public right, such as the publication of laws. Laws must be published in the Official Gazette to bind the public; unpublished presidential issuances of general application have no binding force.",
+   "facts": "During martial law, many presidential decrees, letters of instruction, general orders and executive orders were enforced without publication in the Official Gazette. Lorenzo Tañada and other citizens sought mandamus to compel their publication, invoking the right to information.",
+   "issue": "Do the petitioners have standing, and must the issuances be published to be effective?",
+   "ruling": "Yes on both (Escolin, J., 1985). Unpublished decrees of general application are not binding.",
+   "mnemonic": {
+    "hook": "Juan holds a megaphone and points at a printer spitting out the Official Gazette. A secret decree, never printed, falls apart into dust.",
+    "props": [
+     {
+      "t": "printer",
+      "x": 0,
+      "z": 0.05,
+      "text": "OFFICIAL GAZETTE"
+     },
+     {
+      "t": "newspaper",
+      "x": 0.35,
+      "z": 0.25,
+      "text": "P.D. ___"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "juan",
+      "text": "TAÑADA"
+     },
+     {
+      "t": "megaphone",
+      "x": -0.25,
+      "z": 0.25
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "president",
+      "text": "MARCOS"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "PUBLISH OR PERISH"
+     }
+    ]
+   }
+  },
+  "chavez-v-pea-and-amari-2002": {
+   "src": "midterm",
+   "doctrine": "A citizen asserting a public right (here, the right to information and the protection of the national patrimony) has standing without personal injury, especially on issues of transcendental importance. Reclaimed lands are inalienable public lands that cannot be sold to private corporations (Art. XII, §3).",
+   "facts": "The Public Estates Authority (PEA) signed a joint venture with Amari Coastal Bay Development to reclaim Manila Bay and transfer 367.5 hectares (the “Freedom Islands”) to Amari. Frank Chavez, as a citizen and taxpayer, sought disclosure of the renegotiations and nullification of the deal.",
+   "issue": "Does Chavez have standing, and is the Amended Joint Venture Agreement valid?",
+   "ruling": "Yes, he has standing. The Amended JVA is void because Amari, a private corporation, cannot acquire reclaimed public lands (Carpio, J., 2002).",
+   "mnemonic": {
+    "hook": "Amari’s crane lifts an entire island out of Manila Bay. Chavez, holding a magnifier and the right to information, blows the whistle: the island belongs to the public.",
+    "props": [
+     {
+      "t": "island",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.9
+     },
+     {
+      "t": "crane",
+      "x": 0.35,
+      "z": -0.1,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "lawyer",
+      "text": "CHAVEZ"
+     },
+     {
+      "t": "magnifier",
+      "x": -0.25,
+      "z": 0.25
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.3,
+      "s": 0.6,
+      "text": "AMARI"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "PUBLIC RIGHT"
+     }
+    ]
+   }
+  },
+  "kmu-labor-center-v-garcia-1994": {
+   "src": "midterm",
+   "doctrine": "A party has standing when directly affected and its interest is immediate and substantial. Even without that, the Court may take up a case of transcendental importance. Commuters affected by fare increases are proper parties.",
+   "facts": "DOTC Memorandum Circular 90-395 and later LTFRB orders allowed provincial bus operators to adjust fares within a range of up to 15% above or below the approved rate without a hearing. KMU, whose members ride buses daily, challenged them.",
+   "issue": "Does KMU have standing, and are the fare-range circulars valid?",
+   "ruling": "Yes, KMU has standing. The circulars were invalid for delegating rate-fixing to operators without notice and hearing (1994).",
+   "mnemonic": {
+    "hook": "A bus driver turns a fare dial up and down by himself. KMU commuters wave their tickets: we ride it every day, so we can sue.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0,
+      "z": 0.05,
+      "text": "BUS",
+      "c": "#2980b9",
+      "c2": "#f1c40f"
+     },
+     {
+      "t": "thermometer",
+      "x": 0.35,
+      "z": 0.15,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": 0.38,
+      "z": -0.25,
+      "s": 0.6,
+      "text": "±15% FARE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "KMU"
+     },
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0.3,
+      "role": "juan",
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "DIRECTLY AFFECTED"
+     }
+    ]
+   }
+  },
+  "executive-secretary-v-court-of-appeals-2004": {
+   "src": "midterm",
+   "doctrine": "An association has standing to sue for its members when it and its members are, in effect, identical. Third-party standing requires a substantial relation to the third party; a recruiters’ association cannot sue on behalf of unskilled workers it does not represent.",
+   "facts": "Before R.A. 8042 (the Migrant Workers Act) took effect, the Asian Recruitment Council Philippine Chapter (ARCO) challenged its penal and procedural provisions and obtained a writ of preliminary injunction from the RTC, which the CA affirmed.",
+   "issue": "Does ARCO have standing to challenge R.A. 8042 for its members and for unskilled workers?",
+   "ruling": "Standing for its 11 member agencies, but not for unskilled workers. The injunction was set aside (Callejo, J., 2004).",
+   "mnemonic": {
+    "hook": "ARCO’s umbrella shelters its 11 recruitment agencies, but the unskilled workers stand outside in the rain. Only those under the umbrella can sue.",
+    "props": [
+     {
+      "t": "shield",
+      "x": -0.15,
+      "z": 0.1,
+      "text": "ARCO"
+     },
+     {
+      "t": "person",
+      "x": -0.35,
+      "z": -0.1,
+      "role": "civilian",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": -0.2,
+      "role": "civilian",
+      "s": 0.7
+     },
+     {
+      "t": "cloud",
+      "x": 0.35,
+      "z": 0.1,
+      "y": 0.55,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.35,
+      "z": 0.05,
+      "role": "juan",
+      "text": "UNSKILLED"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "R.A. 8042"
+     }
+    ]
+   }
+  },
+  "gma-network-inc-v-comelec-2014": {
+   "src": "midterm",
+   "doctrine": "Standing is relaxed for matters of urgency or transcendental importance. Under associational standing, a petitioner may sue on behalf of members or patrons whose rights are violated, whether or not it suffers direct injury. Issues capable of repetition (regular elections) are not mooted by the end of one election.",
+   "facts": "For the 2013 elections, COMELEC Resolution No. 9615 changed the airtime limits for political ads under the Fair Election Act from per-station to an aggregate total across all stations. GMA, ABS-CBN, other broadcasters and a senatorial candidate challenged it.",
+   "issue": "May the Court review the petitions despite procedural defects, and is the aggregate airtime rule valid?",
+   "ruling": "Yes. The aggregate-time rule was unconstitutional for restricting free speech, press freedom and the right to information (Peralta, J., 2014).",
+   "mnemonic": {
+    "hook": "COMELEC squeezes every TV channel into one tiny shared hourglass. The broadcaster’s microphone speaks for viewers and candidates alike.",
+    "props": [
+     {
+      "t": "hourglass",
+      "x": 0,
+      "z": 0.1
+     },
+     {
+      "t": "mic",
+      "x": -0.35,
+      "z": 0.15
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "GMA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "CANDIDATE"
+     },
+     {
+      "t": "stamp",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "RES. 9615"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "FREE SPEECH"
+     }
+    ]
+   }
+  },
+  "information-technology-foundation-of-the-philipp-2004": {
+   "src": "midterm",
+   "doctrine": "Issues of paramount public interest or transcendental importance, such as the integrity of national elections, give petitioners standing. Taxpayers may also sue to stop the unlawful expenditure of public funds.",
+   "facts": "For the 2004 elections, E.O. 172 allotted ₱2.5 billion for an automated election system. COMELEC awarded the counting-machine contract to Mega Pacific Consortium, although the lead firm, not the consortium, had joined the bidding and the machines failed key technical tests.",
+   "issue": "Do the petitioners have standing, and was the contract award valid?",
+   "ruling": "Yes, they have standing; the award to Mega Pacific was void for violating bidding rules (Panganiban, J., 2004).",
+   "mnemonic": {
+    "hook": "Mega Pacific’s counting machines (printers) spit out wrong numbers while COMELEC counts ₱2.5 billion. Citizens and taxpayers march in with a STOP sign.",
+    "props": [
+     {
+      "t": "printer",
+      "x": -0.05,
+      "z": 0.05,
+      "text": "MEGA PACIFIC"
+     },
+     {
+      "t": "bills",
+      "x": 0.35,
+      "z": 0.15,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.2,
+      "s": 0.6,
+      "text": "₱2.5 BILLION"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "juan",
+      "text": "ITF"
+     },
+     {
+      "t": "cross",
+      "x": -0.05,
+      "z": 0.1,
+      "y": 0.35,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "TRANSCENDENTAL"
+     }
+    ]
+   }
+  },
+  "tolentino-v-comelec-2004": {
+   "src": "midterm",
+   "doctrine": "The Court may relax standing and give due course to voters’ suits involving the right of suffrage. A special election held simultaneously with the regular election, as fixed by law, is valid even without a separate call if the electorate was not misled.",
+   "facts": "After Senator Guingona became Vice-President in 2001, the Senate asked COMELEC to fill his seat through a special election held with the May 2001 regular elections; the 13th-placer would serve the unexpired term. Gregorio Honasan placed 13th. Tolentino and others, as voters and taxpayers, argued the special election was invalid for lack of a formal call.",
+   "issue": "Do the petitioners have standing, and was the special election valid?",
+   "ruling": "Yes, they have standing as voters. The special election was valid, since the law fixed its date and the voters were not misled (Carpio, J., 2004).",
+   "mnemonic": {
+    "hook": "The Senate ballot box has 12 regular slots plus a 13th lucky slot. Voters line up to complain, and the Court lets them in because suffrage is at stake.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0,
+      "z": 0.05,
+      "text": "13th SLOT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "HONASAN"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "juan",
+      "text": "VOTER"
+     },
+     {
+      "t": "medal",
+      "x": -0.2,
+      "z": 0.25,
+      "text": "13"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "VOTERS’ SUIT"
+     }
+    ]
+   }
+  },
+  "ople-v-torres-1998": {
+   "src": "midterm",
+   "doctrine": "A senator has legislative standing to challenge an executive act as a usurpation of legislative power. Here, the national ID system created by an administrative order needed a law, and it violated the right to privacy.",
+   "facts": "President Ramos issued A.O. 308 (1996), adopting a National Computerized Identification Reference System based on biometrics and a common reference number. Senator Blas Ople challenged it as a usurpation of legislative power and an intrusion on privacy.",
+   "issue": "Does Ople have standing, and is A.O. 308 valid?",
+   "ruling": "Yes, he has standing as a senator, a taxpayer and a GSIS member. A.O. 308 is void because it usurps legislative power and violates the right to privacy (Puno, J., 1998).",
+   "mnemonic": {
+    "hook": "President Ramos stamps a giant ID card with a fingerprint. Senator Ople grabs it: only Congress can print these, and it peeks into everyone’s life.",
+    "props": [
+     {
+      "t": "stamp",
+      "x": 0,
+      "z": 0.1,
+      "text": "NATIONAL ID"
+     },
+     {
+      "t": "magnifier",
+      "x": 0.3,
+      "z": 0.2
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "FVR"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "OPLE"
+     },
+     {
+      "t": "lock",
+      "x": 0.05,
+      "z": -0.2,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "LEGISLATIVE STANDING"
+     }
+    ]
+   }
+  },
+  "people-v-vera-1937": {
+   "src": "midterm",
+   "doctrine": "The People (the State) have a substantial interest in challenging an unconstitutional statute, since enforcing it would cause injury through the illegal expenditure of public funds. Act 4221 (the Probation Act) was void as an undue delegation, because it let provincial boards decide whether it applied in their provinces, and it denied equal protection.",
+   "facts": "Banker Mariano Cu Unjieng, convicted of estafa and falsification, applied for probation under Act 4221. Judge Vera entertained it. The Fiscal of Manila and the Hongkong and Shanghai Banking Corp. challenged the Act’s constitutionality through certiorari and prohibition.",
+   "issue": "May the State challenge its own law, and is Act 4221 constitutional?",
+   "ruling": "Yes on standing. Act 4221 is unconstitutional, and Judge Vera was barred from acting on the application (Laurel, J., 1937).",
+   "mnemonic": {
+    "hook": "The State sues itself in a mirror. Cu Unjieng’s probation ticket only works in provinces whose board pays for an officer: crossed out.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "lawyer",
+      "text": "THE PEOPLE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "prisoner",
+      "text": "CU UNJIENG"
+     },
+     {
+      "t": "envelope",
+      "x": 0.05,
+      "z": 0.15,
+      "text": "PROBATION"
+     },
+     {
+      "t": "cross",
+      "x": 0.05,
+      "z": 0.2,
+      "y": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "coins",
+      "x": -0.25,
+      "z": 0.25,
+      "n": 4
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "UNDUE DELEGATION"
+     }
+    ]
+   }
+  },
+  "resident-marine-mammals-of-the-protected-seascap-2015": {
+   "src": "midterm",
+   "doctrine": "Standing in environmental cases is liberalized: the Rules of Procedure for Environmental Cases allow any Filipino to file a citizen suit on behalf of others, including future generations. Animals cannot sue in their own name, but their human “stewards” may.",
+   "facts": "Service Contract No. 46 allowed Japan Petroleum Exploration Co. (JAPEX) to explore for oil in Tañon Strait, a protected seascape between Negros and Cebu. Two petitions were filed: one in the name of whales, dolphins and other cetaceans with human “stewards,” and one by fisherfolk.",
+   "issue": "Do the “Resident Marine Mammals” and their stewards have standing, and is SC-46 valid?",
+   "ruling": "Only the stewards have standing. SC-46 is void: it was not covered by a general law, not signed by the President and not reported to Congress (Leonen, J., 2015).",
+   "mnemonic": {
+    "hook": "A dolphin tries to sign the petition with its flipper. A human steward takes the pen instead, while the oil rig (crane) is crossed out.",
+    "props": [
+     {
+      "t": "boat",
+      "x": 0.05,
+      "z": 0.05,
+      "s": 0.8
+     },
+     {
+      "t": "crane",
+      "x": 0.4,
+      "z": -0.15,
+      "s": 0.55
+     },
+     {
+      "t": "cross",
+      "x": 0.4,
+      "z": -0.1,
+      "y": 0.5,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.45,
+      "z": 0.05,
+      "role": "civilian",
+      "text": "STEWARD"
+     },
+     {
+      "t": "dolphin",
+      "x": -0.15,
+      "z": 0.25
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.25,
+      "s": 0.5,
+      "text": "DOLPHIN CAN’T SUE"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "CITIZEN SUIT"
+     }
+    ]
+   }
+  },
+  "falcis-iii-v-civil-registrar-general-2019": {
+   "src": "midterm",
+   "doctrine": "The mere passage of a law does not create an actual case. A facial challenge is limited to free-speech cases. Constitutional questions must be raised by a party with standing, at the proper time and in the proper court; skipping the hierarchy of courts with no factual record is fatal.",
+   "facts": "Jesus Falcis III, a self-identified gay man, went directly to the Supreme Court via Rule 65 to declare Arts. 1 and 2 of the Family Code (defining marriage as between a man and a woman) unconstitutional. He had never applied for a marriage license.",
+   "issue": "Does the mere passage of the Family Code create an actual, reviewable controversy?",
+   "ruling": "No. Dismissed for lack of an actual case, lack of standing and violation of the hierarchy of courts (Leonen, J., 2019).",
+   "mnemonic": {
+    "hook": "Falcis leaps straight to the top of the court ladder, skipping every rung, holding an unused marriage license. The judge sends him back down.",
+    "props": [
+     {
+      "t": "ladder",
+      "x": 0,
+      "z": -0.05,
+      "h": 0.8
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "lawyer",
+      "y": 0.45,
+      "s": 0.6,
+      "text": "FALCIS"
+     },
+     {
+      "t": "envelope",
+      "x": -0.35,
+      "z": 0.2,
+      "text": "NO LICENSE APPLIED"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge"
+     },
+     {
+      "t": "arrow",
+      "x": 0.3,
+      "z": 0.25,
+      "y": 0.2,
+      "rz": -1.6,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.4,
+      "s": 0.6,
+      "text": "HIERARCHY"
+     }
+    ]
+   }
+  },
+  "arceta-v-mangrobang-2004": {
+   "src": "midterm",
+   "doctrine": "The Court will not decide a constitutional question unless it is the lis mota and was raised at the earliest opportunity in the trial court. Petitioners who never questioned B.P. 22 before the trial court, and whose challenge was already settled by Lozano v. Martinez, presented no proper case.",
+   "facts": "Arceta and Dy were charged with violating the Bouncing Checks Law (B.P. 22). Without moving to dismiss in the trial courts, they went directly to the Supreme Court to attack the law’s constitutionality, alleging no grave abuse by the respondent judges.",
+   "issue": "Should the Court rule on the constitutionality of B.P. 22?",
+   "ruling": "No. The petitions were dismissed for lack of a cause of action and for ignoring the hierarchy of courts (2004). Lozano v. Martinez had already upheld B.P. 22.",
+   "mnemonic": {
+    "hook": "A rubber check bounces on a trampoline past the trial court door straight to the Supreme Court. The judge bounces it back: not the lis mota, and already decided.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.25,
+      "text": "BOUNCED CHECK"
+     },
+     {
+      "t": "gate",
+      "x": -0.3,
+      "z": -0.1,
+      "s": 0.7,
+      "text": "MTC"
+     },
+     {
+      "t": "person",
+      "x": -0.45,
+      "z": 0.2,
+      "role": "civilian",
+      "text": "ARCETA",
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge"
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": 0.25,
+      "text": "LOZANO (1986)"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "LIS MOTA"
+     }
+    ]
+   }
+  }
+ }
+}
