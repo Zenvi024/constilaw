@@ -1,0 +1,1550 @@
+{
+ "_about": "Part V-A Congress, batch D (appellate jurisdiction, passage of bills, legislative investigations, other powers, impeachment). Source: doctrine lines from your DG reviewer where available (src reviewer); others are Claude summaries; three 2025–2026 cases are pending.",
+ "rooms": {
+  "grandstand.f1.r1": {
+   "provision": "Art. VII, §4, par. 4–5: the certificates of canvass for President and Vice-President go to the Senate President, who opens them in a joint public session of Congress within 30 days after election day. Congress then canvasses the votes and proclaims the winners; ties are broken by a majority of all Members of both Houses voting separately. Congress may promulgate its rules for the canvass."
+  },
+  "grandstand.f1.r2": {
+   "provision": "Art. VII, §10: when the offices of both President and Vice-President fall vacant, Congress convenes at 10:00 a.m. on the third day without need of a call, and within seven days enacts a law calling a special election, to be held 45 to 60 days later. The bill is deemed certified and becomes law upon third reading. No special election if the vacancy occurs within 18 months before the next presidential election. Art. VII, §11: if a majority of the Cabinet transmit a declaration that the President is unable to discharge the office, and the President contests it, Congress decides; a ⅔ vote of both Houses, voting separately, is needed to keep the Vice-President as Acting President."
+  },
+  "grandstand.f1.r3": {
+   "provision": "Art. VII, §18: within 48 hours of a proclamation of martial law or a suspension of the privilege of the writ of habeas corpus, the President reports to Congress. Congress, voting jointly by a majority of all its Members, may revoke it, and the President cannot set the revocation aside. Upon the President’s initiative, Congress may extend it for a period it determines, if the invasion or rebellion persists and public safety requires it. If not in session, Congress convenes within 24 hours without need of a call."
+  },
+  "grandstand.f1.r4": {
+   "provision": "Art. VII, §19, par. 2: the President has the power to grant amnesty with the concurrence of a majority of all the Members of Congress."
+  },
+  "grandstand.f2.r1": {
+   "provision": "Art. VII, §21: no treaty or international agreement is valid and effective unless concurred in by at least ⅔ of all the Members of the Senate. Art. XVIII, §25: after 1991, foreign military bases, troops or facilities are not allowed except under a treaty concurred in by the Senate (and ratified in a referendum when Congress requires it) and recognized as a treaty by the other state. Executive agreements that implement existing laws or treaties need no concurrence."
+  },
+  "grandstand.f2.r2": {
+   "provision": "Art. VI, §23(1): Congress, by ⅔ of both Houses in joint session voting separately, has the sole power to declare the existence of a state of war. §23(2): in times of war or other national emergency, Congress may by law authorize the President, for a limited period and subject to its restrictions, to exercise powers necessary and proper to carry out a declared national policy; these cease upon its resolution or at the next adjournment. Art. XII, §2: the President may enter into agreements with foreign-owned corporations for large-scale exploration of minerals, petroleum and oils, and must notify Congress within 30 days. Art. XVII, §1: Congress may propose amendments by ¾ of all its Members, or call a constitutional convention by ⅔ (or submit the question to the electorate by a majority)."
+  },
+  "grandstand.f3.r1": {
+   "provision": "Art. XI, §§2–3: the President, Vice-President, Members of the Supreme Court, Members of the Constitutional Commissions and the Ombudsman may be removed by impeachment for culpable violation of the Constitution, treason, bribery, graft and corruption, other high crimes, or betrayal of public trust. The House has the exclusive power to initiate; ⅓ of all its Members is needed to impeach, and a complaint filed by ⅓ of all Members constitutes the Articles of Impeachment directly. The Senate has the sole power to try and decide; conviction needs ⅔ of all Senators. No impeachment proceedings shall be initiated against the same official more than once within one year. Judgment extends only to removal and disqualification; the official remains liable to prosecution under the law."
+  }
+ },
+ "cases": {
+  "fabian-v-desierto-1998": {
+   "src": "reviewer",
+   "doctrine": "Section 27 of R.A. 6770 (Ombudsman Act), which allowed appeals from the Ombudsman’s decisions in administrative disciplinary cases directly to the Supreme Court, is invalid. It increases the Court’s appellate jurisdiction without its advice and concurrence (Art. VI, §30). The rule gives the Court control over the cases placed under its appellate jurisdiction; otherwise, laws could flood it with appeals. Such appeals go to the Court of Appeals under Rule 43.",
+   "facts": "Teresita Fabian filed an administrative complaint for grave misconduct against Nestor Agustin, a DPWH assistant regional director, who had allegedly harassed her and her construction firm after their relationship ended. The Ombudsman ultimately exonerated Agustin. Fabian appealed to the Supreme Court, invoking §27 of R.A. 6770.",
+   "issue": "May a statute provide for appeals from the Ombudsman in administrative cases directly to the Supreme Court?",
+   "ruling": "No. Section 27 of R.A. 6770 is invalid insofar as it does so; the appeal was referred to the Court of Appeals (Regalado, J., Sept. 16, 1998).",
+   "mnemonic": {
+    "hook": "Fabian runs a fabulous express lane straight from the Ombudsman to the Supreme Court’s front door. The Court bolts the gate: no new lanes into our house without asking us. Detour to the Court of Appeals.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.75,
+      "closed": true,
+      "text": "SUPREME COURT"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "FABIAN"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "arrow",
+      "x": -0.2,
+      "z": 0.25,
+      "y": 0.15,
+      "s": 0.5,
+      "ry": 1.57
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.5,
+      "text": "DETOUR: CA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. VI §30"
+     }
+    ]
+   }
+  },
+  "carpio-morales-v-court-of-appeals-2015": {
+   "src": "reviewer",
+   "doctrine": "Congress may create lower courts and define their jurisdiction, but it may not increase the Supreme Court’s appellate jurisdiction without its advice and concurrence (Art. VI, §30), nor intrude on its rule-making power. The second paragraph of §14, R.A. 6770 (no appeal from the Ombudsman except to the Supreme Court on pure questions of law) is unconstitutional. The first paragraph (no court may enjoin an Ombudsman investigation) is ineffective until the Court adopts it as part of its rules. The condonation doctrine was abandoned prospectively.",
+   "facts": "Ombudsman Conchita Carpio-Morales preventively suspended Makati Mayor Jejomar Erwin “Junjun” Binay, Jr. over alleged anomalies in the construction of the Makati City Hall Parking Building. The Court of Appeals issued a TRO and a writ of preliminary injunction against the suspension. The Ombudsman argued that §14 of R.A. 6770 barred the CA from doing so.",
+   "issue": "May the Court of Appeals enjoin the Ombudsman’s preventive suspension order despite §14 of R.A. 6770?",
+   "ruling": "Yes. §14, par. 2 is unconstitutional, and §14, par. 1 is ineffective until adopted by the Court; the CA validly took cognizance of the case. The condonation doctrine was abandoned prospectively (Perlas-Bernabe, J., Nov. 10, 2015).",
+   "mnemonic": {
+    "hook": "A huge parking building with a padlock marked “NO INJUNCTIONS.” The Court of Appeals snips the lock: Congress cannot hand out locks to the Supreme Court’s house rules.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.6,
+      "c": "#7f8c8d"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.5,
+      "s": 0.5,
+      "text": "MAKATI PARKING"
+     },
+     {
+      "t": "lock",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "CARPIO-MORALES"
+     },
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "§14 R.A. 6770 STRUCK"
+     }
+    ]
+   }
+  },
+  "gonzales-v-macaraig-1990": {
+   "src": "reviewer",
+   "doctrine": "The President may veto only particular items in an appropriation bill, not provisions. But a provision that is “inappropriate” (it does not relate to any particular appropriation, or is really a separate piece of legislation) may be vetoed separately, as if it were an item. An “item” is the particular, distinct and severable sum of money set aside for a stated purpose.",
+   "facts": "In the 1989 General Appropriations Act, Congress included §55, which barred the use of savings to restore or increase appropriations that Congress had disapproved or reduced. President Aquino vetoed §55. Senators led by Neptali Gonzales argued that the President may veto only items, not provisions.",
+   "issue": "Was the veto of §55 of the 1989 GAA valid?",
+   "ruling": "Yes. §55 was an inappropriate provision unrelated to any particular appropriation, and the President could validly veto it (Melencio-Herrera, J., Nov. 19, 1990).",
+   "mnemonic": {
+    "hook": "A budget book has a stowaway sticky note glued between its pages. The President peels it off with veto tweezers: it was never part of any line item, so it can be removed by itself.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.1,
+      "open": true,
+      "text": "GAA 1989"
+     },
+     {
+      "t": "sign",
+      "x": 0.12,
+      "z": 0.2,
+      "y": 0.35,
+      "s": 0.35,
+      "text": "§55",
+      "bg": "#fde68a"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "CORY",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "GONZALES"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "INAPPROPRIATE PROVISION"
+     }
+    ]
+   }
+  },
+  "bengzon-v-drilon-1992": {
+   "src": "reviewer",
+   "doctrine": "The President cannot veto a part of an item; the veto must reach the whole item. Nor can the President use a veto to repeal an existing law (R.A. 1797) or nullify a resolution of the Supreme Court. Vetoing the funds for adjusting retired justices’ pensions also impairs the Judiciary’s fiscal autonomy (Art. VIII, §3) by dictating how its funds are used.",
+   "facts": "R.A. 910, as amended by R.A. 1797, provided for automatic readjustment of the pensions of retired justices. P.D. 644 purported to repeal R.A. 1797, but it was never validly published, so it never took effect. Congress included funds in the 1992 GAA to implement the readjustment. President Aquino vetoed those provisions. Retired justices led by Bengzon challenged the veto.",
+   "issue": "Was the President’s veto of the provisions for retired justices’ pension adjustments valid?",
+   "ruling": "No. The veto is unconstitutional; the retirement benefits under R.A. 910, as amended by R.A. 1797, were restored (Gutierrez, Jr., J., April 15, 1992).",
+   "mnemonic": {
+    "hook": "Retired justices in rocking chairs wait for their pension cake. The President tries to slice off just the frosting with veto scissors, but you cannot veto half a cake, and you cannot cut the Judiciary’s cake at all.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.1,
+      "n": 3
+     },
+     {
+      "t": "chair",
+      "x": -0.3,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "BENGZON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "CORY",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "cross",
+      "x": 0.15,
+      "z": 0.25,
+      "y": 0.45,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO PARTIAL VETO"
+     }
+    ]
+   }
+  },
+  "miller-v-mardo-1961": {
+   "src": "claude-low",
+   "doctrine": "A valid law can be enacted only through the process the Constitution prescribes: passage by Congress and approval by the President. A reorganization plan that takes effect merely because Congress failed to disapprove it is not a statute and cannot confer jurisdiction on administrative bodies.",
+   "facts": "Under R.A. 997, the Government Survey and Reorganization Commission prepared Reorganization Plan No. 20-A. It gave the regional offices of the Department of Labor original and exclusive jurisdiction over laborers’ money claims. Miller challenged a regional office’s exercise of that jurisdiction.",
+   "issue": "Could Reorganization Plan No. 20-A validly confer jurisdiction on the regional offices?",
+   "ruling": "No. The plan is invalid insofar as it confers jurisdiction over money claims on the regional offices (Barrera, J., 1961). (Claude is not certain of every detail; check the full text.)",
+   "mnemonic": {
+    "hook": "A miller grinds a “PLAN 20-A” sack into flour and calls it bread (a law). But nobody in Congress baked it: silence is not an oven.",
+    "props": [
+     {
+      "t": "container",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.55,
+      "text": "PLAN 20-A",
+      "c": "#d4a373"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MILLER"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "LABOR OFFICE"
+     },
+     {
+      "t": "cross",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.45,
+      "s": 0.45
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "SILENCE ≠ LAW"
+     }
+    ]
+   }
+  },
+  "ang-nars-party-list-v-executive-secretary-2019": {
+   "src": "reviewer",
+   "doctrine": "A joint resolution is not a bill and cannot amend or repeal a law. Joint Resolution No. 4 (2009), which revised the salary standardization system, could not amend §32 of the Philippine Nursing Act of 2002 (R.A. 9173), which fixed the minimum base pay of government nurses at Salary Grade 15. A bill must pass three readings on separate days, with printed copies distributed three days before passage, unless the President certifies urgency; a joint resolution may be approved under rules each House adopts at its discretion.",
+   "facts": "R.A. 9173, §32, set the minimum base pay of nurses in public health institutions at Salary Grade 15. J.R. No. 4 and E.O. 811 later placed Nurse I at Salary Grade 11. Ang Nars Party-List and others challenged them as unlawfully amending the Nursing Act.",
+   "issue": "Did Joint Resolution No. 4 validly amend §32 of the Nursing Act?",
+   "ruling": "No. A joint resolution cannot amend a law, so §32 of R.A. 9173 stands. (Claude’s note: the Court also recognized that it cannot compel Congress to appropriate funds for the higher pay; check the full text.)",
+   "mnemonic": {
+    "hook": "A nurse holds a payslip stamped SG 15. A flimsy “JOINT RESOLUTION” paper airplane tries to rewrite it to SG 11, but it crashes into the solid Nursing Act book.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0.1,
+      "z": 0.1,
+      "text": "NURSING ACT §32"
+     },
+     {
+      "t": "plane",
+      "x": -0.2,
+      "z": 0.15,
+      "y": 0.35,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "doctor",
+      "text": "ANG NARS"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.45,
+      "text": "SG 15"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "J.R. ≠ BILL"
+     }
+    ]
+   }
+  },
+  "kida-v-senate-2011": {
+   "src": "reviewer",
+   "doctrine": "A presidential certification of urgency dispenses with both the three-readings-on-separate-days requirement and the rule that printed copies be distributed three days before passage. The readings protect legislators’ and the public’s chance to respond to pending bills, but certification is a constitutional exception. Congress also cannot pass irrepealable laws: a supermajority requirement to amend the ARMM Organic Act binds no future Congress.",
+   "facts": "R.A. 10153 reset the August 2011 ARMM regional elections to May 2013, to synchronize them with national elections, and authorized the President to appoint officers-in-charge in the meantime. The bill was certified as urgent. Petitioners argued that it needed a ⅔ vote under R.A. 9054, a plebiscite, and three separate readings.",
+   "issue": "Is R.A. 10153 valid despite being passed without three readings on separate days and without a supermajority?",
+   "ruling": "Yes. R.A. 10153 is constitutional (Brion, J., Oct. 18, 2011; MR denied Feb. 28, 2012).",
+   "mnemonic": {
+    "hook": "Three readers sit on three separate days of a calendar, but the President slaps an URGENT sticker on the bill and all three read it in one breath.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": -0.2,
+      "z": 0.15,
+      "text": "3 READINGS"
+     },
+     {
+      "t": "stamp",
+      "x": 0.15,
+      "z": 0.15,
+      "text": "URGENT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "PNOY"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "ARMM POLLS"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "CERTIFIED URGENT"
+     }
+    ]
+   }
+  },
+  "balag-v-senate-2018": {
+   "src": "reviewer",
+   "doctrine": "Congress’s power of contempt rests on self-preservation, not punishment. Detention of a recalcitrant witness may not be indefinite. It ends when the legislative inquiry ends: upon the approval or disapproval of the committee report. For the House, which is not a continuing body, detention also ends upon its final adjournment.",
+   "facts": "Arvin Balag, reportedly the president of the Aegis Juris fraternity, was summoned to a Senate inquiry into the hazing death of UST law student Horacio “Atio” Castillo III. He refused to answer whether he was the fraternity’s president, invoking his right against self-incrimination. He was cited in contempt and detained by the Senate.",
+   "issue": "How long may the Senate detain a witness it has cited in contempt in a legislative inquiry?",
+   "ruling": "Only until the end of the inquiry, upon approval or disapproval of the committee report. The petition was dismissed as moot, since the report had already been approved, but the Court laid down the rule (Gesmundo, J., July 3, 2018).",
+   "mnemonic": {
+    "hook": "Balag sits in a Senate detention chair with an hourglass. When the committee report is stamped, the sand runs out and the chain falls off.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": 0,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "prisoner",
+      "text": "BALAG"
+     },
+     {
+      "t": "chain",
+      "x": 0.15,
+      "z": 0.15,
+      "n": 4
+     },
+     {
+      "t": "hourglass",
+      "x": -0.3,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "stamp",
+      "x": 0.35,
+      "z": 0.2,
+      "text": "REPORT APPROVED"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     }
+    ]
+   }
+  },
+  "in-re-sabio-2006": {
+   "src": "reviewer",
+   "doctrine": "No law or executive order may exempt any person from appearing before a congressional inquiry in aid of legislation. Section 4(b) of E.O. 1, which barred PCGG members from being required to testify on matters within their official cognizance, was repealed by the 1987 Constitution. The power of inquiry, with process to enforce it, is an essential auxiliary of the legislative function, and public officers are accountable to the people.",
+   "facts": "The Senate investigated alleged anomalies in Philcomsat, a sequestered corporation. PCGG Chairman Camilo Sabio and other commissioners refused to appear, invoking §4(b) of E.O. 1 (1986), issued by President Aquino when she created the PCGG.",
+   "issue": "May the PCGG commissioners refuse to appear before the Senate on the basis of E.O. 1, §4(b)?",
+   "ruling": "No. §4(b) of E.O. 1 is repealed by the 1987 Constitution; the commissioners must appear (Sandoval-Gutierrez, J., Oct. 17, 2006).",
+   "mnemonic": {
+    "hook": "Sabio waves a golden “EXEMPT FROM TESTIFYING” card at the Senate door, but the card melts the moment he crosses into 1987.",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "lawyer",
+      "text": "SABIO"
+     },
+     {
+      "t": "medal",
+      "x": 0.15,
+      "z": 0.15,
+      "y": 0.3,
+      "text": "E.O. 1 §4(b)"
+     },
+     {
+      "t": "fire",
+      "x": 0.15,
+      "z": 0.2,
+      "s": 0.4
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "calendar",
+      "x": -0.35,
+      "z": 0.2,
+      "text": "1987"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO ONE IS EXEMPT"
+     }
+    ]
+   }
+  },
+  "ong-v-senate-tricomm-2025": {
+   "src": "pending",
+   "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (G.R. No. 2754569 as printed in the syllabus, May 6, 2025) and add your own digest.",
+   "mnemonic": {
+    "hook": "Ong faces three Senate committees at once: a three-headed committee (Tricomm) behind one long table. Fill in what the Court said about it.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": -0.2,
+      "role": "senator",
+      "text": "COMM 1"
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.25,
+      "role": "senator",
+      "text": "COMM 2"
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": -0.2,
+      "role": "senator",
+      "text": "COMM 3"
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0.15,
+      "role": "civilian",
+      "text": "ONG"
+     },
+     {
+      "t": "desk",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ADD DIGEST"
+     }
+    ]
+   }
+  },
+  "bengzon-v-senate-blue-ribbon-committee-1991": {
+   "src": "reviewer",
+   "doctrine": "A legislative inquiry is valid only if (1) it is in aid of legislation, (2) it follows duly published rules of procedure, and (3) the rights of persons appearing in or affected by it are respected. An inquiry with no contemplated legislation, aimed only at finding whether private persons violated the Anti-Graft Law, is not in aid of legislation; that question belongs to the courts, especially when it is already pending before the Sandiganbayan.",
+   "facts": "In a privilege speech, Senator Enrile accused Ricardo Lopa, a brother-in-law of President Aquino, of selling the Romualdez (Kokoy) companies, then under sequestration, in violation of R.A. 3019. The Senate Blue Ribbon Committee investigated, though the same matter was pending in a Sandiganbayan civil case. Lopa and Jose Bengzon refused to testify.",
+   "issue": "Is the Blue Ribbon Committee’s inquiry in aid of legislation?",
+   "ruling": "No. The inquiry is not in aid of legislation, and the petitioners cannot be compelled to testify (Padilla, J., Nov. 20, 1991).",
+   "mnemonic": {
+    "hook": "A blue-ribbon detective with a magnifier tries to try a case already sitting in the Sandiganbayan’s courtroom. With no draft bill in his hands, he is just a nosy detective.",
+    "props": [
+     {
+      "t": "magnifier",
+      "x": 0,
+      "z": 0.1,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "BLUE RIBBON",
+      "c": "#2563eb"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SANDIGANBAYAN"
+     },
+     {
+      "t": "person",
+      "x": 0.2,
+      "z": 0.2,
+      "role": "civilian",
+      "text": "LOPA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT IN AID OF LEGISLATION"
+     }
+    ]
+   }
+  },
+  "senate-of-the-philippines-v-ermita-2006": {
+   "src": "reviewer",
+   "doctrine": "Sections 21 and 22 of Art. VI are distinct powers. §21 (inquiries in aid of legislation) compels attendance and is enforceable by contempt; §22 (question hour) is voluntary and needs the President’s consent. Executive privilege belongs to the President and must be expressly invoked by the President, or by the Executive Secretary by order of the President, stating the grounds; it cannot be invoked by mere silence or implication.",
+   "facts": "E.O. 464 (2005) required all heads of departments and other executive officials to secure the President’s consent before appearing in any congressional hearing. Several officials then skipped Senate inquiries, including those on the North Rail project and the “Hello Garci” tapes.",
+   "issue": "Is E.O. 464 valid?",
+   "ruling": "§1 is valid insofar as it applies to the question hour under §22. §§2(b) and 3 are void insofar as they let officials skip §21 inquiries on an implied claim of privilege without the President’s express invocation (Carpio Morales, J., April 20, 2006).",
+   "mnemonic": {
+    "hook": "Two doors into the Senate: QUESTION HOUR has a polite “Come if the boss says yes” sign; INQUIRY has a summons and a sheriff. E.O. 464 tries to lock both, but only the President’s own written key opens the privilege lock.",
+    "props": [
+     {
+      "t": "gate",
+      "x": -0.2,
+      "z": 0,
+      "s": 0.55,
+      "text": "§22 QUESTION HOUR"
+     },
+     {
+      "t": "gate",
+      "x": 0.2,
+      "z": 0,
+      "s": 0.55,
+      "closed": true,
+      "text": "§21 INQUIRY"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "GMA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "key",
+      "x": 0.1,
+      "z": 0.25,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "E.O. 464"
+     }
+    ]
+   }
+  },
+  "gudani-v-senga-2006": {
+   "src": "reviewer",
+   "doctrine": "As Commander-in-Chief, the President may prevent members of the AFP from testifying before a legislative inquiry, and officers who defy the order may be subjected to military discipline. Congress’s remedy is to go to court: the courts may compel the attendance of military officers. The Commander-in-Chief power over the military is broader than the President’s general authority over civilian officials.",
+   "facts": "BGen. Francisco Gudani and Lt. Col. Alexander Balutan testified before the Senate on alleged cheating in the 2004 elections, despite an order from President Arroyo, relayed through AFP Chief of Staff Gen. Generoso Senga, that no AFP personnel appear without her approval. They were relieved of their posts and charged before a court-martial.",
+   "issue": "Could the President bar AFP officers from testifying before the Senate, and could they be court-martialed for defying the order?",
+   "ruling": "Yes. The petition was denied (Tinga, J., Aug. 15, 2006).",
+   "mnemonic": {
+    "hook": "A general salutes the Senate microphone while his commander shouts “HALT!” He marches up anyway and gets marched to a court-martial. The Senate should have asked a judge for a summons.",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "soldier",
+      "text": "GUDANI"
+     },
+     {
+      "t": "mic",
+      "x": 0.25,
+      "z": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "GMA: HALT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "gavel",
+      "x": -0.2,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "C-IN-C POWER"
+     }
+    ]
+   }
+  },
+  "neri-v-senate-committee-on-accountability-of-pub-2008": {
+   "src": "reviewer",
+   "doctrine": "Presidential communications privilege applies when (1) the communication relates to a quintessential and non-delegable presidential power, (2) it is received by an official in operational proximity to the President, and (3) no adequate showing of need overcomes it (the information likely contains important evidence and is unavailable elsewhere). Congress may only inquire into matters related to lawmaking. A contempt order is also void when the committees failed to publish their rules of procedure for the current Senate and did not vote by the required majority.",
+   "facts": "During a Senate inquiry into the ₱16-billion NBN-ZTE broadband deal, NEDA Director-General Romulo Neri testified for 11 hours but refused to answer three questions about his conversations with President Arroyo: whether she followed up the deal, directed him to prioritize it, and told him to approve it. Executive Secretary Ermita invoked executive privilege on his behalf. The Senate committees cited Neri in contempt and ordered his arrest.",
+   "issue": "Are the three questions covered by executive privilege, and was the contempt order valid?",
+   "ruling": "Yes, the communications are privileged; the contempt and arrest order is void (Leonardo-De Castro, J., March 25, 2008; MR denied Sept. 4, 2008).",
+   "mnemonic": {
+    "hook": "Neri zips his lips at three question marks floating above the table. Each question is wrapped in a presidential gold envelope, and the Senate’s arrest warrant crumbles because its rulebook was never published.",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "civilian",
+      "text": "NERI"
+     },
+     {
+      "t": "envelope",
+      "x": -0.2,
+      "z": 0.25,
+      "y": 0.6,
+      "s": 0.7,
+      "text": "?",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.25,
+      "y": 0.7,
+      "s": 0.7,
+      "text": "?",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "envelope",
+      "x": 0.2,
+      "z": 0.25,
+      "y": 0.6,
+      "s": 0.7,
+      "text": "?",
+      "c": "#f1c40f"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "GMA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NBN-ZTE"
+     }
+    ]
+   }
+  },
+  "garcillano-v-house-of-representatives-committee--2008": {
+   "src": "reviewer",
+   "doctrine": "Each Senate must publish its rules of procedure for legislative inquiries in the Official Gazette or a newspaper of general circulation, even if the rules are the same as those of a previous Senate. Publication on the internet is only for evidentiary purposes and does not satisfy the requirement. An inquiry conducted without duly published rules may be enjoined.",
+   "facts": "The “Hello Garci” tapes allegedly recorded conversations between President Arroyo and COMELEC Commissioner Virgilio Garcillano about rigging the 2004 elections. The House played the tapes in its hearings, and the Senate later scheduled its own inquiry. Garcillano sought to stop the House from playing them; other petitioners sought to stop the Senate inquiry for lack of published rules.",
+   "issue": "May the Senate proceed with its inquiry without publishing its rules of procedure for the current Congress?",
+   "ruling": "No. The House petition was dismissed as moot, but the Senate was enjoined from conducting its inquiry until it publishes its rules (Nachura, J., Dec. 23, 2008).",
+   "mnemonic": {
+    "hook": "A cassette tape titled “HELLO GARCI” sits on a Senate desk, but the hearing cannot start: the rulebook is still on a laptop screen, not in the newspaper.",
+    "props": [
+     {
+      "t": "reel",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.6
+     },
+     {
+      "t": "newspaper",
+      "x": -0.25,
+      "z": 0.2,
+      "text": "RULES?"
+     },
+     {
+      "t": "desk",
+      "x": 0.25,
+      "z": 0.05,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "auditor",
+      "text": "GARCI"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PUBLISH IN PRINT"
+     }
+    ]
+   }
+  },
+  "senate-of-the-philippines-v-medialdea-2022": {
+   "src": "claude-low",
+   "doctrine": "Claude is not sure of this case’s doctrine. It concerns the Senate’s §21 power to compel executive officials to attend inquiries in aid of legislation, and the President’s attempt to bar their attendance.",
+   "facts": "Claude believes the petition challenged an October 2021 memorandum from Executive Secretary Salvador Medialdea, issued on President Duterte’s instructions, that barred executive officials from attending the Senate Blue Ribbon Committee’s hearings on the Pharmally pandemic-supply contracts. Check the full text.",
+   "issue": "May the President bar executive officials from attending a Senate inquiry in aid of legislation?",
+   "ruling": "Claude does not know how the Court ruled (G.R. No. 257608, July 5, 2022). Check the full text.",
+   "mnemonic": {
+    "hook": "Medialdea’s memo is a giant “DO NOT ENTER” sign taped to the Senate hearing room, while Pharmally boxes of face shields pile up outside.",
+    "props": [
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.65,
+      "text": "DO NOT ATTEND",
+      "bg": "#b91c1c",
+      "ink": "#fff"
+     },
+     {
+      "t": "container",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.4,
+      "text": "PHARMALLY"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "MEDIALDEA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     }
+    ]
+   }
+  },
+  "ong-v-senate-of-the-philippines-2023": {
+   "src": "claude-low",
+   "doctrine": "The Senate’s power to punish a witness for contempt is limited by due process and by the purpose of the inquiry. A witness cannot be cited in contempt and detained merely because legislators find the answers unsatisfactory; there must be a clear basis that the testimony is false or evasive. (Claude’s summary, low confidence: check the full text.)",
+   "facts": "Linconn Ong, a director of Pharmally Pharmaceutical Corp., testified before the Senate Blue Ribbon Committee on the government’s pandemic-supply purchases. In September 2021, the committee cited him in contempt for allegedly false and evasive testimony and ordered his detention.",
+   "issue": "Did the Senate committee gravely abuse its discretion in citing Ong in contempt?",
+   "ruling": "Claude believes the Court granted the petition and voided the contempt order (G.R. No. 257401, March 28, 2023). Check the full text.",
+   "mnemonic": {
+    "hook": "Ong gives a shrug, and the Senate yells “EVASIVE!” and reaches for handcuffs. The Court asks: where is the proof that he lied?",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.05,
+      "role": "civilian",
+      "text": "L. ONG"
+     },
+     {
+      "t": "chain",
+      "x": 0.2,
+      "z": 0.15,
+      "n": 3
+     },
+     {
+      "t": "bubble",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.5,
+      "r": 0.12
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "BLUE RIBBON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "PHARMALLY"
+     }
+    ]
+   }
+  },
+  "akbayan-v-aquino-2008": {
+   "src": "reviewer",
+   "doctrine": "Executive privilege may be invoked in forums other than a legislative inquiry, including demands from the public. Diplomatic negotiations enjoy a presumptive privilege against disclosure, even against the people’s right to information, to protect the negotiating position of the state. The privilege yields only to a sufficient showing of public interest need, which the petitioners failed to make.",
+   "facts": "Petitioners sought the full text of the Japan-Philippines Economic Partnership Agreement (JPEPA), then under negotiation, and the parties’ initial offers. The government refused to release them while negotiations were ongoing. (The text was released after signing, but the offers remained undisclosed.)",
+   "issue": "May the government withhold the JPEPA negotiation documents?",
+   "ruling": "Yes. The petition was dismissed; diplomatic negotiations are privileged (Carpio Morales, J., July 16, 2008).",
+   "mnemonic": {
+    "hook": "Two negotiators (Philippine and Japanese flags) whisper behind a folding screen. AKBAYAN presses its ear to the screen, but the curtain stays closed: diplomacy needs a little privacy.",
+    "props": [
+     {
+      "t": "flag",
+      "x": -0.2,
+      "z": 0.05,
+      "kind": "ph"
+     },
+     {
+      "t": "flag",
+      "x": 0.2,
+      "z": 0.05,
+      "kind": "x",
+      "text": "JAPAN"
+     },
+     {
+      "t": "gate",
+      "x": 0,
+      "z": 0.2,
+      "s": 0.5,
+      "closed": true,
+      "text": "JPEPA"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "AKBAYAN"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "president",
+      "text": "GMA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "DIPLOMATIC PRIVILEGE"
+     }
+    ]
+   }
+  },
+  "agcaoili-2018": {
+   "src": "reviewer",
+   "doctrine": "Fourth issue (Congress): Congress cannot cite in contempt, or compel the attendance of, justices of the Court of Appeals over their judicial acts; the Supreme Court has administrative supervision over them. Judicial privilege covers internal deliberations in the exercise of adjudicatory functions, but not crimes, misconduct, or financial, budgetary, personnel and administrative matters. First to third issues (Judiciary): once a court acquires jurisdiction over a habeas corpus petition, it may carry it to its conclusion. The Supreme Court’s administrative supervision does not let it take over a case pending in the CA, and its power to transfer cases is a matter of venue, not jurisdiction.",
+   "facts": "Six Ilocos Norte provincial employees (the “Ilocos 6”) were detained by the House Committee on Good Government, chaired by Rep. Rodolfo Fariñas, during an inquiry into the province’s use of tobacco excise tax funds. The Court of Appeals heard their habeas corpus petition. The House then threatened to cite the CA justices in contempt and summoned them. The detainees asked the Supreme Court to take over the habeas case.",
+   "issue": "May the Supreme Court take over the habeas corpus case pending in the CA? May the House compel CA justices to appear and cite them in contempt?",
+   "ruling": "The petition was dismissed as moot after the detainees were released, but the Court ruled on the issues: the CA keeps the case, and Congress cannot discipline CA justices (2018).",
+   "mnemonic": {
+    "hook": "The Ilocos 6 sit in House detention, holding empanadas. A CA justice in a robe opens the door with a habeas key, and when the House yells “CONTEMPT!” at the judge, the Supreme Court steps between them with a shield.",
+    "props": [
+     {
+      "t": "bars",
+      "x": 0,
+      "z": 0,
+      "s": 0.55
+     },
+     {
+      "t": "person",
+      "x": -0.1,
+      "z": 0,
+      "role": "prisoner",
+      "text": "ILOCOS 6"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "CA"
+     },
+     {
+      "t": "key",
+      "x": 0.2,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "shield",
+      "x": 0.05,
+      "z": 0.3,
+      "s": 0.6,
+      "text": "SC"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "FARIÑAS"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO CONTEMPT OF JUSTICES"
+     }
+    ]
+   }
+  },
+  "pimentel-v-congress-2004": {
+   "src": "claude",
+   "doctrine": "Congress, as the national board of canvassers for President and Vice-President, is not dissolved by its adjournment sine die. The canvass is a non-legislative function, so the Joint Canvassing Committee may continue until the canvass is completed and the winners are proclaimed.",
+   "facts": "After the May 2004 elections, Congress formed a joint committee to canvass the votes for President and Vice-President. The 12th Congress adjourned sine die on June 11, 2004 before the canvass ended. Senator Aquilino Pimentel, Jr. argued that the joint committee ceased to exist upon adjournment.",
+   "issue": "Does the Joint Canvassing Committee cease to exist when Congress adjourns sine die?",
+   "ruling": "No. Petition dismissed; the canvass may continue (2004). (Facts and ponente are Claude’s summary: verify.)",
+   "mnemonic": {
+    "hook": "Congress closes its legislative shop for the season, but the ballot-counting booth in the back keeps its lights on until the last return is counted.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0,
+      "z": 0.1,
+      "text": "CANVASS"
+     },
+     {
+      "t": "clock",
+      "x": -0.3,
+      "z": 0.2,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "PIMENTEL"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "JOINT COMM."
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "SINE DIE ≠ STOP"
+     }
+    ]
+   }
+  },
+  "pimentel-v-executive-secretary-2005": {
+   "src": "reviewer",
+   "doctrine": "The President, as head of state, is the sole organ and authority in external relations. The President may refuse to submit a signed treaty to the Senate or, even after the Senate concurs, refuse to ratify it. The Senate’s role is limited to giving or withholding concurrence. Mandamus cannot compel the Executive to transmit a treaty to the Senate; neither the Senate nor the House may interfere in treaty negotiations.",
+   "facts": "The Philippines signed the Rome Statute of the International Criminal Court in December 2000, but the Executive did not submit it to the Senate for concurrence. Senator Pimentel and others sought a writ of mandamus to compel the Executive Secretary and the DFA to transmit it.",
+   "issue": "May the Executive be compelled by mandamus to transmit a signed treaty to the Senate for concurrence?",
+   "ruling": "No. Petition dismissed (Puno, J., July 6, 2005).",
+   "mnemonic": {
+    "hook": "The Rome Statute sits in the President’s drawer. The Senate rattles the drawer handle with a mandamus crowbar, but the drawer key is only the President’s.",
+    "props": [
+     {
+      "t": "desk",
+      "x": 0,
+      "z": 0,
+      "s": 0.55
+     },
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.15,
+      "y": 0.35,
+      "text": "ROME STATUTE"
+     },
+     {
+      "t": "key",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "president"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "senator",
+      "text": "PIMENTEL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NO MANDAMUS"
+     }
+    ]
+   }
+  },
+  "bayan-muna-v-romulo-2011": {
+   "src": "reviewer",
+   "doctrine": "An international agreement may take the form of a treaty (needing Senate concurrence) or an executive agreement (not needing it). Executive agreements that implement existing laws, policies or treaties are valid without concurrence, and an exchange of notes is a recognized form. The RP-US Non-Surrender Agreement is a valid executive agreement and does not defeat the object of the Rome Statute.",
+   "facts": "In 2003, the Philippines and the United States concluded a Non-Surrender Agreement through an exchange of notes, under which neither country would surrender the other’s nationals to an international tribunal such as the ICC without consent. Bayan Muna argued that it needed Senate concurrence and violated the Philippines’ obligations as a Rome Statute signatory.",
+   "issue": "Is the RP-US Non-Surrender Agreement valid without Senate concurrence?",
+   "ruling": "Yes. Petition dismissed (Velasco, Jr., J., Feb. 1, 2011).",
+   "mnemonic": {
+    "hook": "Two diplomats pass notes like classmates: “You won’t hand me over? I won’t hand you over.” An exchange of notes is still a real deal, no Senate hall pass needed.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": -0.15,
+      "z": 0.1,
+      "y": 0.3,
+      "text": "NOTE"
+     },
+     {
+      "t": "envelope",
+      "x": 0.15,
+      "z": 0.1,
+      "y": 0.3,
+      "text": "NOTE",
+      "rz": 0.3
+     },
+     {
+      "t": "flag",
+      "x": -0.3,
+      "z": 0.2,
+      "kind": "ph"
+     },
+     {
+      "t": "flag",
+      "x": 0.3,
+      "z": 0.2,
+      "kind": "us"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "BAYAN MUNA"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "EXECUTIVE AGREEMENT"
+     }
+    ]
+   }
+  },
+  "saguisag-v-ochoa-2016": {
+   "src": "reviewer",
+   "doctrine": "The President may enter into an executive agreement on foreign military bases, troops or facilities if it (1) is not the instrument that first allows their presence, or (2) merely implements an existing law or treaty. Art. XVIII, §25 applies only to the initial entry of foreign bases and troops. Once their presence has been allowed by a treaty, the President may choose the form of the agreement. EDCA implements the 1951 Mutual Defense Treaty and the Visiting Forces Agreement.",
+   "facts": "The Philippines and the United States signed the Enhanced Defense Cooperation Agreement (EDCA) in 2014 as an executive agreement, without Senate concurrence. It allows U.S. forces to use “agreed locations” in Philippine bases. Former senators Saguisag and others challenged it under Art. XVIII, §25.",
+   "issue": "Does EDCA require Senate concurrence as a treaty?",
+   "ruling": "No. EDCA is a valid executive agreement (Sereno, C.J., Jan. 12, 2016; MR denied July 26, 2016).",
+   "mnemonic": {
+    "hook": "A U.S. tank parks in a Philippine base through a side gate labeled EDCA. The front door (MDT and VFA treaties) was opened years ago, so no new Senate key is needed.",
+    "props": [
+     {
+      "t": "tank",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.5
+     },
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.15,
+      "s": 0.6,
+      "text": "EDCA"
+     },
+     {
+      "t": "flag",
+      "x": -0.3,
+      "z": 0.2,
+      "kind": "us"
+     },
+     {
+      "t": "flag",
+      "x": 0.3,
+      "z": 0.2,
+      "kind": "ph"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SAGUISAG"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "MDT + VFA ALREADY"
+     }
+    ]
+   }
+  },
+  "gutierrez-v-house-of-representatives-committee-o-2011": {
+   "src": "reviewer",
+   "doctrine": "Impeachment proceedings are “initiated” by the filing of a complaint and its referral to the House Committee on Justice. The one-year bar runs from that referral. The bar applies to proceedings, not complaints: several complaints may be referred together and heard in one proceeding. The Constitution requires only that impeachment rules be promulgated, not published. Questions on the rules followed in impeachment are justiciable under expanded judicial review.",
+   "facts": "In July 2010, two impeachment complaints (the Baraquel and Reyes complaints) were filed against Ombudsman Merceditas Gutierrez. The House referred both to the Committee on Justice on the same day, Aug. 11, 2010. Gutierrez argued that this violated the one-year bar and that the House’s impeachment rules were not published.",
+   "issue": "Did the referral of two impeachment complaints violate the one-year bar?",
+   "ruling": "No. The petition was dismissed (Carpio Morales, J., Feb. 15, 2011).",
+   "mnemonic": {
+    "hook": "Two complaint letters ride the same elevator up to the Justice Committee at the same time. The one-year timer starts when the elevator door opens; two letters, one ride, one proceeding.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": -0.12,
+      "z": 0.1,
+      "y": 0.3,
+      "text": "COMPLAINT 1"
+     },
+     {
+      "t": "envelope",
+      "x": 0.12,
+      "z": 0.1,
+      "y": 0.3,
+      "text": "COMPLAINT 2"
+     },
+     {
+      "t": "hourglass",
+      "x": 0.35,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "GUTIERREZ"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "HOUSE JUSTICE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "FILING + REFERRAL"
+     }
+    ]
+   }
+  },
+  "corona-v-senate-2012": {
+   "src": "reviewer",
+   "doctrine": "The Court will not pass judgment on how the Senate, as an impeachment court, applies its own rules of impeachment; that is a political question for the Senate. Distinguish Francisco and Gutierrez, where the Court reviewed the constitutionality of the rules adopted to guide the impeachment process. A petition against an impeachment trial becomes moot once the official is convicted and accepts the verdict.",
+   "facts": "Chief Justice Renato Corona was impeached by 188 members of the House in December 2011. He challenged the Articles of Impeachment and the Senate impeachment court’s rulings, including on the admission of evidence about his SALN and bank accounts. On May 29, 2012, the Senate convicted him and removed him from office.",
+   "issue": "May the Court review the impeachment proceedings against Chief Justice Corona?",
+   "ruling": "The petition was dismissed as moot after his conviction (Villarama, Jr., J., July 17, 2012).",
+   "mnemonic": {
+    "hook": "Corona waves a rulebook at the Senate impeachment court. The Supreme Court covers its eyes: how the Senate plays by its own rules is the Senate’s game.",
+    "props": [
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.1,
+      "text": "SENATE RULES"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "CORONA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "IMPEACHMENT COURT"
+     },
+     {
+      "t": "gavel",
+      "x": 0.2,
+      "z": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "POLITICAL QUESTION"
+     }
+    ]
+   }
+  },
+  "republic-v-sereno-2018": {
+   "src": "reviewer",
+   "doctrine": "Impeachment is not the exclusive means of removing an impeachable officer. Quo warranto lies to oust one who never had a valid title to the office, because one who lacked the qualifications never became an impeachable officer. Filing complete SALNs is a constitutional requirement that bears on integrity; a nominee who failed to file them lacked proven integrity, and appointment does not cure that ineligibility. Prescription does not run against the State in quo warranto. This abandoned the reading of In re Gonzales that impeachable officers can be removed only by impeachment.",
+   "facts": "The Solicitor General filed a quo warranto petition against Chief Justice Maria Lourdes Sereno for failing to submit her SALNs to the Judicial and Bar Council when she applied for Chief Justice in 2012. An impeachment complaint against her was pending in the House at the time.",
+   "issue": "May a Chief Justice be ousted through quo warranto rather than impeachment?",
+   "ruling": "Yes. Sereno was found disqualified from, and adjudged guilty of unlawfully holding, the office of Chief Justice, and was ousted (Tijam, J., May 11, 2018; 8–6 vote).",
+   "mnemonic": {
+    "hook": "Sereno’s seat at the head of the bench has a missing leg labeled SALN. The quo warranto saw finishes the job: the chair was never sturdy enough to be an impeachment throne.",
+    "props": [
+     {
+      "t": "chair",
+      "x": 0,
+      "z": 0,
+      "s": 0.7,
+      "c": "#7c2d12"
+     },
+     {
+      "t": "sign",
+      "x": 0.2,
+      "z": 0.2,
+      "s": 0.45,
+      "text": "MISSING: SALN"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "judge",
+      "text": "SERENO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "OSG: QUO WARRANTO"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "NOT ONLY IMPEACHMENT"
+     }
+    ]
+   }
+  },
+  "re-letter-of-mrs-ma-cristina-roco-corona-2021": {
+   "src": "reviewer",
+   "doctrine": "Impeachment results only in removal from office and perpetual disqualification; it does not include forfeiture of retirement benefits. Without a judicial conviction, an impeached official keeps accrued benefits. Chief Justice Corona, who died before any criminal case could resolve his liability, may be considered involuntarily retired, and his heirs are entitled to his retirement benefits and survivorship pension.",
+   "facts": "After Chief Justice Corona was convicted by the Senate in 2012 and died in 2016, his widow, Ma. Cristina Roco Corona, wrote the Court asking for his retirement benefits and a survivorship pension.",
+   "issue": "Is the widow of an impeached Chief Justice entitled to his retirement benefits and survivorship pension?",
+   "ruling": "Yes. The request was granted (Leonen, J., Jan. 12, 2021).",
+   "mnemonic": {
+    "hook": "A widow at the Court’s door with a piggy bank. Impeachment took the robe, not the piggy bank.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": 0,
+      "z": 0.1,
+      "text": "PENSION"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "MRS. CORONA"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "SC"
+     },
+     {
+      "t": "heart",
+      "x": 0.2,
+      "z": 0.2,
+      "y": 0.35,
+      "s": 0.4
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "REMOVAL ≠ FORFEITURE"
+     }
+    ]
+   }
+  },
+  "duterte-v-house-of-representatives-2025": {
+   "src": "claude-low",
+   "doctrine": "The one-year bar on impeachment proceedings applies here. The first three complaints against Vice-President Sara Duterte, filed in December 2024 and not acted upon, were deemed initiated and terminated when the House archived them on Feb. 5, 2025. The fourth complaint, filed by more than ⅓ of the House the same day, was therefore barred. Due process applies to impeachment: the official must be given a chance to be heard, and the evidence must be made available to all Members before they vote. (Claude’s summary, low confidence: check the full text and the January 2026 resolution.)",
+   "facts": "Three impeachment complaints were filed against Vice-President Sara Duterte in December 2024. They were not referred to the Committee on Justice. On Feb. 5, 2025, the last session day before the break, the House archived them, and a fourth complaint signed by more than ⅓ of the Members was transmitted to the Senate as the Articles of Impeachment.",
+   "issue": "Were the Articles of Impeachment barred by the one-year rule?",
+   "ruling": "Claude believes the Court unanimously held them unconstitutional and barred by the one-year rule (Leonen, J., July 25, 2025), adding that a new complaint could be filed after the bar lapsed. The Court resolved the House’s motion for reconsideration on Jan. 28, 2026; check that resolution.",
+   "mnemonic": {
+    "hook": "Three letters gather dust in a filing cabinet labeled ARCHIVED, and a fourth sprints to the Senate the same afternoon. A giant hourglass trips it at the door: one proceeding per year.",
+    "props": [
+     {
+      "t": "chest",
+      "x": -0.25,
+      "z": 0.05,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": -0.25,
+      "z": 0.28,
+      "s": 0.4,
+      "text": "ARCHIVED x3"
+     },
+     {
+      "t": "envelope",
+      "x": 0.2,
+      "z": 0.15,
+      "y": 0.3,
+      "text": "COMPLAINT 4"
+     },
+     {
+      "t": "hourglass",
+      "x": 0.1,
+      "z": -0.1,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "VP DUTERTE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "HOUSE"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ONE-YEAR BAR"
+     }
+    ]
+   }
+  },
+  "generillo-jr-v-senate-of-the-philippines-2026": {
+   "src": "pending",
+   "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (G.R. No. 278311, April 22, 2026) and add your own digest.",
+   "mnemonic": {
+    "hook": "Generillo knocks on the Senate impeachment court’s door holding a calendar marked April 2026. Fill in what the Court decided.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "GENERILLO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "SENATE"
+     },
+     {
+      "t": "calendar",
+      "x": 0,
+      "z": 0.1,
+      "text": "APR 2026"
+     },
+     {
+      "t": "gavel",
+      "x": -0.1,
+      "z": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ADD DIGEST"
+     }
+    ]
+   }
+  },
+  "torreon-v-house-of-representatives-committee-on--2026": {
+   "src": "pending",
+   "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (G.R. No. E-05546, 2026) and add your own digest.",
+   "mnemonic": {
+    "hook": "Torreon storms the House Justice Committee with a tower (“torre”) of papers. Fill in what the Court decided.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "TORREON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "senator",
+      "text": "HOUSE JUSTICE"
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05,
+      "y": 0.12
+     },
+     {
+      "t": "book",
+      "x": 0,
+      "z": 0.05,
+      "y": 0.24
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ADD DIGEST"
+     }
+    ]
+   }
+  }
+ }
+}

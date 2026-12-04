@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { tex, repeated, signTexture, FONT, SERIF, wrap, disposeTex } from './textures.js';
 import { buildMnemonic } from './mnemonics.js';
 
-export const SRC_LABEL = { digest: 'From your Nov 3 digest', midterm: 'From your midterm digest masterfile', claude: 'Claude’s summary: verify against the full text', 'claude-low': 'Claude’s summary, LOW confidence: check the full text', pending: 'No summary yet: add your own digest' };
+export const SRC_LABEL = { digest: 'From your Nov 3 digest', midterm: 'From your midterm digest masterfile', claude: 'Claude’s summary: verify against the full text', reviewer: 'Doctrine from your DG reviewer; facts are Claude’s summary: verify', 'claude-low': 'Claude’s summary, LOW confidence: check the full text', pending: 'No summary yet: add your own digest' };
 
 const WALL_H = 4.2, CORR = 2.5, DEPTH = 12, DOOR_W = 2.6, DOOR_H = 3.0, T = 0.24;
 const M = (o) => new THREE.MeshStandardMaterial(o);
