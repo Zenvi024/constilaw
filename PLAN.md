@@ -41,9 +41,11 @@ The address works as a recall chain: "Gesù → 2nd floor → Room 3 → the kar
 | District | Status |
 |---|---|
 | V-B Executive | **Filled.** 63 case cards (21 from the Nov 3 digests; 36 Claude summaries to verify; 5 low-confidence; 1 pending: *Pamatong v. Duterte*), a mnemonic scene on every pedestal, and provision plaques in all 25 rooms. |
-| I → II → III → IV → V-A Congress → V-C Judiciary | Next, **in syllabus order** (Zen's choice). Finals: **December 16, 2026**. |
+| I Basic Concepts (Gate 2) | **Filled.** 3 U.S. cases (Obergefell, 303 Creative, Dobbs) from the midterm masterfile, with scenes and a theme plaque. |
+| II Interpreting (Old Rizal) | **Filled.** 14 cases from the midterm masterfile, scenes on every pedestal, plaques for supremacy, interpretation aids and Art. XVII. |
+| III → IV → V-A Congress → V-C Judiciary | Next, **in syllabus order** (Zen's choice). Finals: **December 16, 2026**. |
 
-Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provision` and `cases.{caseKey}` with `doctrine`, `facts`, `issue`, `ruling`, `src` (`digest`, `claude`, `claude-low`, `pending`) and `mnemonic {hook, props[]}`. Props come from `palace/js/mnemonics.js` (`PROP_TYPES`). Run `python3 tools/build_palace.py` after editing.
+Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provision` and `cases.{caseKey}` with `doctrine`, `facts`, `issue`, `ruling`, `src` (`digest` = Nov 3 digests, `midterm` = midterm digest masterfile, `claude`, `claude-low`, `pending`) and `mnemonic {hook, props[]}`. Props come from `palace/js/mnemonics.js` (`PROP_TYPES`). Run `python3 tools/build_palace.py` after editing.
 
 ## Recurring cast (mnemonic scenes)
 | Character | Look | Stands for |
@@ -51,6 +53,7 @@ Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provisio
 | The President | White barong, red sash, shades (yellow for Cory) | Any act of the sitting President |
 | Tita COA | Green visor, calculator | COA disallowances and audit |
 | Juan | Salakot | The citizen or taxpayer petitioner |
+| The Judge | Black robe | The Supreme Court or a named justice/ponente |
 | Soldier / Cop | Olive with helmet / navy with cap | AFP / PNP |
 | The CA gate | A gate labeled CA | Commission on Appointments confirmation |
 

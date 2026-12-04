@@ -6,7 +6,7 @@ import * as THREE from 'three';
 import { tex, repeated, signTexture, FONT, SERIF, wrap, disposeTex } from './textures.js';
 import { buildMnemonic } from './mnemonics.js';
 
-export const SRC_LABEL = { digest: 'From your Nov 3 digest', claude: 'Claude’s summary: verify against the full text', 'claude-low': 'Claude’s summary, LOW confidence: check the full text', pending: 'No summary yet: add your own digest' };
+export const SRC_LABEL = { digest: 'From your Nov 3 digest', midterm: 'From your midterm digest masterfile', claude: 'Claude’s summary: verify against the full text', 'claude-low': 'Claude’s summary, LOW confidence: check the full text', pending: 'No summary yet: add your own digest' };
 
 const WALL_H = 4.2, CORR = 2.5, DEPTH = 12, DOOR_W = 2.6, DOOR_H = 3.0, T = 0.24;
 const M = (o) => new THREE.MeshStandardMaterial(o);
@@ -304,7 +304,7 @@ function caseCardTexture(cs, n, color, prog) {
     let k = 1.4; while (k > 0.8 && !run(k, false)) k -= 0.05;
     run(k, true);
     const src = SRC_LABEL[ct.src] || '';
-    if (src) { x.font = `700 17px ${FONT}`; x.fillStyle = ct.src === 'digest' ? '#15803d' : ct.src === 'pending' ? '#b91c1c' : '#b45309'; x.fillText(src.toUpperCase(), 32, H - 22); }
+    if (src) { x.font = `700 17px ${FONT}`; x.fillStyle = (ct.src === 'digest' || ct.src === 'midterm') ? '#15803d' : ct.src === 'pending' ? '#b91c1c' : '#b45309'; x.fillText(src.toUpperCase(), 32, H - 22); }
   } else {
     x.font = `italic 26px ${SERIF}`; x.fillStyle = '#6b7280';
     for (const l of wrap(x, 'Digest card and mnemonic scene arrive with this district’s fill. Stand here and press E to open the case.', 768)) { x.fillText(l, 32, y + 26); y += 34; }

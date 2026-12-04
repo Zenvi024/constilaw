@@ -1,0 +1,752 @@
+{
+ "_about": "Part II: Interpreting the Constitution. Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "oldrizal.f1.r1": {
+   "provision": "Supremacy: the Constitution is the fundamental law to which every statute, treaty, contract and official act must conform; whatever conflicts with it is void. Self-execution: in case of doubt, a provision is presumed self-executing (Manila Prince). Art. XII, §10(2): “In the grant of rights, privileges, and concessions covering the national economy and patrimony, the State shall give preference to qualified Filipinos.” Art. VIII, §1: judicial power includes the duty to determine grave abuse of discretion by any branch."
+  },
+  "oldrizal.f2.r1": {
+   "provision": "Aids to construction: (1) verba legis: words are given their ordinary meaning, since the Constitution is not primarily a lawyer’s document; (2) ratio legis et anima: if words are ambiguous, look to the framers’ and the people’s intent; (3) ut magis valeat quam pereat: read the Constitution as a whole. Provisions apply prospectively unless they clearly say otherwise. Art. VIII, §10: judges’ salaries are fixed by law and “shall not be decreased” during their term, but the 1987 text drops the old tax exemption."
+  },
+  "oldrizal.f3.r1": {
+   "provision": "Art. XVII. §1: amendment or revision by (1) Congress on a ¾ vote of all its Members, or (2) a constitutional convention. §2: amendments only (not revisions) by people’s initiative: a petition of at least 12% of all registered voters, with at least 3% in every legislative district; not within 5 years of ratification nor more than once every 5 years; Congress must provide the implementing law. §3: Congress calls a convention by ⅔ of all Members, or by majority submits the question to the electorate. §4: valid when ratified by a majority of votes cast in a plebiscite held 60 to 90 days after approval (or after COMELEC certifies the petition)."
+  }
+ },
+ "cases": {
+  "manila-prince-hotel-v-gsis-1997": {
+   "src": "midterm",
+   "doctrine": "In case of doubt, a constitutional provision is presumed self-executing. Art. XII, §10(2) (the Filipino First Policy) is self-executing; the Manila Hotel is part of the national patrimony; and its sale by GSIS, a government-owned corporation, is State action bound by the Constitution.",
+   "facts": "GSIS put 30–51% of Manila Hotel Corp. shares up for public bidding. Malaysian firm Renong Berhad bid ₱44 per share, higher than Manila Prince Hotel’s ₱41.58. Before the award, Manila Prince matched the ₱44 bid, but GSIS refused to accept it.",
+   "issue": "Is Art. XII, §10(2) self-executing, and must GSIS prefer the qualified Filipino bidder who matched the foreign bid?",
+   "ruling": "Yes. Petition granted (Bellosillo, J., Feb. 3, 1997). GSIS was ordered to accept Manila Prince’s matching bid and execute the sale.",
+   "mnemonic": {
+    "hook": "Juan in a salakot slaps down ₱44 to match the foreigner’s bid. The hotel key flies to Juan, and the Constitution plaque switches itself on with no batteries (no law) needed: SELF-EXECUTING.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.75
+     },
+     {
+      "t": "person",
+      "x": -0.4,
+      "z": 0.05,
+      "role": "juan",
+      "text": "MANILA PRINCE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": 0.05,
+      "role": "civilian",
+      "text": "RENONG",
+      "c": "#7f8c8d"
+     },
+     {
+      "t": "moneybag",
+      "x": -0.15,
+      "z": 0.3,
+      "s": 0.8,
+      "text": "₱44"
+     },
+     {
+      "t": "key",
+      "x": 0.1,
+      "z": 0.3,
+      "y": 0.15
+     },
+     {
+      "t": "flag",
+      "x": -0.45,
+      "z": -0.3,
+      "kind": "ph"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.35,
+      "s": 0.75,
+      "text": "SELF-EXECUTING"
+     }
+    ]
+   }
+  },
+  "perfecto-v-meer-1950": {
+   "src": "midterm",
+   "doctrine": "Taxing a judge’s salary is an unconstitutional diminution of compensation (1935 Constitution, Art. VIII, §9), because the guarantee protects judicial independence. Constitutional provisions are read in light of their purpose and history; foreign rulings are not transplanted mechanically.",
+   "facts": "The Collector of Internal Revenue assessed Justice Gregorio Perfecto ₱802 in income tax on his 1946 salary. Perfecto paid under protest and sued for a refund, which the trial court granted.",
+   "issue": "Is the income tax on a judge’s salary a diminution prohibited by the Constitution?",
+   "ruling": "Yes. Refund affirmed (Bengzon, J., 1950).",
+   "mnemonic": {
+    "hook": "The taxman’s hand reaches into Justice Perfecto’s piggy bank, but a shield marked NO DIMINUTION slams down. ₱802 flies back to the judge.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": 0,
+      "z": 0.05,
+      "text": "SALARY"
+     },
+     {
+      "t": "shield",
+      "x": 0.05,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "NO DIMINUTION"
+     },
+     {
+      "t": "person",
+      "x": -0.4,
+      "z": -0.2,
+      "role": "judge",
+      "text": "PERFECTO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "TAXMAN",
+      "c": "#34495e"
+     },
+     {
+      "t": "coins",
+      "x": -0.3,
+      "z": 0.3,
+      "n": 4
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.3,
+      "s": 0.6,
+      "text": "₱802 BACK"
+     }
+    ]
+   }
+  },
+  "endencia-v-david-1953": {
+   "src": "midterm",
+   "doctrine": "Interpreting the Constitution is a judicial function. Congress cannot declare by statute what a constitutional provision means; R.A. 590, §13, which said that taxing judges’ salaries is not a diminution, invaded judicial power and violated the separation of powers.",
+   "facts": "After Perfecto v. Meer, Congress enacted R.A. 590, §13, declaring that no salary is exempt from income tax and that taxing it is not a diminution. Justices Endencia and Jugo were taxed on their salaries and sued for refunds.",
+   "issue": "Can Congress, by law, interpret the Constitution so that a tax on judges’ salaries is not a diminution?",
+   "ruling": "No. §13 is unconstitutional, and the tax on judges’ salaries remains a prohibited diminution (Montemayor, J., 1953).",
+   "mnemonic": {
+    "hook": "A senator tries on the judge’s robe and grabs the gavel to announce “TAX IS NOT DIMINUTION!”. The robe is three sizes too big: only courts interpret.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0,
+      "role": "senator",
+      "text": "CONGRESS"
+     },
+     {
+      "t": "gavel",
+      "x": 0.1,
+      "z": 0.2
+     },
+     {
+      "t": "scroll",
+      "x": 0.4,
+      "z": 0.05,
+      "text": "R.A. 590 §13"
+     },
+     {
+      "t": "cross",
+      "x": 0.4,
+      "z": 0.15,
+      "y": 0.3,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": -0.35,
+      "role": "judge",
+      "text": "ENDENCIA"
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "ONLY COURTS INTERPRET"
+     }
+    ]
+   }
+  },
+  "francisco-v-house-of-representatives-2003": {
+   "src": "midterm",
+   "doctrine": "Under Art. VIII, §1, the Court has the duty to decide whether any branch committed grave abuse of discretion, even in impeachment. “Initiated” under Art. XI, §3(5) means a complaint is filed and referred to the House Committee on Justice; once that happens, no second complaint may be initiated against the same official within one year.",
+   "facts": "The first impeachment complaint against Chief Justice Hilario Davide (June 2003) was dismissed by the Justice Committee as insufficient in substance. In October 2003, Reps. Teodoro and Fuentebella filed a second complaint endorsed by more than one-third of the House. Petitioners argued the one-year bar was violated.",
+   "issue": "Is the second impeachment complaint barred by the one-year rule, and can the Court review it?",
+   "ruling": "Yes, the Court can review it. The second complaint is barred, and §§16–17 of the House Impeachment Rules are unconstitutional (Carpio-Morales, J., 2003).",
+   "mnemonic": {
+    "hook": "Two impeachment envelopes race toward Chief Justice Davide. The second smashes into a calendar wall reading 1 YEAR, while the Court peers in with a magnifier: even impeachment can be reviewed.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": -0.35,
+      "z": 0.15,
+      "text": "#1"
+     },
+     {
+      "t": "envelope",
+      "x": -0.05,
+      "z": 0.15,
+      "text": "#2",
+      "rz": 0.3
+     },
+     {
+      "t": "calendar",
+      "x": 0.25,
+      "z": 0.15,
+      "text": "1 YEAR"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge",
+      "text": "DAVIDE"
+     },
+     {
+      "t": "magnifier",
+      "x": -0.3,
+      "z": -0.2
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "FILED + REFERRED = INITIATED"
+     }
+    ]
+   }
+  },
+  "in-re-supreme-court-judicial-independence-v-judi-2015": {
+   "src": "midterm",
+   "doctrine": "The Court’s power to interpret the Constitution is not unlimited. Judicial review requires an actual case or controversy and legal standing. Proposed bills are not yet laws, so ruling on them would be an advisory opinion, which the Court cannot give.",
+   "facts": "Rolly Mijares, a taxpayer, sought mandamus against Congress after Representatives filed bills in 2014 to abolish the Judiciary Development Fund (JDF) and replace it with a Judiciary Support Fund remitted to the National Treasury. He claimed this threatened judicial independence and fiscal autonomy.",
+   "issue": "Should the Court issue mandamus to stop Congress from abolishing the JDF?",
+   "ruling": "No. Dismissed (Leonen, J., Resolution, Jan. 21, 2015). There is no actual case, Mijares has no standing, and mandamus cannot compel Congress to stop legislating.",
+   "mnemonic": {
+    "hook": "Mijares begs the Court to strike a bill still asleep in its crib. The judge refuses to wake a baby that isn’t a law yet: NO ADVISORY OPINIONS.",
+    "props": [
+     {
+      "t": "bed",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.7
+     },
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "y": 0.18,
+      "s": 0.7,
+      "text": "JDF BILL"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "MIJARES"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.38,
+      "s": 0.75,
+      "text": "NO ADVISORY OPINIONS"
+     },
+     {
+      "t": "bubble",
+      "x": 0,
+      "z": 0.05,
+      "r": 0.3
+     }
+    ]
+   }
+  },
+  "nitafan-v-commissioner-of-internal-revenue-1987": {
+   "src": "midterm",
+   "doctrine": "The intent of the framers and of the people who ratified the Constitution governs its interpretation. The 1987 Constitutional Commission deliberately dropped the tax exemption of judges’ salaries, so taxing them is no longer a diminution. Perfecto and Endencia are discarded.",
+   "facts": "Judges of the Manila RTC sought to stop the Commissioner of Internal Revenue and the Court’s finance officers from withholding income tax from their salaries, invoking Art. VIII, §10 (“shall not be decreased”).",
+   "issue": "Does withholding income tax from judges’ salaries violate Art. VIII, §10 of the 1987 Constitution?",
+   "ruling": "No. Petition dismissed (Melencio-Herrera, J., 1987). Judges’ salaries are taxable like everyone else’s.",
+   "mnemonic": {
+    "hook": "A judge’s piggy bank now has a TAX slot cut into it. Through a telescope, the judge spots the 1986 framers erasing the old exemption.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": 0.05,
+      "z": 0.05,
+      "text": "TAX SLOT"
+     },
+     {
+      "t": "telescope",
+      "x": -0.35,
+      "z": 0.15
+     },
+     {
+      "t": "scroll",
+      "x": 0.4,
+      "z": 0.05,
+      "text": "1986 ConCom RECORDS"
+     },
+     {
+      "t": "eraser",
+      "x": 0.4,
+      "z": 0.25,
+      "y": 0.05,
+      "s": 0.7,
+      "text": "EXEMPT"
+     },
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": -0.3,
+      "role": "judge",
+      "text": "NITAFAN"
+     },
+     {
+      "t": "sign",
+      "x": 0.15,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "FRAMERS’ INTENT"
+     }
+    ]
+   }
+  },
+  "filoteo-jr-v-sandiganbayan-1996": {
+   "src": "midterm",
+   "doctrine": "Constitutional provisions apply prospectively unless they expressly provide otherwise. The 1987 requirement that a waiver of the right to counsel be in writing and made in the presence of counsel (Art. III, §12) does not reach a 1982 waiver valid under the rules then in force.",
+   "facts": "Filoteo, a police officer, was charged with the 1982 hijacking of a mail van carrying postal money orders. In 1982 he executed an extrajudicial confession after waiving his right to counsel without a lawyer present. The Sandiganbayan convicted him.",
+   "issue": "Is Filoteo’s uncounselled 1982 waiver inadmissible under the 1987 Constitution?",
+   "ruling": "No. The waiver was valid when made; the 1987 rule is prospective. The conviction stands, though the Court modified the classification of the crime.",
+   "mnemonic": {
+    "hook": "A hijacked mail van drives only FORWARD along an arrow from 1982. The new rule can’t reverse back to catch the old waiver.",
+    "props": [
+     {
+      "t": "truck",
+      "x": -0.05,
+      "z": 0.05,
+      "text": "MAIL VAN",
+      "c": "#c0392b"
+     },
+     {
+      "t": "arrow",
+      "x": 0.3,
+      "z": 0.3,
+      "y": 0.1
+     },
+     {
+      "t": "calendar",
+      "x": -0.42,
+      "z": 0.1,
+      "text": "1982"
+     },
+     {
+      "t": "person",
+      "x": 0.4,
+      "z": -0.2,
+      "role": "prisoner",
+      "text": "FILOTEO"
+     },
+     {
+      "t": "envelope",
+      "x": 0.1,
+      "z": -0.2,
+      "y": 0.3,
+      "rz": 0.6
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "PROSPECTIVE ONLY"
+     }
+    ]
+   }
+  },
+  "j-m-tuason-co-inc-v-land-tenure-administration-1970": {
+   "src": "midterm",
+   "doctrine": "An inaccuracy apparent on the face of a statute does not suffice to invalidate it. Reading the Constitution by its framers’ intent (social justice and the expropriation of landed estates), R.A. 2616 on the Tatalon Estate is valid, although its §4 (barring ejectment suits) remains void per Cuatico v. CA.",
+   "facts": "R.A. 2616 provided for the expropriation of the Tatalon Estate in Quezon City for resale to its occupants. The trial court held it unconstitutional; on Feb. 13, 1970 the Supreme Court reversed. J.M. Tuason moved for reconsideration, citing due process, equal protection and a misdescription of the estate’s ownership in the law.",
+   "issue": "Does R.A. 2616 suffer from a constitutional infirmity?",
+   "ruling": "No. The motion for reconsideration is denied (Fernando, J., Resolution, 1970); the statute stands, save §4.",
+   "mnemonic": {
+    "hook": "A Tatalon Estate house carries a map with a big typo, but the scales of justice won’t knock it down. Only the NO-EJECTMENT sign (§4) is crossed out.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.2,
+      "s": 0.7,
+      "text": "TATALON (typo)"
+     },
+     {
+      "t": "scales",
+      "x": 0.38,
+      "z": 0.1
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.35,
+      "s": 0.6,
+      "text": "§4 NO EJECTMENT"
+     },
+     {
+      "t": "cross",
+      "x": 0.3,
+      "z": -0.3,
+      "y": 0.55,
+      "s": 0.5
+     },
+     {
+      "t": "book",
+      "x": -0.35,
+      "z": -0.3,
+      "open": true,
+      "text": "SOCIAL JUSTICE"
+     }
+    ]
+   }
+  },
+  "santiago-v-comelec-1997": {
+   "src": "midterm",
+   "doctrine": "Art. XVII, §2 is not self-executing; it needs an implementing law. R.A. 6735 is incomplete, inadequate and wanting in essential terms on initiatives to amend the Constitution, so COMELEC Res. 2300 is void insofar as it covers them, and COMELEC had no jurisdiction over the Delfin petition.",
+   "facts": "Atty. Jesus Delfin (of PIRMA) filed with COMELEC a petition to amend the Constitution by people’s initiative to lift the term limits of elective officials. COMELEC ordered the petition published and set hearings. Senator Miriam Defensor Santiago sought prohibition.",
+   "issue": "Is R.A. 6735 a sufficient enabling law for amending the Constitution by people’s initiative?",
+   "ruling": "No. Petition granted (Davide, J., March 19, 1997). COMELEC was barred from entertaining the Delfin petition.",
+   "mnemonic": {
+    "hook": "PIRMA’s ballot box sits on a truck with no engine (R.A. 6735 is missing parts). Delfin pushes, but it won’t move toward the TERM LIMITS gate.",
+    "props": [
+     {
+      "t": "truck",
+      "x": -0.1,
+      "z": 0.05,
+      "text": "R.A. 6735 (no engine)"
+     },
+     {
+      "t": "ballot",
+      "x": -0.1,
+      "z": 0.05,
+      "y": 0.3,
+      "s": 0.6,
+      "text": "PIRMA"
+     },
+     {
+      "t": "person",
+      "x": -0.45,
+      "z": -0.05,
+      "role": "civilian",
+      "text": "DELFIN"
+     },
+     {
+      "t": "gate",
+      "x": 0.38,
+      "z": -0.2,
+      "s": 0.8,
+      "closed": true,
+      "text": "TERM LIMITS"
+     },
+     {
+      "t": "person",
+      "x": 0.1,
+      "z": -0.38,
+      "role": "senator",
+      "text": "SANTIAGO",
+      "c": "#8e44ad"
+     },
+     {
+      "t": "sign",
+      "x": 0.4,
+      "z": 0.3,
+      "s": 0.6,
+      "text": "INADEQUATE"
+     }
+    ]
+   }
+  },
+  "gonzales-v-comelec-1967": {
+   "src": "midterm",
+   "doctrine": "When Congress acts as a constituent assembly, it derives its power from the Constitution and must act within its limits, so whether it violated the Constitution is a justiciable question, not a political one.",
+   "facts": "Congress, sitting as a constituent assembly, passed Resolutions of Both Houses (R.B.H.) Nos. 1 to 3 proposing amendments (enlarging the House, allowing members to sit in the convention, and calling a convention). R.A. 4913 submitted them to the people at the November 1967 general elections. Gonzales challenged both.",
+   "issue": "Can the Court review acts of Congress as a constituent assembly, and are the resolutions and R.A. 4913 valid?",
+   "ruling": "The question is justiciable. On the merits the challenge failed, so the amendments could be submitted together with the 1967 general elections (Concepcion, C.J.).",
+   "mnemonic": {
+    "hook": "Congressmen wear hard hats labelled CONSTITUENT ASSEMBLY while building the Constitution, but the judge still inspects every brick with a magnifier.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.35,
+      "z": 0,
+      "role": "senator",
+      "text": "CONGRESS",
+      "hat": "#f1c40f"
+     },
+     {
+      "t": "ladder",
+      "x": -0.05,
+      "z": -0.1,
+      "h": 0.6
+     },
+     {
+      "t": "scroll",
+      "x": 0.15,
+      "z": 0.1,
+      "text": "R.B.H. 1-3"
+     },
+     {
+      "t": "magnifier",
+      "x": 0.35,
+      "z": 0.2
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge",
+      "text": "CONCEPCION"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "JUSTICIABLE"
+     }
+    ]
+   }
+  },
+  "tolentino-v-comelec-1971": {
+   "src": "midterm",
+   "doctrine": "Amendments must be submitted to the people as a whole, at one time, so voters have sufficient time and ample basis to appraise each amendment and how it fits with the rest of the Constitution. A convention cannot hold piecemeal plebiscites.",
+   "facts": "The 1971 Constitutional Convention approved Organic Resolution No. 1, lowering the voting age from 21 to 18, and asked COMELEC to submit it alone in a plebiscite with the November 8, 1971 local elections. Senator Arturo Tolentino sought prohibition.",
+   "issue": "Can the Convention submit a single amendment for ratification ahead of its other proposals?",
+   "ruling": "No. The plebiscite on Organic Resolution No. 1 was prohibited (Barredo, J., 1971).",
+   "mnemonic": {
+    "hook": "The Convention tries to serve the Constitution cake one tiny slice at a time (VOTE AT 18). Justice Barredo slaps the plate: serve the WHOLE cake.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.25,
+      "s": 0.6,
+      "text": "SLICE: VOTE AT 18"
+     },
+     {
+      "t": "person",
+      "x": -0.4,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "CONCON"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "judge",
+      "text": "BARREDO"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.38,
+      "s": 0.75,
+      "text": "NO PIECEMEAL"
+     }
+    ]
+   }
+  },
+  "planas-v-comelec-1973": {
+   "src": "midterm",
+   "doctrine": "Whether a presidential decree calling a plebiscite on a proposed Constitution is valid is a justiciable question, not a political one. A decree that purports to have the force of law is subject to judicial review like any other law.",
+   "facts": "The 1971 Convention approved the proposed Constitution on Nov. 29, 1972, during martial law. President Marcos issued P.D. 73 setting a plebiscite for Jan. 15, 1973. Charito Planas and others sued to stop COMELEC, arguing that only Congress can call a plebiscite and that free debate was impossible under martial law.",
+   "issue": "Is the validity of P.D. 73 a political question beyond judicial review?",
+   "ruling": "No, it is justiciable. The cases were later overtaken by the Citizens Assemblies and Proclamation 1102, which declared the 1973 Constitution ratified.",
+   "mnemonic": {
+    "hook": "P.D. 73 hides behind a mask labelled POLITICAL QUESTION. The Court’s magnifier sees it is really a law in disguise.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.05,
+      "text": "P.D. 73"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.35,
+      "s": 0.55,
+      "text": "POLITICAL Q? (mask)"
+     },
+     {
+      "t": "magnifier",
+      "x": 0.35,
+      "z": 0.15
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "president",
+      "text": "MARCOS"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "civilian",
+      "text": "PLANAS",
+      "hair": "#2c1a0e"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "JUSTICIABLE"
+     }
+    ]
+   }
+  },
+  "javellana-v-executive-secretary-1973": {
+   "src": "midterm",
+   "doctrine": "A Constitution may be considered in force once the people have acquiesced in it, even if its ratification did not strictly follow the previous Constitution.",
+   "facts": "Instead of the Jan. 15, 1973 plebiscite, Citizens Assemblies (barangays) voted by show of hands. On Jan. 17, 1973 Marcos issued Proclamation 1102, declaring the 1973 Constitution ratified. Javellana and others sought to stop officials from implementing it.",
+   "issue": "Was the 1973 Constitution validly ratified, and is it in force?",
+   "ruling": "Petitions dismissed. The justices split on ratification, but the Court held that “there is no further judicial obstacle to the new Constitution being considered in force and effect” (Concepcion, C.J.).",
+   "mnemonic": {
+    "hook": "Juans in a Citizens Assembly raise hands; Marcos crowns the 1973 scroll. Chief Justice Concepcion shrugs at the empty court bench: NO FURTHER JUDICIAL OBSTACLE.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": 0.1,
+      "z": 0.05,
+      "text": "1973"
+     },
+     {
+      "t": "crown",
+      "x": 0.1,
+      "z": 0.05,
+      "y": 0.45,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.48,
+      "z": 0.25,
+      "role": "juan",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": 0.4,
+      "role": "juan",
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.47,
+      "z": -0.05,
+      "role": "judge",
+      "text": "CONCEPCION"
+     },
+     {
+      "t": "person",
+      "x": -0.2,
+      "z": -0.35,
+      "role": "president",
+      "text": "MARCOS"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": 0.38,
+      "s": 0.6,
+      "text": "ACQUIESCENCE"
+     }
+    ]
+   }
+  },
+  "lambino-v-comelec-2006": {
+   "src": "midterm",
+   "doctrine": "Under Art. XVII, §2, the people must see the full text of the proposed amendment before they sign. A people’s initiative may propose only amendments, not revisions; changing from a bicameral-presidential to a unicameral-parliamentary system is a revision.",
+   "facts": "The Lambino group gathered about 6.3 million signatures for a petition to shift to a unicameral-parliamentary government. COMELEC denied due course, citing Santiago v. COMELEC.",
+   "issue": "Did the Lambino initiative comply with Art. XVII, §2?",
+   "ruling": "No. Petition dismissed (Carpio, J., Oct. 25, 2006). The signature sheets did not carry the full text, and the proposal was a revision.",
+   "mnemonic": {
+    "hook": "Lambino flashes a tiny signature sheet while hiding the real document behind his back. A crane rips the roof off the house: that’s a REVISION, not a paint job.",
+    "props": [
+     {
+      "t": "house",
+      "x": 0.2,
+      "z": -0.05,
+      "s": 0.65
+     },
+     {
+      "t": "crane",
+      "x": 0.45,
+      "z": -0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.38,
+      "z": 0,
+      "role": "civilian",
+      "text": "LAMBINO"
+     },
+     {
+      "t": "scroll",
+      "x": -0.48,
+      "z": -0.15,
+      "s": 0.6,
+      "text": "FULL TEXT (hidden)"
+     },
+     {
+      "t": "envelope",
+      "x": -0.2,
+      "z": 0.25,
+      "text": "6.3M SIGNS"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.38,
+      "s": 0.7,
+      "text": "REVISION ≠ AMENDMENT"
+     }
+    ]
+   }
+  }
+ }
+}

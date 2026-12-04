@@ -1,0 +1,157 @@
+{
+ "_about": "Part I: Basic Concepts (preliminary readings). Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "gate2.f1.r1": {
+   "provision": "Theme: a constitution means what courts say it means. These three U.S. cases show judges reading the same words (“liberty”, “due process”, “freedom of speech”) to expand rights, shrink them, or set them against each other. Read with Gatmaytan, “The Philippines’ Authoritarian Constitution” (2023)."
+  }
+ },
+ "cases": {
+  "obergefell-v-hodges-2015": {
+   "src": "midterm",
+   "doctrine": "The Fourteenth Amendment’s Due Process and Equal Protection Clauses guarantee same-sex couples the fundamental right to marry. States must license such marriages and recognize those validly performed in other states.",
+   "facts": "Fourteen same-sex couples and two men whose partners had died sued officials in Michigan, Kentucky, Ohio and Tennessee, whose laws defined marriage as between one man and one woman. The district courts ruled for them; the Sixth Circuit consolidated the cases and reversed.",
+   "issue": "Does the Fourteenth Amendment require a state to license a marriage between two people of the same sex, and to recognize such a marriage lawfully performed out of state?",
+   "ruling": "Yes to both. Reversed (Kennedy, J., 5–4). Marriage is a fundamental right, and excluding same-sex couples denies them liberty and equal protection.",
+   "mnemonic": {
+    "hook": "Two grooms top a wedding cake iced with “14th”. Justice Kennedy officiates, and every state flag has to salute the couple.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 2
+     },
+     {
+      "t": "heart",
+      "x": -0.05,
+      "z": 0.05,
+      "y": 0.32,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": 0.2,
+      "role": "civilian",
+      "s": 0.8,
+      "text": "GROOM"
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.2,
+      "role": "civilian",
+      "s": 0.8,
+      "text": "GROOM"
+     },
+     {
+      "t": "person",
+      "x": 0,
+      "z": -0.32,
+      "role": "judge",
+      "text": "KENNEDY"
+     },
+     {
+      "t": "sign",
+      "x": 0.45,
+      "z": -0.1,
+      "s": 0.8,
+      "text": "14th AM: RIGHT TO MARRY"
+     }
+    ]
+   }
+  },
+  "303-creative-llc-v-elenis-2023": {
+   "src": "midterm",
+   "doctrine": "The First Amendment forbids a state from compelling a person to create speech she does not believe. Custom wedding websites are pure speech, so a public-accommodations law cannot force a designer to make one celebrating a message she rejects.",
+   "facts": "Lorie Smith, owner of 303 Creative LLC, wanted to expand her graphic-design business into wedding websites, but not for same-sex weddings because of her religious beliefs. She sued pre-emptively, fearing enforcement of the Colorado Anti-Discrimination Act (CADA). The Tenth Circuit ruled against her.",
+   "issue": "Can Colorado apply CADA to compel a website designer to create expressive designs conveying messages she disagrees with?",
+   "ruling": "No. Reversed (Gorsuch, J., June 30, 2023, 6–3). Her websites are original, customized expression; compelling them violates free speech.",
+   "mnemonic": {
+    "hook": "Lorie sits at her printer. Colorado shouts “CADA!” through a megaphone, but the printer refuses to print words she won’t say: PURE SPEECH.",
+    "props": [
+     {
+      "t": "printer",
+      "x": 0,
+      "z": 0.1,
+      "text": "303 CREATIVE"
+     },
+     {
+      "t": "person",
+      "x": -0.38,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "LORIE",
+      "hair": "#5b3a1a"
+     },
+     {
+      "t": "megaphone",
+      "x": 0.4,
+      "z": 0.05,
+      "text": "CADA"
+     },
+     {
+      "t": "sign",
+      "x": 0.15,
+      "z": -0.35,
+      "s": 0.8,
+      "text": "PURE SPEECH"
+     },
+     {
+      "t": "cross",
+      "x": 0.05,
+      "z": 0.25,
+      "y": 0.25,
+      "s": 0.5
+     }
+    ]
+   }
+  },
+  "dobbs-v-jackson-women-s-health-organization-2022": {
+   "src": "midterm",
+   "doctrine": "The “liberty” protected by the Fourteenth Amendment covers only rights deeply rooted in the Nation’s history and tradition; abortion is not one of them. Stare decisis is not an inexorable command, so Roe v. Wade and Planned Parenthood v. Casey are overruled and the issue returns to the people and their elected representatives.",
+   "facts": "Mississippi’s Gestational Age Act banned most abortions after 15 weeks. Jackson Women’s Health Organization, the state’s only abortion clinic, challenged it, and the lower courts struck it down under Roe and Casey.",
+   "issue": "Is Mississippi’s 15-week ban constitutional, and does the Constitution confer a right to abortion?",
+   "ruling": "The ban is upheld; there is no constitutional right to abortion. Roe and Casey are overruled (Alito, J., 2022).",
+   "mnemonic": {
+    "hook": "Justice Alito rubs a giant eraser over a calendar stuck at WEEK 15, reading from a dusty history scroll: “not deeply rooted”.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": 0.05,
+      "z": 0,
+      "text": "WEEK 15"
+     },
+     {
+      "t": "eraser",
+      "x": 0.05,
+      "z": 0.2,
+      "y": 0.35,
+      "rz": 0.3,
+      "text": "ROE"
+     },
+     {
+      "t": "scroll",
+      "x": -0.4,
+      "z": 0.05,
+      "text": "HISTORY & TRADITION"
+     },
+     {
+      "t": "person",
+      "x": 0.38,
+      "z": -0.25,
+      "role": "judge",
+      "text": "ALITO"
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.38,
+      "s": 0.75,
+      "text": "STARE DECISIS ≠ INEXORABLE"
+     }
+    ]
+   }
+  }
+ }
+}
