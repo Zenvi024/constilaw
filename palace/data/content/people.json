@@ -1,0 +1,1078 @@
+{
+ "_about": "Part IV: The State and its people (suffrage, government, state immunity, inherent powers). Source: Consti 1 midterm digest masterfile.",
+ "rooms": {
+  "faber.f1.r1": {
+   "provision": "Art. V, §1: suffrage may be exercised by all citizens not disqualified by law, at least 18 years old, who have resided in the Philippines for at least one year and in the place where they propose to vote for at least six months immediately before the election. No literacy, property or other substantive requirement may be imposed. §2: Congress provides for the secrecy and sanctity of the ballot, absentee voting by qualified Filipinos abroad, and procedures for disabled and illiterate voters. In election law, residence means domicile; changing it requires (1) physical presence, (2) intent to remain (animus manendi), and (3) intent to abandon the old domicile (animus non revertendi), and the change must be voluntary."
+  },
+  "xavier.f1.r1": {
+   "provision": "Government is the agency or instrumentality through which the will of the State is formulated, expressed and realized. It is distinct from the administration, the transient group of officials who run it at a given time (U.S. v. Dorr). The Administrative Code defines the “Government of the Republic of the Philippines” as the corporate governmental entity through which the functions of government are exercised throughout the country."
+  },
+  "xavier.f2.r1": {
+   "provision": "Constituent functions are compulsory, the very bonds of society: keeping order, protecting life and property, defining rights, administering justice, conducting foreign relations. Ministrant functions are optional, undertaken to advance the general welfare: public works, education, charity, regulating trade. Under the 1987 Constitution’s social justice mandate the line has blurred. A public office is created by law, involves a delegation of sovereign functions, has duties defined by law, is continuing, and exists for the public benefit (Laurel v. Desierto)."
+  },
+  "xavier.f3.r1": {
+   "provision": "A de jure government has a lawful title. A de facto government exercises power without one. The three kinds of de facto government: (1) one that takes power by force or by the voice of the majority against the lawful government; (2) one established by military forces occupying enemy territory (government of paramount force); (3) one established by inhabitants who rise in insurrection against the parent State (Co Kim Cham). Non-political acts of a de facto government remain valid after liberation (postliminy)."
+  },
+  "xavier.f4.r1": {
+   "provision": "Revolutionary government: from the EDSA takeover in February 1986 until the Freedom Constitution took effect on March 25, 1986, the 1973 Constitution, and with it its Bill of Rights, was not in force. Even then, the revolutionary government was bound by the International Covenant on Civil and Political Rights and the Universal Declaration of Human Rights, so its officials could not violate them (Republic v. Sandiganbayan, 2003)."
+  },
+  "xavier.f5.r1": {
+   "provision": "Parens patriae: the State, as guardian of the people, protects those who cannot protect themselves, such as minors and persons with disabilities. Art. II, §12: parents have the natural and primary right and duty to rear the youth, and the government supports them. Art. II, §13: the State promotes the youth’s physical, moral, spiritual, intellectual and social well-being."
+  },
+  "kostka.f1.r1": {
+   "provision": "Art. XVI, §3: “The State may not be sued without its consent.” Consent is express (a general or special law, such as Act 3083 for money claims on contracts) or implied (the State enters a business contract in a proprietary capacity, or itself files suit). A suit against an officer is a suit against the State when a ruling would require the State to pay or act, but not when the officer acted beyond authority or in bad faith. Foreign states enjoy immunity for sovereign acts (jure imperii) but not commercial ones (jure gestionis): par in parem non habet imperium."
+  },
+  "kostka.f2.r1": {
+   "provision": "Consent to be sued is not consent to execution. Public funds cannot be garnished or levied on, because no money may be paid out of the Treasury except under an appropriation made by law (Art. VI, §29(1)). Money claims against the government, including final judgments, must first be filed with the Commission on Audit (P.D. 1445)."
+  },
+  "kostka.f3.r1": {
+   "provision": "The inherent powers of the State exist without any constitutional grant; the Constitution only limits them. Police power regulates liberty and property to promote the general welfare (lawful subject and lawful means). Eminent domain takes private property for public use on payment of just compensation (Art. III, §9). Taxation raises revenue for public purposes. Franchises are never exclusive and are subject to amendment by Congress when the common good requires (Art. XII, §11)."
+  }
+ },
+ "cases": {
+  "gallego-v-verra-1941": {
+   "src": "midterm",
+   "doctrine": "In election law, residence means domicile, which is not easily lost. Changing it requires physical presence in the new place, intent to remain there and intent to abandon the old domicile. Working, voting or getting a residence certificate elsewhere is only prima facie evidence of residence and can be overcome by proof of intent.",
+   "facts": "Pedro Gallego, a native of Abuyog, Leyte, lost his job and a mayoral race there and moved in 1938 to Malaybalay, Bukidnon, to work at a government cinchona plantation. He voted there in 1938 but left his family in Abuyog, bought land there and often returned. He was later elected mayor of Abuyog, and his residency was challenged.",
+   "issue": "Did Gallego lose his domicile in Abuyog, making him ineligible for mayor?",
+   "ruling": "No. His domicile remained in Abuyog and his election was valid; the lower court was reversed (Ozaeta, J., 1941).",
+   "mnemonic": {
+    "hook": "Gallego works in a Bukidnon nursery with one foot, but a rubber band ties his heart to his family’s house in Abuyog. Voting elsewhere doesn’t cut the band.",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.25,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "heart",
+      "x": -0.25,
+      "z": 0.2,
+      "y": 0.3,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": 0.05,
+      "role": "civilian",
+      "text": "GALLEGO"
+     },
+     {
+      "t": "ballot",
+      "x": 0.45,
+      "z": -0.25,
+      "s": 0.7,
+      "text": "MALAYBALAY"
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.4,
+      "s": 0.6,
+      "text": "ABUYOG = DOMICILE"
+     },
+     {
+      "t": "chain",
+      "x": 0,
+      "z": 0.25,
+      "n": 4
+     }
+    ]
+   }
+  },
+  "romualdez-v-rtc-1993": {
+   "src": "midterm",
+   "doctrine": "Residence for election purposes is domicile, and abandoning it must be voluntary. A person forced to flee and seek asylum abroad does not lose his domicile; he keeps it if he never intended to give it up and returns to it.",
+   "facts": "Philip Romualdez, a barangay captain who had a house and voted in Malbog, Tolosa, Leyte, fled with his family to the U.S. after the 1986 EDSA Revolution and was granted asylum. In 1991 the U.S. asked him to leave or face deportation; he returned to Tolosa and registered as a voter. Advincula sought his exclusion from the voters’ list.",
+   "issue": "Did Romualdez abandon his residence in Tolosa by going into exile?",
+   "ruling": "No. His departure was involuntary, so he never lost his domicile, and he stays on the voters’ list (1993).",
+   "mnemonic": {
+    "hook": "Romualdez is blown out of his Tolosa house by an EDSA wind, clutching the doorframe, and lands right back home on a plane. A forced exit isn’t a change of address.",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.2,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "plane",
+      "x": 0.25,
+      "z": 0.15,
+      "y": 0.25,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "ROMUALDEZ"
+     },
+     {
+      "t": "cloud",
+      "x": -0.2,
+      "z": 0.2,
+      "y": 0.5,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "INVOLUNTARY ≠ ABANDONED"
+     }
+    ]
+   }
+  },
+  "akbayan-v-comelec-2001": {
+   "src": "midterm",
+   "doctrine": "Suffrage is subject to reasonable procedural regulation, and registration is an indispensable step. COMELEC cannot be compelled to hold registration within the 120-day prohibited period set by R.A. 8189, §8; its standby powers apply only when the pre-election calendar can still realistically be met, and no one is bound to do the impossible.",
+   "facts": "About 4 million young people missed the December 27, 2000 registration deadline for the May 2001 elections. AKBAYAN and youth groups asked COMELEC for two extra registration days. COMELEC denied the request in Resolution No. 3584, citing the 120-day ban and the logistics of the election.",
+   "issue": "Did COMELEC gravely abuse its discretion, and can mandamus compel special registration?",
+   "ruling": "No on both. Petition dismissed (Buena, J., 2001).",
+   "mnemonic": {
+    "hook": "Four million latecomers bang on COMELEC’s registration gate, but a calendar with a big 120 hangs on the lock. Even the Court can’t open it.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.05,
+      "s": 0.85,
+      "closed": true,
+      "text": "REGISTRATION"
+     },
+     {
+      "t": "calendar",
+      "x": 0.38,
+      "z": 0.2,
+      "text": "120 DAYS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": 0.1,
+      "role": "civilian",
+      "text": "AKBAYAN",
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0.3,
+      "role": "civilian",
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NO SPECIAL REG"
+     }
+    ]
+   }
+  },
+  "kabataan-party-list-v-comelec-2015": {
+   "src": "midterm",
+   "doctrine": "Biometric validation is a procedural registration requirement, not a new substantive qualification for voting. Because it regulates a fundamental right, it must pass strict scrutiny; it does, since it serves a compelling interest (clean voters’ lists) by the least restrictive means, with notice and the chance to reactivate.",
+   "facts": "R.A. 10367 (2013) made biometric registration mandatory; voters who failed to validate their biometrics would be deactivated. COMELEC ran a “No Bio, No Boto” campaign before the 2016 elections. Kabataan Party-List and others claimed the law added an unconstitutional qualification and denied due process.",
+   "issue": "Is mandatory biometric validation, with deactivation, constitutional?",
+   "ruling": "Yes. Petition denied and TRO dissolved (Perlas-Bernabe, J., 2015).",
+   "mnemonic": {
+    "hook": "A giant fingerprint stamp guards the ballot box. A sign reads NO BIO, NO BOTO, and the Court gives it a passing grade on the strict-scrutiny exam.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0.1,
+      "z": 0.05,
+      "text": "NO BIO NO BOTO"
+     },
+     {
+      "t": "stamp",
+      "x": -0.25,
+      "z": 0.2,
+      "text": "👆 BIOMETRICS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "civilian",
+      "text": "KABATAAN"
+     },
+     {
+      "t": "check",
+      "x": 0.4,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "PROCEDURE, NOT QUALIFICATION"
+     }
+    ]
+   }
+  },
+  "palatino-v-comelec-2009": {
+   "src": "midterm",
+   "doctrine": "COMELEC is independent but must act within the law. R.A. 8189, §8, allows registration until 120 days before the election; COMELEC may shorten it under its standby powers only if it proves it cannot otherwise hold the election on time. Unlike AKBAYAN, the request here came before the prohibited period.",
+   "facts": "For the May 2010 elections, COMELEC Resolution No. 8514 set the registration deadline in December 2009, but Resolution No. 8585 moved it up to October 31, 2009. A day before that deadline, Kabataan Rep. Raymond Palatino asked the Court to void Resolution 8585 and extend registration.",
+   "issue": "Is Resolution No. 8585, which shortened the registration period, valid?",
+   "ruling": "No. It is void, and registration was extended to January 9, 2010 (Carpio-Morales, J., Dec. 15, 2009).",
+   "mnemonic": {
+    "hook": "COMELEC snips the registration calendar short with scissors, but Palatino tapes it back to January. The Court nods: the law, not COMELEC, sets the 120-day line.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": 0,
+      "z": 0.05,
+      "text": "JAN 9, 2010"
+     },
+     {
+      "t": "arrow",
+      "x": 0.3,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "PALATINO",
+      "c": "#16a085"
+     },
+     {
+      "t": "stamp",
+      "x": 0.35,
+      "z": -0.2,
+      "text": "RES. 8585 VOID"
+     },
+     {
+      "t": "sign",
+      "x": -0.05,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "CONTRAST: AKBAYAN"
+     }
+    ]
+   }
+  },
+  "ceniza-v-comelec-1980": {
+   "src": "midterm",
+   "doctrine": "A law barring voters of highly urbanized cities from voting for provincial officials does not violate equal protection: the classification rests on substantial distinctions (income and autonomy from the province). Requiring voters to vote only where they are registered is not a prohibited substantive requirement.",
+   "facts": "B.P. 51 classified cities with an annual income above ₱40 million as highly urbanized and barred their voters from electing provincial officials; voters of component cities could do so only if their charters allowed it. Lawyers from Cebu City and Mandaue City challenged it.",
+   "issue": "Does B.P. 51 deny the petitioners equal protection or impose a substantive requirement on suffrage?",
+   "ruling": "No. Petition dismissed (1980).",
+   "mnemonic": {
+    "hook": "Cebu City’s money bag is too heavy to fit through the provincial ballot box slot. Rich, autonomous cities vote for their own officials only.",
+    "props": [
+     {
+      "t": "moneybag",
+      "x": -0.25,
+      "z": 0.1,
+      "text": "₱40M+"
+     },
+     {
+      "t": "ballot",
+      "x": 0.2,
+      "z": 0.05,
+      "text": "PROVINCE"
+     },
+     {
+      "t": "cross",
+      "x": 0.2,
+      "z": 0.1,
+      "y": 0.45,
+      "s": 0.45
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "CENIZA"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.38,
+      "s": 0.6,
+      "text": "HUC ≠ PROVINCE"
+     }
+    ]
+   }
+  },
+  "macalintal-v-comelec-2003": {
+   "src": "midterm",
+   "doctrine": "Overseas absentee voting is constitutional: the framers meant to enfranchise Filipinos abroad, and an immigrant who executes an affidavit of intent to return keeps a conditional residence. But Congress cannot let COMELEC proclaim the President and Vice-President (that is Congress’s job under Art. VII, §4), and a congressional committee cannot review COMELEC’s rules without violating its independence.",
+   "facts": "R.A. 9189, the Overseas Absentee Voting Act of 2003, let immigrants vote if they signed an affidavit promising to return within three years (§5(d)), let COMELEC proclaim the President and Vice-President if overseas votes were delayed (§18.5), and required a Joint Congressional Oversight Committee to approve COMELEC’s rules. Atty. Romulo Macalintal challenged it.",
+   "issue": "Are §§5(d), 18.5 and the oversight provisions constitutional?",
+   "ruling": "Partly granted (Austria-Martinez, J., 2003). §5(d) is valid; §18.5 (as to President and VP) and the JCOC review provisions are unconstitutional.",
+   "mnemonic": {
+    "hook": "An OFW mails a ballot from a plane with an affidavit “I’ll be back in 3 years.” COMELEC tries to crown the President itself, but Congress grabs the crown.",
+    "props": [
+     {
+      "t": "plane",
+      "x": -0.2,
+      "z": 0.15,
+      "y": 0.2,
+      "s": 0.7
+     },
+     {
+      "t": "envelope",
+      "x": 0.15,
+      "z": 0.25,
+      "text": "AFFIDAVIT: RETURN"
+     },
+     {
+      "t": "crown",
+      "x": 0.25,
+      "z": -0.05,
+      "s": 0.7
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": -0.2,
+      "role": "senator",
+      "text": "CONGRESS"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.2,
+      "role": "lawyer",
+      "text": "MACALINTAL"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "§5(d) OK"
+     }
+    ]
+   }
+  },
+  "u-s-v-dorr-1903": {
+   "src": "midterm",
+   "doctrine": "The “government” is the permanent political system and institutions, not the administration, meaning the individuals who temporarily hold office. Criticizing officials is not seditious libel against the government unless it tends to subvert the government itself.",
+   "facts": "Fred Dorr and Edward O’Brien published an editorial in the Manila Freedom attacking the Philippine Commission’s appointment of Filipinos, including former insurgents, calling some of them rascals. They were convicted of scurrilous libel against the Government of the United States or the Insular Government under Act No. 292.",
+   "issue": "Is the editorial a seditious libel against the government?",
+   "ruling": "No. It attacked individual officials, not the government as an institution. Acquitted (1903).",
+   "mnemonic": {
+    "hook": "A newspaper splatters ink on a few officials’ suits, but the government building behind them stays spotless. Hit the people, not the house: no sedition.",
+    "props": [
+     {
+      "t": "newspaper",
+      "x": -0.1,
+      "z": 0.2,
+      "text": "MANILA FREEDOM"
+     },
+     {
+      "t": "house",
+      "x": 0.25,
+      "z": -0.1,
+      "s": 0.65
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "DORR"
+     },
+     {
+      "t": "person",
+      "x": 0.45,
+      "z": 0.15,
+      "role": "senator",
+      "text": "OFFICIAL",
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": -0.1,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "GOV’T ≠ ADMINISTRATION"
+     }
+    ]
+   }
+  },
+  "laurel-v-desierto-2002": {
+   "src": "midterm",
+   "doctrine": "A public office is created by law, involves a delegation of sovereign functions, has powers defined by law, is continuing and exists for the public benefit. Promoting national heritage and culture through the Centennial is a governmental (sovereign) function, not a proprietary one like a town fiesta, so the chairman is a public officer under the Ombudsman’s jurisdiction.",
+   "facts": "President Ramos created the National Centennial Commission and appointed former Vice-President Salvador Laurel as chairman; Laurel also headed Expocorp, which built the Centennial Expo in Clark. After a Senate inquiry into anomalies, the Ombudsman found probable cause against him for violating R.A. 3019. Laurel argued he was not a public officer.",
+   "issue": "Is the chairman of the National Centennial Commission a public officer within the Ombudsman’s jurisdiction?",
+   "ruling": "Yes. Petition dismissed and TRO lifted (2002).",
+   "mnemonic": {
+    "hook": "Laurel waves a fiesta flag shouting “it’s just a party!”, but the Centennial cake bears the seal of the Republic. Celebrating the nation is a sovereign job.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 4
+     },
+     {
+      "t": "flag",
+      "x": 0.3,
+      "z": 0.15,
+      "kind": "ph"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "senator",
+      "text": "LAUREL"
+     },
+     {
+      "t": "magnifier",
+      "x": -0.2,
+      "z": 0.25
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.38,
+      "s": 0.6,
+      "text": "PUBLIC OFFICER"
+     }
+    ]
+   }
+  },
+  "co-kim-cham-v-valdez-tan-keh-1945": {
+   "src": "midterm",
+   "doctrine": "A government established by an occupying military force is a de facto government of paramount force. Its judicial acts that are not of a political complexion remain valid after liberation under postliminy. MacArthur’s October 23, 1944 proclamation voiding the “processes” of other governments did not cover judicial proceedings.",
+   "facts": "During the Japanese occupation, Co Kim Cham filed a civil case under the Philippine Executive Commission and the Japanese-sponsored Republic. After liberation, Judge Dizon refused to continue it, reasoning that MacArthur’s proclamation voided all such proceedings and that the courts lacked authority without an enabling law.",
+   "issue": "Are judicial proceedings under the occupation governments valid, and may the courts continue them?",
+   "ruling": "Yes on both. Mandamus granted (Feria, J., 1945).",
+   "mnemonic": {
+    "hook": "An occupying soldier hands a court file to a Filipino judge; MacArthur arrives and lets the paper stay. The non-political file survives the war.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "soldier",
+      "text": "OCCUPIER",
+      "c": "#7d6c46"
+     },
+     {
+      "t": "scroll",
+      "x": 0,
+      "z": 0.1,
+      "text": "CIVIL CASE"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "soldier",
+      "text": "MACARTHUR"
+     },
+     {
+      "t": "flag",
+      "x": 0.3,
+      "z": 0.25,
+      "kind": "us"
+     },
+     {
+      "t": "person",
+      "x": 0.05,
+      "z": -0.35,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": 0.3,
+      "s": 0.55,
+      "text": "DE FACTO"
+     }
+    ]
+   }
+  },
+  "republic-sb-104768": {
+   "src": "midterm",
+   "doctrine": "During the interregnum after EDSA (until the Freedom Constitution took effect on March 25, 1986), the 1973 Constitution and its Bill of Rights were not in force. Still, the revolutionary government was bound by the ICCPR and the UDHR, so seizing items not described in a search warrant was illegal and the items are inadmissible.",
+   "facts": "Soon after EDSA, soldiers raided the house of Elizabeth Dimaano, alleged mistress of Maj. Gen. Josephus Ramas, with a warrant for firearms, but also seized cash, jewelry and land titles. The PCGG then sued Ramas and Dimaano for ill-gotten wealth. The Sandiganbayan dismissed the case.",
+   "issue": "Did the PCGG have jurisdiction, and were the items seized during the revolutionary period admissible?",
+   "ruling": "The PCGG lacked jurisdiction over Ramas, who was not shown to be a Marcos associate; the case went to the Ombudsman. The seizure beyond the warrant was illegal (Carpio, J., July 21, 2003).",
+   "mnemonic": {
+    "hook": "Raiders with a firearms warrant scoop up cash and jewels instead. The Constitution is on a coffee break, but the ICCPR and UDHR stand guard at the door.",
+    "props": [
+     {
+      "t": "chest",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.8
+     },
+     {
+      "t": "coins",
+      "x": 0.3,
+      "z": 0.2,
+      "n": 5
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "soldier",
+      "text": "RAIDER"
+     },
+     {
+      "t": "book",
+      "x": 0.35,
+      "z": -0.2,
+      "text": "ICCPR + UDHR"
+     },
+     {
+      "t": "calendar",
+      "x": -0.25,
+      "z": 0.3,
+      "text": "FEB–MAR 1986"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "ILLEGAL SEIZURE"
+     }
+    ]
+   }
+  },
+  "spark-v-quezon-city-2017": {
+   "src": "midterm",
+   "doctrine": "As parens patriae, the State may assist parents in protecting minors, so curfews pursue a compelling interest. But because they restrict the right to travel, they must also use the least restrictive means; only the Quezon City ordinance, with its broader exceptions, passed strict scrutiny.",
+   "facts": "After the 2016 elections, Navotas, Manila and Quezon City enforced curfews for minors under 18 at night. The youth group SPARK challenged them as vague, an intrusion on parental rights and a violation of the right to travel.",
+   "issue": "Are the curfew ordinances constitutional?",
+   "ruling": "The Quezon City ordinance is valid; the Manila and Navotas ordinances are unconstitutional for lacking adequate exceptions (Perlas-Bernabe, J., 2017).",
+   "mnemonic": {
+    "hook": "A clock strikes 10 PM. Big Brother State tucks a kid into bed, but only Quezon City’s blanket has holes for church, school and errands.",
+    "props": [
+     {
+      "t": "clock",
+      "x": -0.05,
+      "z": 0.05,
+      "s": 0.9
+     },
+     {
+      "t": "bed",
+      "x": 0.3,
+      "z": -0.05,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "SPARK",
+      "s": 0.75
+     },
+     {
+      "t": "check",
+      "x": 0.3,
+      "z": 0.25,
+      "y": 0.25,
+      "s": 0.5
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.4,
+      "s": 0.55,
+      "text": "QC ✓ MANILA ✗"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.38,
+      "s": 0.5,
+      "text": "PARENS PATRIAE"
+     }
+    ]
+   }
+  },
+  "philippine-agila-satellite-inc-v-trinidad-lichau-2006": {
+   "src": "midterm",
+   "doctrine": "A suit is against the State only if it would impose financial liability on it. Suits to annul an unauthorized (ultra vires) act or to enjoin it are not, and public officials are personally liable for damages for torts committed beyond their authority or in bad faith; state immunity does not shield illegal acts.",
+   "facts": "Under an agreement with the DOTC, Philippine Agila Satellite (PASI) was to get orbital slots 161°E and 153°E. DOTC Undersecretary Josefina Trinidad-Lichauco offered slot 153°E to other bidders and made defamatory remarks about PASI’s president. PASI sued for injunction, nullity of the award and damages.",
+   "issue": "Is PASI’s complaint a suit against the State barred by immunity?",
+   "ruling": "No. Petition granted, CA set aside, and the case proceeds (Tinga, J., May 3, 2006).",
+   "mnemonic": {
+    "hook": "A satellite (bubble) floats over slot 153°E. The undersecretary tries to auction it off, but her “State shield” is cardboard: she answers personally.",
+    "props": [
+     {
+      "t": "bubble",
+      "x": 0,
+      "z": 0.05,
+      "r": 0.2,
+      "y": 0.35
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": 0.25,
+      "s": 0.55,
+      "text": "SLOT 153°E"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "LICHAUCO",
+      "hair": "#2c1a0e"
+     },
+     {
+      "t": "shield",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.7,
+      "text": "CARDBOARD",
+      "c": "#b9965b"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "AGILA"
+     },
+     {
+      "t": "gavel",
+      "x": -0.2,
+      "z": 0.25
+     }
+    ]
+   }
+  },
+  "minucher-v-court-of-appeals-2003": {
+   "src": "midterm",
+   "doctrine": "A foreign state agent performing official, non-commercial acts with the consent of the Philippine government is covered by state immunity (par in parem non habet imperium), even if he is not entitled to full diplomatic immunity. A suit against him for those acts is a suit against his state.",
+   "facts": "Khosrow Minucher, an Iranian refugee in Manila, was arrested in a 1986 buy-bust operation for heroin trafficking set up by Arthur Scalzo, a U.S. Drug Enforcement Administration agent at the U.S. Embassy. After his acquittal, Minucher sued Scalzo for damages.",
+   "issue": "Is Scalzo immune from suit?",
+   "ruling": "Yes. He acted officially as a DEA agent with the Philippine government’s consent; the complaint was dismissed (Vitug, J., En Banc, Feb. 11, 2003).",
+   "mnemonic": {
+    "hook": "DEA agent Scalzo poses as a buyer of Persian carpets and caviar, then flashes a U.S. shield. Minucher’s damage suit bounces off the shield.",
+    "props": [
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "police",
+      "text": "SCALZO (DEA)"
+     },
+     {
+      "t": "shield",
+      "x": 0.2,
+      "z": 0.2,
+      "s": 0.8,
+      "text": "STATE IMMUNITY"
+     },
+     {
+      "t": "flag",
+      "x": 0.45,
+      "z": 0.25,
+      "kind": "us"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "MINUCHER"
+     },
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": 0.25,
+      "s": 0.55,
+      "text": "CARPETS + CAVIAR"
+     },
+     {
+      "t": "envelope",
+      "x": -0.1,
+      "z": -0.3,
+      "text": "DAMAGES"
+     }
+    ]
+   }
+  },
+  "gtz-v-court-of-appeals-2009": {
+   "src": "midterm",
+   "doctrine": "A foreign agency claiming immunity must prove it, ordinarily through a certification from the Department of Foreign Affairs; an endorsement from the Solicitor General is not enough. An agency incorporated with the power “to sue and be sued” has waived immunity, and under processual presumption a foreign corporation is treated like a domestic one.",
+   "facts": "GTZ, a German government-owned corporation, implemented a social health insurance project with the Philippine government. Local employees it dismissed filed an illegal dismissal case before the NLRC. GTZ moved to dismiss, invoking state immunity.",
+   "issue": "Is GTZ immune from the labor suit?",
+   "ruling": "No. GTZ failed to establish immunity, so the labor case proceeds (Tinga, J., April 16, 2009).",
+   "mnemonic": {
+    "hook": "GTZ waves a German flag and a note signed by the OSG, but the DFA certificate slot is empty. Its corporate badge says SUE ME.",
+    "props": [
+     {
+      "t": "flag",
+      "x": -0.3,
+      "z": 0.2,
+      "kind": "x",
+      "text": "DE"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "lawyer",
+      "text": "GTZ"
+     },
+     {
+      "t": "envelope",
+      "x": 0,
+      "z": 0.2,
+      "text": "DFA CERT: —"
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.2,
+      "s": 0.55,
+      "text": "“TO SUE & BE SUED”"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "EMPLOYEES"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.42,
+      "s": 0.6,
+      "text": "NO IMMUNITY"
+     }
+    ]
+   }
+  },
+  "vigilar-v-aquino-2011": {
+   "src": "midterm",
+   "doctrine": "State immunity cannot be invoked to perpetrate an injustice. A contractor who completed a government project under a contract void for lack of a certificate of available funds must still be paid on a quantum meruit basis, through COA.",
+   "facts": "In 1992 the DPWH in Pampanga hired contractor Arnulfo Aquino to build a dike along the Porac River for about ₱1.87 million. He finished the work, but the DPWH refused to pay the balance, and officials later invoked state immunity and the contract’s nullity under P.D. 1445.",
+   "issue": "Is the suit barred by state immunity, and can the contractor recover despite the void contract?",
+   "ruling": "No immunity. The CA was affirmed: the contract is void, but COA must allow payment on a quantum meruit basis (Sereno, J., 2011).",
+   "mnemonic": {
+    "hook": "A contractor finishes a dike holding back the Porac River. DPWH hides behind an immunity umbrella, but the umbrella flips inside out: pay what the work is worth.",
+    "props": [
+     {
+      "t": "dam",
+      "x": 0,
+      "z": 0,
+      "s": 0.8
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "AQUINO",
+      "hat": "#f1c40f"
+     },
+     {
+      "t": "moneybag",
+      "x": 0.3,
+      "z": 0.2,
+      "text": "QUANTUM MERUIT"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.2,
+      "role": "auditor"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": 0.3,
+      "s": 0.55,
+      "text": "NO IMMUNITY FOR INJUSTICE"
+     }
+    ]
+   }
+  },
+  "arigo-v-swift-2014": {
+   "src": "midterm",
+   "doctrine": "Suits against foreign military officers for acts done in their official capacity are suits against their state and are barred by sovereign immunity. Environmental standing is liberal, but a writ of kalikasan cannot issue against immune foreign officers; compensation is a matter for diplomacy.",
+   "facts": "On January 17, 2013, the USS Guardian, a U.S. Navy minesweeper, ran aground on the Tubbataha Reefs, a protected marine park, damaging about 2,345 m² of coral. Petitioners sought a writ of kalikasan and damages against the U.S. officers, and a review of the Visiting Forces Agreement.",
+   "issue": "Can the Court exercise jurisdiction over U.S. officers and grant the writ?",
+   "ruling": "No. The writ was denied (Villarama, J., 2014). Petitioners had standing, but the officers were immune.",
+   "mnemonic": {
+    "hook": "A U.S. warship sits stranded on a coral island with a U.S. flag on top. The petitioners shout from a dinghy, but the ship is protected by an immunity bubble.",
+    "props": [
+     {
+      "t": "island",
+      "x": 0,
+      "z": 0,
+      "s": 0.85
+     },
+     {
+      "t": "boat",
+      "x": 0.05,
+      "z": 0.05,
+      "y": 0.12,
+      "s": 0.7,
+      "c": "#7f8c8d"
+     },
+     {
+      "t": "flag",
+      "x": 0.25,
+      "z": -0.05,
+      "y": 0.15,
+      "kind": "us"
+     },
+     {
+      "t": "bubble",
+      "x": 0.05,
+      "z": 0,
+      "r": 0.38
+     },
+     {
+      "t": "person",
+      "x": -0.45,
+      "z": 0.15,
+      "role": "civilian",
+      "text": "ARIGO"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.38,
+      "s": 0.55,
+      "text": "TUBBATAHA"
+     }
+    ]
+   }
+  },
+  "republic-v-fetalvero-2019": {
+   "src": "midterm",
+   "doctrine": "Government funds in official depositaries cannot be garnished, even to pay a final judgment for just compensation; disbursement needs an appropriation. The claimant must file the money claim with the Commission on Audit. The Republic is bound by a compromise it failed to challenge in time.",
+   "facts": "In 1999 the DPWH took 569 m² of Benjohn Fetalvero’s land in Iligan City for flood control. The parties entered a compromise on just compensation, which the RTC approved. When the government did not fully pay, the RTC issued a writ of garnishment against DPWH funds.",
+   "issue": "Can public funds be garnished to satisfy the judgment?",
+   "ruling": "No. Partly granted: the garnishment was set aside, without prejudice to filing the claim with COA; legal interest runs on the unpaid balance (Leonen, J., 2019).",
+   "mnemonic": {
+    "hook": "A sheriff tries to drill into a padlocked government vault. Tita COA blocks him with a sign: line up here.",
+    "props": [
+     {
+      "t": "chest",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.85
+     },
+     {
+      "t": "lock",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.2,
+      "s": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "police",
+      "text": "SHERIFF"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "auditor"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": 0.3,
+      "s": 0.55,
+      "text": "FILE WITH COA"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "NO GARNISHMENT"
+     }
+    ]
+   }
+  },
+  "rubi-v-provincial-board-1919": {
+   "src": "midterm",
+   "doctrine": "Police power may restrict liberty for the general welfare. Section 2145 of the Administrative Code, allowing provincial officials to require “non-Christian” tribes to live on reservations, was not an undue delegation, did not discriminate by religion (“non-Christian” referred to degree of civilization), and did not deny due process.",
+   "facts": "In 1917 the Mindoro provincial board, under §2145, ordered the Mangyans to settle on a reservation at Tigbao, Naujan Lake; those who refused would be jailed. Rubi and other Mangyans who fled were detained and sought habeas corpus.",
+   "issue": "Is §2145, and the order confining the Mangyans to a reservation, constitutional?",
+   "ruling": "Yes. Habeas corpus denied (Malcolm, J., March 7, 1919). The Court upheld it as a valid exercise of police power, a ruling now criticized.",
+   "mnemonic": {
+    "hook": "A provincial governor draws a fence around a lakeside reservation and herds people in, labelled “for your welfare.” The Court nods, with today’s readers wincing.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0.1,
+      "z": -0.05,
+      "s": 0.8,
+      "closed": true,
+      "text": "TIGBAO"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.05,
+      "role": "senator",
+      "text": "PROVINCIAL BOARD"
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": 0.25,
+      "role": "civilian",
+      "text": "RUBI",
+      "s": 0.75
+     },
+     {
+      "t": "sign",
+      "x": -0.15,
+      "z": 0.3,
+      "s": 0.55,
+      "text": "POLICE POWER"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.38,
+      "s": 0.5,
+      "text": "§2145"
+     }
+    ]
+   }
+  },
+  "agustin-v-edu-1979": {
+   "src": "midterm",
+   "doctrine": "Police power is a dynamic power to restrict liberty or property for the general welfare. LOI 229, which required vehicles to carry reflectorized early warning devices, is a reasonable traffic-safety measure, and the challenger must rebut the presumption of validity with facts.",
+   "facts": "After accidents caused by stalled vehicles, President Marcos issued LOI 229 (1974), requiring every vehicle to carry a reflectorized triangular early warning device (EWD). Leovillo Agustin, whose car had built-in hazard lights, challenged it as oppressive and a scheme to enrich the manufacturers.",
+   "issue": "Is LOI 229 an unreasonable exercise of police power?",
+   "ruling": "No. Petition dismissed (Fernando, J., Feb. 2, 1979).",
+   "mnemonic": {
+    "hook": "A stalled car sits behind a giant red triangle. Agustin flicks his blinkers in protest, but the Court points to the crash statistics: safety first.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0.1,
+      "z": 0.05,
+      "text": "STALLED",
+      "c": "#95a5a6"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": 0.25,
+      "s": 0.7,
+      "text": "▲ EWD",
+      "bg": "#e74c3c",
+      "ink": "#fff"
+     },
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.15,
+      "role": "civilian",
+      "text": "AGUSTIN"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.25,
+      "role": "judge"
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.42,
+      "s": 0.55,
+      "text": "POLICE POWER"
+     }
+    ]
+   }
+  },
+  "iloilo-i-electric-cooperative-inc-v-executive-se-2024": {
+   "src": "midterm",
+   "doctrine": "Franchises are never exclusive and are subject to amendment by Congress when the common good requires (Art. XII, §11). Expanding a distributor’s franchise into areas served by cooperatives, with power to expropriate their facilities, is a valid exercise of police power and eminent domain, and does not violate due process, equal protection or non-impairment.",
+   "facts": "R.A. 11918 (2022) expanded MORE Electric and Power Corp.’s franchise to cover municipalities served by Iloilo electric cooperatives ILECO I, II and III, whose own franchises ran until 2029–2053, and allowed MORE to expropriate their distribution assets. The cooperatives sued directly in the Supreme Court.",
+   "issue": "Is §1 of R.A. 11918 constitutional?",
+   "ruling": "Yes. Petition dismissed (Zalameda, J., 2024); Justice Leonen dissented.",
+   "mnemonic": {
+    "hook": "Two power companies tug on the same electric pole. Congress cuts the “exclusive” ribbon: no franchise owns the town forever.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "ILECO"
+     },
+     {
+      "t": "person",
+      "x": 0.42,
+      "z": -0.1,
+      "role": "civilian",
+      "text": "MORE POWER",
+      "c": "#e67e22"
+     },
+     {
+      "t": "ladder",
+      "x": 0,
+      "z": -0.05,
+      "h": 0.7
+     },
+     {
+      "t": "chain",
+      "x": 0,
+      "z": 0.2,
+      "y": 0.4,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": 0.3,
+      "s": 0.55,
+      "text": "NOT EXCLUSIVE"
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.42,
+      "s": 0.5,
+      "text": "ART. XII §11"
+     }
+    ]
+   }
+  }
+ }
+}

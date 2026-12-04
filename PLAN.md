@@ -44,7 +44,8 @@ The address works as a recall chain: "Gesù → 2nd floor → Room 3 → the kar
 | I Basic Concepts (Gate 2) | **Filled.** 3 U.S. cases (Obergefell, 303 Creative, Dobbs) from the midterm masterfile, with scenes and a theme plaque. |
 | II Interpreting (Old Rizal) | **Filled.** 14 cases from the midterm masterfile, scenes on every pedestal, plaques for supremacy, interpretation aids and Art. XVII. |
 | III Judicial Review (De la Costa, Areté, Matteo Ricci, Rizal Library) | **Filled.** 28 cases from the midterm masterfile (plus Sanlakas and IBP v. Zamora from the Executive fill), plaques in all 16 rooms (requisites, ripeness, mootness exceptions, each kind of standing, lis mota). |
-| IV → V-A Congress → V-C Judiciary | Next, **in syllabus order** (Zen's choice). Finals: **December 16, 2026**. |
+| IV People & Government (Faber, Xavier, Kostka) | **Filled.** 21 cases from the midterm masterfile (Zabal was already filled), plaques in all 9 rooms. |
+| V-A Congress → V-C Judiciary | Next, **in syllabus order** (Zen's choice). Finals: **December 16, 2026**. |
 
 Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provision` and `cases.{caseKey}` with `doctrine`, `facts`, `issue`, `ruling`, `src` (`digest` = Nov 3 digests, `midterm` = midterm digest masterfile, `claude`, `claude-low`, `pending`) and `mnemonic {hook, props[]}`. Props come from `palace/js/mnemonics.js` (`PROP_TYPES`). Run `python3 tools/build_palace.py` after editing.
 
