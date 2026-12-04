@@ -4,6 +4,9 @@
 //   Corridor x∈[-2.5,2.5] from z=12 onward. Rooms go up the LEFT side in syllabus order, then come back down the RIGHT side.
 import * as THREE from 'three';
 import { tex, repeated, signTexture, FONT, SERIF, wrap, disposeTex } from './textures.js';
+import { buildMnemonic } from './mnemonics.js';
+
+export const SRC_LABEL = { digest: 'From your Nov 3 digest', claude: 'Claude’s summary: verify against the full text', 'claude-low': 'Claude’s summary, LOW confidence: check the full text', pending: 'No summary yet: add your own digest' };
 
 const WALL_H = 4.2, CORR = 2.5, DEPTH = 12, DOOR_W = 2.6, DOOR_H = 3.0, T = 0.24;
 const M = (o) => new THREE.MeshStandardMaterial(o);
@@ -158,13 +161,15 @@ export function buildInterior(building, floorIndex, ctx) {
       add(new THREE.BoxGeometry(1.2, 0.08, 1.2), accentMat, s.x, 1.04, s.z);
       colliders.push({ x0: s.x - 0.6, x1: s.x + 0.6, z0: s.z - 0.6, z1: s.z + 0.6 });
       const obj = mnemonicObject(c, color, i);
-      obj.position.set(s.x, 1.55, s.z); obj.scale.setScalar(0.85); scene.add(obj); anim.push(obj);
+      if (obj.userData.scene) { obj.position.set(s.x, 1.08, s.z); obj.rotation.y = s.wallYaw; }
+      else { obj.position.set(s.x, 1.55, s.z); obj.scale.setScalar(0.85); }
+      scene.add(obj); anim.push(obj);
       // Wall card behind the pedestal
       const onBack = Math.abs(Math.abs(s.wallYaw) - Math.PI / 2) < 0.01;
       const wx = onBack ? p.side * (CORR + DEPTH - 0.14) : s.x;
       const wz = onBack ? s.z : (s.wallYaw === 0 ? p.z0 + 0.14 : p.z1 - 0.14);
       const cardYaw = s.wallYaw;
-      panel(caseCardTexture(c, i + 1, color, progressOf(c)), 2.6, 1.95, wx, 2.75, wz, cardYaw);
+      panel(caseCardTexture(c, i + 1, color, progressOf(c)), 2.6, 2.25, wx, 2.95, wz, cardYaw);
       // number tag on pedestal
       const tagYaw = cardYaw;
       const tag = panel(tagTexture(i + 1, color), 0.6, 0.6, s.x + Math.sin(tagYaw) * 0.56, 0.62, s.z + Math.cos(tagYaw) * 0.56, tagYaw);
@@ -174,7 +179,7 @@ export function buildInterior(building, floorIndex, ctx) {
     });
     if (!room.cases.length) {
       const lx = (x0 + x1) / 2 + p.side * 2.5;
-      panel(signTexture({ w: 768, h: 384, accent: '#475569', kicker: 'BLACK-LETTER TOPIC', title: room.name, lines: [...room.notes, 'Provision text arrives with this district’s fill.'], titleSize: 48 }), 3.6, 1.8, p.side * (CORR + DEPTH - 0.14), 2.2, p.zc, p.side < 0 ? Math.PI / 2 : -Math.PI / 2);
+      panel(signTexture({ w: 768, h: 384, accent: '#475569', kicker: 'BLACK-LETTER TOPIC', title: room.name, lines: room.provision ? [room.provision] : [...room.notes, 'Provision text arrives with this district’s fill.'], titleSize: 40 }), 3.6, 1.8, p.side * (CORR + DEPTH - 0.14), 2.2, p.zc, p.side < 0 ? Math.PI / 2 : -Math.PI / 2);
     }
     roomInfo.push({ ...p, num, sign, frame });
   });
@@ -187,8 +192,10 @@ function shade(hex) { const c = new THREE.Color(hex); c.lerp(new THREE.Color('#2
 // ---------- placeholder mnemonic objects (replaced per district fill) ----------
 export function mnemonicObject(c, color, i) {
   const g = new THREE.Group();
-  if (c.content && c.content.mnemonic && c.content.mnemonic.build) {
-    // future: c.content.mnemonic.build is a recipe of primitives; see mnemonics.js
+  const mn = c.content && c.content.mnemonic;
+  if (mn && mn.props && mn.props.length) {
+    const s = buildMnemonic(mn); s.userData.spin = 0.18; s.userData.scene = true;
+    return s;
   }
   const shapes = [new THREE.IcosahedronGeometry(0.42, 0), new THREE.OctahedronGeometry(0.45, 0), new THREE.TorusKnotGeometry(0.28, 0.1, 64, 8), new THREE.DodecahedronGeometry(0.42, 0)];
   const m = new THREE.Mesh(shapes[i % shapes.length], new THREE.MeshStandardMaterial({ color, roughness: 0.3, metalness: 0.4, emissive: color, emissiveIntensity: 0.15, flatShading: true }));
@@ -226,13 +233,15 @@ function plaqueTexture(num, room, building, floor, color) {
   while (tl.length > 3 && size > 28) { size -= 4; x.font = `800 ${size}px ${FONT}`; tl = wrap(x, room.name, 736); }
   let y = 82; for (const l of tl) { x.fillText(l, 32, y + size); y += size * 1.1; }
   y += 18;
-  x.font = `italic 26px ${SERIF}`; x.fillStyle = '#e2e8f0';
+  x.fillStyle = '#e2e8f0';
   const items = [];
   if (room.provision) items.push(room.provision);
   for (const r of room.readings) items.push('Reading: ' + r);
   for (const n of room.notes) items.push(n);
   if (!items.length) items.push(room.cases.length ? `Walk the room clockwise: ${room.cases.length} case${room.cases.length === 1 ? '' : 's'}, numbered on each pedestal.` : 'Black-letter topic.');
-  for (const it of items) for (const l of wrap(x, it, 736)) { if (y > 560) break; x.fillText(l, 32, y + 26); y += 34; }
+  let fs = 26; const fit = () => { x.font = `italic ${fs}px ${SERIF}`; return items.reduce((n, it) => n + wrap(x, it, 736).length, 0) * fs * 1.3 + items.length * 6; };
+  while (fit() > 580 - y && fs > 15) fs -= 1;
+  for (const it of items) { for (const l of wrap(x, it, 736)) { if (y > 590 - fs) break; x.fillText(l, 32, y + fs); y += fs * 1.3; } y += 6; }
   return mk(c);
 }
 
@@ -259,8 +268,9 @@ function directoryTexture(building, current, color, landmark, districtName) {
 }
 
 function caseCardTexture(cs, n, color, prog) {
-  const [c, x] = cnv(832, 624);
-  x.fillStyle = '#fffdf8'; x.fillRect(0, 0, 832, 624);
+  const H = 720;
+  const [c, x] = cnv(832, H);
+  x.fillStyle = '#fffdf8'; x.fillRect(0, 0, 832, H);
   x.fillStyle = color; x.fillRect(0, 0, 832, 10);
   x.fillStyle = color; x.beginPath(); x.arc(56, 66, 34, 0, 7); x.fill();
   x.fillStyle = '#fff'; x.font = `800 36px ${FONT}`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(n), 56, 68);
@@ -274,16 +284,33 @@ function caseCardTexture(cs, n, color, prog) {
   const ct = cs.content;
   x.fillStyle = '#1f2933';
   if (ct) {
-    const block = (label, text, font) => { if (!text || y > 590) return; x.font = `800 20px ${FONT}`; x.fillStyle = color; x.fillText(label, 32, y + 18); y += 26; x.font = font; x.fillStyle = '#1f2933'; for (const l of wrap(x, text, 768)) { if (y > 596) break; x.fillText(l, 32, y + 22); y += 29; } y += 8; };
-    block('DOCTRINE', ct.doctrine, `600 24px ${SERIF}`);
-    block('FACTS', ct.facts, `400 22px ${SERIF}`);
-    block('RULING', ct.ruling, `400 22px ${SERIF}`);
+    const lim = H - 50, y0 = y;
+    const parts = [];
+    if (ct.mnemonic && ct.mnemonic.hook) parts.push(['SCENE ON THE PEDESTAL', ct.mnemonic.hook, 'italic', 21, '#4b5563']);
+    parts.push(['DOCTRINE', ct.doctrine, '600', 23, '#1f2933'], ['RULING', ct.ruling, '400', 21, '#1f2933'], ['FACTS', ct.facts, '400', 20, '#1f2933']);
+    // pick the largest scale at which everything fits, then draw
+    const run = (k, draw) => {
+      y = y0;
+      for (const [label, text, wt, fs, ink] of parts) {
+        if (!text) continue;
+        const f = Math.round(fs * k), lh = Math.round(f * 1.24);
+        x.font = `800 ${Math.round(18 * Math.min(k, 1.15))}px ${FONT}`; if (draw) { x.fillStyle = color; x.fillText(label, 32, y + 17); } y += 24;
+        x.font = `${wt} ${f}px ${SERIF}`; x.fillStyle = ink;
+        for (const l of wrap(x, text, 768)) { if (draw && y + lh > lim) return false; if (draw) x.fillText(l, 32, y + lh - 6); y += lh; }
+        y += 8;
+      }
+      return y <= lim;
+    };
+    let k = 1.4; while (k > 0.8 && !run(k, false)) k -= 0.05;
+    run(k, true);
+    const src = SRC_LABEL[ct.src] || '';
+    if (src) { x.font = `700 17px ${FONT}`; x.fillStyle = ct.src === 'digest' ? '#15803d' : ct.src === 'pending' ? '#b91c1c' : '#b45309'; x.fillText(src.toUpperCase(), 32, H - 22); }
   } else {
     x.font = `italic 26px ${SERIF}`; x.fillStyle = '#6b7280';
     for (const l of wrap(x, 'Digest card and mnemonic scene arrive with this district’s fill. Stand here and press E to open the case.', 768)) { x.fillText(l, 32, y + 26); y += 34; }
   }
-  if (prog.status === 2) { x.fillStyle = '#15803d'; x.font = `800 22px ${FONT}`; x.fillText('✓ MASTERED', 650, 604); }
-  x.strokeStyle = 'rgba(0,0,0,.25)'; x.lineWidth = 6; x.strokeRect(3, 3, 826, 618);
+  if (prog.status === 2) { x.fillStyle = '#15803d'; x.font = `800 22px ${FONT}`; x.textAlign = 'right'; x.fillText('✓ MASTERED', 800, H - 20); x.textAlign = 'left'; }
+  x.strokeStyle = 'rgba(0,0,0,.25)'; x.lineWidth = 6; x.strokeRect(3, 3, 826, H - 6);
   return mk(c);
 }
 

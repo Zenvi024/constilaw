@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { buildWorld } from './world.js';
-import { buildInterior, floorPlan } from './interior.js';
+import { buildInterior, floorPlan, SRC_LABEL } from './interior.js';
 import { Controls } from './controls.js';
 import { DISTRICT_STYLE, BOUNDS, NODES, EDGES, FIELD, EAGLE, SPAWN } from './campus.js';
 import { pushOutOBB, routeBetween } from './layout.js';
@@ -233,7 +233,7 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
     $('casebody').innerHTML = `<h3>${esc(C.name)}</h3><div class="cite">${esc(C.cite)}</div>
       <div class="cite" style="margin-top:6px">${esc(landmark(k.B.id))} › ${esc(k.F.name)} › Room ${k.fi + 1}.${k.F.rooms.indexOf(k.R) + 1}: ${esc(k.R.name)}</div>
       ${statusSeg(id)}
-      ${ct ? sec('Mnemonic', ct.mnemonic && ct.mnemonic.hook) + sec('Doctrine', ct.doctrine) + sec('Facts', ct.facts) + sec('Issue', ct.issue) + sec('Ruling', ct.ruling) : `<div class="sec"><p style="color:var(--mute)"><i>The digest card and the absurd mnemonic scene for this case arrive when this district is filled in. For now, learn its spot: pedestal ${k.ci + 1} in Room ${k.fi + 1}.${k.F.rooms.indexOf(k.R) + 1}.</i></p></div>`}
+      ${ct ? (ct.src ? `<div class="src src-${esc(ct.src)}">${esc(SRC_LABEL[ct.src] || '')}</div>` : '') + sec('Mnemonic scene', ct.mnemonic && ct.mnemonic.hook) + sec('Doctrine', ct.doctrine) + sec('Facts', ct.facts) + sec('Issue', ct.issue) + sec('Ruling', ct.ruling) : `<div class="sec"><p style="color:var(--mute)"><i>The digest card and the absurd mnemonic scene for this case arrive when this district is filled in. For now, learn its spot: pedestal ${k.ci + 1} in Room ${k.fi + 1}.${k.F.rooms.indexOf(k.R) + 1}.</i></p></div>`}
       ${also.length ? `<div class="sec"><b>Also appears at</b>${also.map(a => `<div><button class="linkish" data-go="${esc(a.C.id)}">${esc(landmark(a.B.id))} › ${esc(a.R.name)}</button></div>`).join('')}</div>` : ''}`;
     wireSeg($('casebody'));
     $('casebody').querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => { closeOverlay(); teleportCase(b.dataset.go); }));
@@ -292,16 +292,16 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
       if (F.rooms.length > 1 || F.rooms[0].name !== F.name) index.push({ ty: 'Floor', l: F.name, d: `${landmark(B.id)} · Floor ${fi + 1}`, c: color(D.id), go: () => fade(() => goInside(B.id, fi)) });
       F.rooms.forEach((R, ri) => {
         index.push({ ty: 'Room', l: R.name, d: `${landmark(B.id)} › ${F.name} · Room ${fi + 1}.${ri + 1}`, c: color(D.id), go: () => teleportRoom(B.id, fi, R.id) });
-        R.cases.forEach(C => index.push({ ty: 'Case', l: C.name, d: `${C.cite} · ${R.name} · ${landmark(B.id)}`, c: color(D.id), go: () => teleportCase(C.id) }));
+        R.cases.forEach(C => index.push({ ty: 'Case', l: C.name, d: `${C.cite} · ${R.name} · ${landmark(B.id)}`, k: C.content ? [C.content.doctrine, C.content.mnemonic && C.content.mnemonic.hook].join(' ') : '', c: color(D.id), go: () => teleportCase(C.id) }));
       });
     });
   }
-  index.forEach(e => { e.n = norm(e.l); e.nd = norm(e.d); });
+  index.forEach(e => { e.n = norm(e.l); e.nd = norm(e.d); e.nk = norm(e.k || ''); });
   let sel = 0, hits = [];
   function runSearch() {
     const q = norm($('q').value).trim(); const toks = q.split(/\s+/).filter(Boolean);
     hits = !toks.length ? index.filter(e => e.ty === 'Building') : index.map(e => {
-      let sc = 0; for (const t of toks) { if (e.n.includes(t)) sc += e.n.startsWith(t) ? 5 : (e.n.includes(' ' + t) ? 3 : 2); else if (e.nd.includes(t)) sc += 1; else return null; }
+      let sc = 0; for (const t of toks) { if (e.n.includes(t)) sc += e.n.startsWith(t) ? 5 : (e.n.includes(' ' + t) ? 3 : 2); else if (e.nd.includes(t)) sc += 1; else if (e.nk.includes(t)) sc += 0.5; else return null; }
       return { e, sc: sc + ({ Case: 0.3, Room: 0.6, Floor: 0.4, Building: 0.8 }[e.ty]) };
     }).filter(Boolean).sort((a, b) => b.sc - a.sc).slice(0, 40).map(x => x.e);
     sel = 0; drawResults();
@@ -577,7 +577,7 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
       shadowTarget.set(controls.pos.x, 0, controls.pos.z);
       W.sun.target.position.copy(shadowTarget); W.sun.position.copy(shadowTarget).add(W.sunOffset);
     } else {
-      for (const o of S.interior.anim) o.rotation.y += dt * o.userData.spin;
+      for (const o of S.interior.anim) { if (o.userData.scene) { o.userData.base ??= o.rotation.y; o.rotation.y = o.userData.base + Math.sin(t / 1600 + o.position.x) * 0.45; } else o.rotation.y += dt * o.userData.spin; }
       const p = controls.pos; const r = S.interior.roomInfo.find(q => p.x >= Math.min(q.x0, q.x1) && p.x <= Math.max(q.x0, q.x1) && p.z >= q.z0 && p.z <= q.z1) || null;
       if (r !== S.room) { S.room = r; if (r && !store.data.visited[r.room.id]) { store.data.visited[r.room.id] = Date.now(); store.save(); } refreshHUD(); tourArrivalCheck(); }
     }

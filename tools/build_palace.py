@@ -12,7 +12,7 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:48]
 
 def year_of(cite):
-    ys = re.findall(r"(1[89]\d\d|20\d\d)", cite)
+    ys = re.findall(r"\b(1[89]\d\d|20\d\d)\b", cite)
     return ys[0] if ys else ""
 
 def case_key(name, cite):

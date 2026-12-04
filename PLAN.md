@@ -37,6 +37,15 @@ The address works as a recall chain: "Gesù → 2nd floor → Room 3 → the kar
 - Where the same case appears in two places, it gets two loci linked by "Also appears at" (for example, *IBP v. Zamora* under associational standing and under the calling-out power).
 - Edit the mapping in `palace/js/campus.js` and the structure in `palace/data/outline.txt`, then run `python3 tools/build_palace.py`.
 
+## Stage 2 status: district fills
+| District | Status |
+|---|---|
+| V-B Executive | **Filled.** 63 case cards (21 from the Nov 3 digests; 36 Claude summaries to verify; 5 low-confidence; 1 pending: *Pamatong v. Duterte*), a mnemonic scene on every pedestal, and provision plaques in all 25 rooms. |
+| V-C Judiciary | Next. |
+| Midterm districts (I-IV, V-A Congress) | After Judiciary, from the midterm masterfile digests. |
+
+Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provision` and `cases.{caseKey}` with `doctrine`, `facts`, `issue`, `ruling`, `src` (`digest`, `claude`, `claude-low`, `pending`) and `mnemonic {hook, props[]}`. Props come from `palace/js/mnemonics.js` (`PROP_TYPES`). Run `python3 tools/build_palace.py` after editing.
+
 ## Campus mapping as built (see palace/js/campus.js)
 | Landmark | Topic |
 |---|---|
