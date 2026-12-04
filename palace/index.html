@@ -30,6 +30,7 @@ button{font:inherit;cursor:pointer}
 #mini{position:fixed;right:14px;top:14px;width:208px;padding:6px}
 #mini canvas{display:block;width:196px;height:196px;border-radius:7px;background:#5b7f43;cursor:pointer}
 #mini .cap{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);padding:5px 3px 1px}
+#zoombar{display:flex;align-items:center;gap:6px;margin-top:5px}#zoombar button{width:34px;height:30px;border:1px solid var(--line);background:#fff;border-radius:7px;font:800 18px/1 inherit;cursor:pointer}#zoombar span{flex:1;text-align:center;font-size:12px;font-weight:700;color:var(--mute)}
 #prompt{position:fixed;left:50%;bottom:72px;transform:translateX(-50%);padding:10px 16px;font-weight:700;font-size:15px;display:flex;gap:10px;align-items:center;max-width:calc(100vw - 32px)}
 #prompt .sub{font-weight:500;color:var(--mute);font-size:13px}
 #toolbar{position:fixed;left:14px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px;max-width:calc(100vw - 28px)}
@@ -120,7 +121,7 @@ input[type=search]:focus{border-color:var(--blue)}
 
 <div id="hud" class="hidden">
   <div id="crumb" class="panel"><div class="where" id="where">Katipunan Avenue</div><div class="path" id="path">Outside Gate 2</div></div>
-  <div id="mini" class="panel"><canvas id="minimap" width="392" height="392" title="Open the campus map (M)"></canvas><div class="cap"><span id="minicap">Campus</span><span id="modecap">Walking</span></div></div>
+  <div id="mini" class="panel"><canvas id="minimap" width="392" height="392" title="Open the campus map (M)"></canvas><div class="cap"><span id="minicap">Campus</span><span id="modecap">Walking</span></div><div id="zoombar"><button id="zout" title="Zoom out (− or scroll)">−</button><span id="zlab">First person</span><button id="zin" title="Zoom in (+ or scroll)">+</button></div></div>
   <div id="tourbar" class="panel hidden">
     <div class="n" id="tourn">1</div>
     <div><div class="t" id="tourt"></div><div class="s" id="tours"></div></div>

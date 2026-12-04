@@ -198,7 +198,7 @@ export function buildWorld(palace) {
 
   // ---- Trees (instanced) ----
   {
-    const N = 900, rand = mulberry(42);
+    const N = 650, rand = mulberry(42);
     const trunk = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.25, 0.4, 1, 7), M({ color: 0x5a4330, roughness: 1 }), N);
     const crown = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 1), M({ color: 0xffffff, roughness: 0.95, flatShading: true }), N);
     trunk.castShadow = crown.castShadow = true; crown.receiveShadow = true;
@@ -213,7 +213,7 @@ export function buildWorld(palace) {
     };
     while (n < N && tries++ < 20000) {
       const x = BOUNDS.minX + rand() * (BOUNDS.maxX - BOUNDS.minX), z = BOUNDS.minZ + rand() * (BOUNDS.maxZ - BOUNDS.minZ);
-      if (x < -342 && x > -360) continue;
+      if (Math.abs(x - NODES.KN[0]) < 14) continue;
       if (blocked(x, z)) continue;
       const h = 4 + rand() * 4, cr = 3 + rand() * 3.5;
       m4.compose(new THREE.Vector3(x, h / 2, z), q.identity(), new THREE.Vector3(1, h, 1)); trunk.setMatrixAt(n, m4);
@@ -231,7 +231,7 @@ export function buildWorld(palace) {
     const m4 = new THREE.Matrix4(), q = new THREE.Quaternion();
     for (let i = 0; i < N; i++) {
       const w = 14 + rand() * 18, h = 10 + rand() * 40, d = 14 + rand() * 14;
-      m4.compose(new THREE.Vector3(-370 - rand() * 60, h / 2, -340 + i * 11.5), q, new THREE.Vector3(w, h, d)); box.setMatrixAt(i, m4);
+      m4.compose(new THREE.Vector3(NODES.KN[0] - 42 - rand() * 60, h / 2, BOUNDS.minZ - 10 + i * (BOUNDS.maxZ - BOUNDS.minZ + 20) / N), q, new THREE.Vector3(w, h, d)); box.setMatrixAt(i, m4);
     }
     box.castShadow = true; scene.add(box);
   }

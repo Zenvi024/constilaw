@@ -41,10 +41,24 @@ The address works as a recall chain: "Gesù → 2nd floor → Room 3 → the kar
 | District | Status |
 |---|---|
 | V-B Executive | **Filled.** 63 case cards (21 from the Nov 3 digests; 36 Claude summaries to verify; 5 low-confidence; 1 pending: *Pamatong v. Duterte*), a mnemonic scene on every pedestal, and provision plaques in all 25 rooms. |
-| V-C Judiciary | Next. |
-| Midterm districts (I-IV, V-A Congress) | After Judiciary, from the midterm masterfile digests. |
+| I → II → III → IV → V-A Congress → V-C Judiciary | Next, **in syllabus order** (Zen's choice). Finals: **December 16, 2026**. |
 
 Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provision` and `cases.{caseKey}` with `doctrine`, `facts`, `issue`, `ruling`, `src` (`digest`, `claude`, `claude-low`, `pending`) and `mnemonic {hook, props[]}`. Props come from `palace/js/mnemonics.js` (`PROP_TYPES`). Run `python3 tools/build_palace.py` after editing.
+
+## Recurring cast (mnemonic scenes)
+| Character | Look | Stands for |
+|---|---|---|
+| The President | White barong, red sash, shades (yellow for Cory) | Any act of the sitting President |
+| Tita COA | Green visor, calculator | COA disallowances and audit |
+| Juan | Salakot | The citizen or taxpayer petitioner |
+| Soldier / Cop | Olive with helmet / navy with cap | AFP / PNP |
+| The CA gate | A gate labeled CA | Commission on Appointments confirmation |
+
+## Controls (batch 4 changes)
+- Campus pulled ~28% tighter (`SCALE` in `campus.js`); building sizes unchanged; `node tools/check_layout.mjs` passes.
+- Look up/down: ↑/↓ (walking), mouse, or drag. Walk forward and back with W/S.
+- Zoom: scroll/pinch, +/− keys, or the buttons under the minimap. In: narrower FOV. Out: wider FOV, then third person, then bird's-eye (outdoors).
+- Driving: speed-aware steering, lane assist when you let go of steering, sliding along walls, adjustable chase camera.
 
 ## Campus mapping as built (see palace/js/campus.js)
 | Landmark | Topic |
@@ -86,4 +100,4 @@ Content lives in `palace/data/content/<district>.json`: `rooms.{roomId}.provisio
 ## Open questions (batch 4)
 - Upload the finals syllabus to the repo.
 - Correct the campus mapping above.
-- When is the finals exam? Which districts are weakest, so they get filled in first?
+- ~~Exam date~~ December 16. ~~Order~~ syllabus order. ~~Recurring characters~~ yes. ~~Closer buildings, easier driving, look/zoom~~ done.

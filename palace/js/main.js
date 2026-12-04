@@ -3,7 +3,8 @@ import { buildWorld } from './world.js';
 import { buildInterior, floorPlan, SRC_LABEL } from './interior.js';
 import { Controls } from './controls.js';
 import { DISTRICT_STYLE, BOUNDS, NODES, EDGES, FIELD, EAGLE, SPAWN } from './campus.js';
-import { pushOutOBB, routeBetween } from './layout.js';
+import { pushOutOBB, routeBetween, nearestRoad } from './layout.js';
+import { makeAvatar } from './mnemonics.js';
 import { tex, setAnisotropy } from './textures.js';
 import { Store } from './store.js';
 
@@ -33,6 +34,10 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
   const W = buildWorld(palace);
   setLoad(0.85);
   const controls = new Controls(camera, $('c'));
+  controls.avatar = makeAvatar(); controls.avatar.visible = false; W.scene.add(controls.avatar);
+  controls.roadAt = (x, z) => { const r = nearestRoad([x, z]); if (!r) return null; const s = r.seg; return { d: r.d, w: s.w, heading: Math.atan2(s.b[0] - s.a[0], s.b[1] - s.a[1]) }; };
+  let lastZoom = '';
+  const zoomBy = (d) => { controls.zoom(d); };
 
   // ---------------- indexes ----------------
   const stops = [];            // guided tour: every room in syllabus order
@@ -480,7 +485,7 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
     const { tx, tz } = drawCampus(bctx, mapc.width, mapc.height, mapView.cx, mapView.cz, mapView.sc, { labels: true, hover });
     if (S.where === 'out') drawArrow(bctx, tx(controls.pos.x), tz(controls.pos.z), controls.mode === 'drive' ? controls.car.h + Math.PI : controls.yaw, 18, '#ffd640');
     else { const L = W.layout[S.bid]; drawArrow(bctx, tx(L.door.x), tz(L.door.z), 0, 18, '#ffd640'); }
-    bctx.fillStyle = '#fff'; bctx.font = '800 30px Archivo, sans-serif'; bctx.textAlign = 'left'; bctx.fillText('Katipunan Ave', tx(-345), tz(-330)); bctx.fillText('N ↑', mapc.width - 80, 50);
+    bctx.fillStyle = '#fff'; bctx.font = '800 30px Archivo, sans-serif'; bctx.textAlign = 'left'; bctx.fillText('Katipunan Ave', tx(NODES.KN[0] - 12), tz(BOUNDS.minZ + 8)); bctx.fillText('N ↑', mapc.width - 80, 50);
   }
   function mapHit(e) {
     const r = mapc.getBoundingClientRect(); const px = (e.clientX - r.left) * mapc.width / r.width, pz = (e.clientY - r.top) * mapc.height / r.height;
@@ -505,7 +510,9 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
   $('stats').innerHTML = [`${st.districts} districts`, `${st.buildings} buildings`, `${st.rooms} rooms`, `${st.placements} case placements`, `${store.masteredCount()} mastered`].map(s => `<span class="chip" style="background:#334155">${s}</span>`).join('');
   $('helpbody').innerHTML = `
     <p><b>How the palace is organized:</b> District = a part of the syllabus · Building = a topic · Floor = a subtopic · Room = a doctrine · Pedestal = a case, numbered in syllabus order, walked clockwise from the door.</p>
-    <p><b>Outside:</b> WASD or the arrow keys to walk, Shift to run. <span class="kbd">C</span> gets in the car (WASD to drive, Space to brake, Shift to boost). Walk up to a door ring and press <span class="kbd">E</span>.</p>
+    <p><b>Walking:</b> WASD to move, Shift to run. Look around with the mouse (click the view to capture it; Esc releases it), by dragging, or with the arrow keys: ← → turn, ↑ ↓ look up and down.</p>
+    <p><b>Zoom:</b> scroll or pinch, the <span class="kbd">+</span>/<span class="kbd">−</span> keys, or the buttons under the minimap. Zoom in for a closer look at a card; outdoors, keep zooming out to go third person and then bird's-eye.</p>
+    <p><b>Driving:</b> <span class="kbd">C</span> gets in the car. W/S or ↑/↓ for gas and reverse, A/D or ←/→ to steer, Space to brake, Shift to boost. The car straightens itself along roads when you let go of the steering, and slides along walls instead of bouncing. Drag to look around the car; scroll to pull the camera back. Walk up to a door ring and press <span class="kbd">E</span>.</p>
     <p><b>Inside:</b> the lift is on the left wall of the lobby (<span class="kbd">E</span>), and the directory is on the right. Each room's plaque by the door lists its readings. At a pedestal, <span class="kbd">E</span> opens the case and <span class="kbd">F</span> marks it mastered. <span class="kbd">X</span> exits the building.</p>
     <p><b>Guided tour:</b> <span class="kbd">T</span> turns on gold arrows to the next room in syllabus order. <span class="kbd">N</span>/<span class="kbd">B</span> move to the next or previous stop, and <span class="kbd">G</span> teleports you there.</p>
     <p><b>Search:</b> <span class="kbd">/</span> finds any case, room or building and teleports you there. <b>Map:</b> <span class="kbd">M</span>; click a building to go there.</p>
@@ -546,6 +553,7 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
   }
   $('b-search').onclick = openSearch; $('b-tour').onclick = () => toggleTour(); $('b-progress').onclick = () => { renderProgress(); openOverlay('progressd'); };
   $('b-map').onclick = openMap; $('b-drive').onclick = toggleDrive; $('b-exit').onclick = exitBuilding; $('b-help').onclick = () => openOverlay('helpv');
+  $('zin').onclick = () => zoomBy(-1); $('zout').onclick = () => zoomBy(1);
   $('tourprev').onclick = () => setTour(S.tour.i - 1); $('tournext').onclick = () => setTour(S.tour.i + 1); $('tourgo').onclick = goTourStop;
   $('c').addEventListener('click', () => { if (!S.overlay && controls.enabled && !controls.locked) controls.requestLock(); });
 
@@ -582,6 +590,7 @@ const setLoad = (p) => { $('loadbar').style.width = Math.round(p * 100) + '%'; }
       if (r !== S.room) { S.room = r; if (r && !store.data.visited[r.room.id]) { store.data.visited[r.room.id] = Date.now(); store.save(); } refreshHUD(); tourArrivalCheck(); }
     }
     if (ribbon) ribbonMat.map.offset.y += dt * 0.9;
+    { const zl = controls.zoomLabel(); if (zl !== lastZoom) { lastZoom = zl; $('zlab').textContent = zl; } }
     S.nearest = controls.enabled ? findNearest() : null;
     if (t - lastHud > 120) { lastHud = t; renderPrompt(); drawMini(); if (S.where === 'out') refreshHUDLite(); }
     updateRoute(t);

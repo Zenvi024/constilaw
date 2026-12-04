@@ -1,596 +1,2130 @@
 {
-  "_about": "Executive district (V-B). src: digest = Zen's Nov 3 digest; claude = Claude's summary, verify; claude-low = Claude's summary, low confidence; pending = no summary yet.",
-  "rooms": {
-    "leong.f1.r1": { "provision": "Art. VII, §2: The President must be a natural-born citizen, a registered voter, able to read and write, at least 40 years old on election day, and a resident for at least 10 years immediately before the election. §4: one 6-year term, “not eligible for any reelection”; a successor who served more than 4 years may not run. The Supreme Court en banc is the sole judge of presidential and VP contests. §5: the oath." },
-    "leong.f2.r1": { "provision": "Art. VII, §6: The President has an official residence. Salaries of the President and VP are fixed by law and may not be decreased during their tenure; an increase takes effect only after the term during which it was approved. They may not receive any other emolument from the Government or any other source during their tenure." },
-    "leong.f3.r1": { "provision": "Art. VII, §8: On the President’s death, permanent disability, removal or resignation, the VP becomes President for the unexpired term (then the Senate President, then the Speaker, as Acting President). §11: inability by the President’s own written declaration or a Cabinet majority’s; Congress decides disputes by 2/3 of both Houses voting separately. §12: if the President is seriously ill, the public shall be informed." },
-    "leong.f3.r2": { "provision": "Art. XI, §2: The President may be removed on impeachment for, and conviction of, culpable violation of the Constitution, treason, bribery, graft and corruption, other high crimes, or betrayal of public trust. §3: the House has the exclusive power to initiate (1/3 of all Members to impeach); the Senate tries, and conviction needs 2/3 of all Senators. When the President is on trial, the Chief Justice presides but does not vote." },
-    "leong.f4.r1": { "provision": "Art. VII, §13: The President, VP, Cabinet members and their deputies or assistants shall not, unless otherwise provided in this Constitution, hold any other office or employment during their tenure; practice any other profession; participate in any business; or be financially interested in any government contract, franchise or privilege. Spouses and relatives within the 4th civil degree may not be appointed to the posts listed in §13 during the President’s tenure." },
-    "seca.f1.r1": { "provision": "Art. VII, §1: “The executive power shall be vested in the President of the Philippines.” §17: “He shall ensure that the laws be faithfully executed.”" },
-    "seca.f2.r1": { "provision": "Art. VII, §17: “The President shall have control of all the executive departments, bureaus, and offices. He shall ensure that the laws be faithfully executed.” Control = power to alter, modify or set aside a subordinate’s act and substitute one’s own judgment." },
-    "seca.f3.r1": { "provision": "Art. X, §4: “The President of the Philippines shall exercise general supervision over local governments.” Supervision = seeing that subordinates perform their duties according to law; it does not include substituting one’s judgment (that is control). Art. X, §6: LGUs’ just share in national taxes shall be automatically released to them." },
-    "secb.f1.r1": { "provision": "Art. VII, §16: With the consent of the Commission on Appointments, the President appoints (1) heads of executive departments, (2) ambassadors, other public ministers and consuls, (3) AFP officers from colonel or naval captain up, and (4) other officers whose appointments are vested in him by the Constitution. He also appoints, without CA consent, all others whose appointments are not otherwise provided by law and those he is authorized by law to appoint. Congress may vest the appointment of lower-ranked officers in the President alone, the courts, or heads of departments, agencies, commissions or boards." },
-    "secb.f2.r1": { "provision": "Art. VII, §15: Two months before the next presidential election and until the end of his term, the President shall not make appointments, except temporary appointments to executive positions when continued vacancies will prejudice public service or endanger public safety. §16(2): Appointments during the recess of Congress (ad interim) are effective only until disapproval by the CA or until the next adjournment of Congress. §14: Appointments by an Acting President remain effective unless revoked by the elected President within 90 days from assumption." },
-    "secb.f3.r1": { "provision": "Art. VII, §13 (Cabinet: no other office unless the Constitution provides). Art. IX-B, §7(2): other appointive officials may hold another office only if allowed by law or the primary functions of their position. Art. IX-D, §1(2): COA members serve 7 years without reappointment; an appointee to a vacancy serves only the unexpired term. Art. XI, §11: the Ombudsman and Deputies serve 7 years without reappointment." },
-    "gesu.f1.r1": { "provision": "Art. VII, §19: Except in cases of impeachment, or as otherwise provided in this Constitution, the President may grant reprieves, commutations, and pardons, and remit fines and forfeitures, after conviction by final judgment. He may also grant amnesty with the concurrence of a majority of all the Members of Congress. Art. IX-C, §5: no pardon, amnesty, parole or suspension of sentence for election-law violations without the COMELEC’s favorable recommendation." },
-    "observatory.f1.r1": { "provision": "Art. VII, §18: “The President shall be the Commander-in-Chief of all armed forces of the Philippines and whenever it becomes necessary, he may call out such armed forces to prevent or suppress lawless violence, invasion or rebellion.” Graduated powers: calling out < suspension of the writ < martial law." },
-    "observatory.f2.r1": { "provision": "Art. VII, §18: In case of invasion or rebellion, when public safety requires it, the President may, for not more than 60 days, suspend the privilege of the writ of habeas corpus or place the Philippines or any part of it under martial law. Report to Congress within 48 hours; Congress, voting jointly by a majority of all its Members, may revoke, and may extend on the President’s initiative. Any citizen may ask the SC to review the sufficiency of the factual basis; it must decide within 30 days. Persons arrested must be judicially charged within 3 days or released." },
-    "observatory.f3.r1": { "provision": "Art. VII, §18: A state of martial law does not suspend the operation of the Constitution, supplant the functioning of the civil courts or legislative assemblies, nor authorize conferring jurisdiction on military courts and agencies over civilians where civil courts are able to function, nor automatically suspend the privilege of the writ. Art. III, §15: the privilege of the writ shall not be suspended except in cases of invasion or rebellion when public safety requires it." },
-    "observatory.f4.r1": { "provision": "Art. VI, §23(2): In times of war or other national emergency, Congress may, by law, authorize the President, for a limited period and subject to its restrictions, to exercise powers necessary and proper to carry out a declared national policy. Unless sooner withdrawn by resolution of Congress, these powers cease upon its next adjournment. Art. XII, §17: in a national emergency, the State may temporarily take over or direct the operation of privately owned public utilities or businesses affected with public interest." },
-    "jgsom.f1.r1": { "provision": "Art. VII, §20: The President may contract or guarantee foreign loans on behalf of the Republic with the prior concurrence of the Monetary Board, subject to limits provided by law. The Monetary Board reports to Congress within 30 days after every quarter on its decisions on loan applications." },
-    "jgsom.f2.r1": { "provision": "Art. VII, §21: “No treaty or international agreement shall be valid and effective unless concurred in by at least two-thirds of all the Members of the Senate.” Art. XVIII, §25: foreign military bases, troops or facilities are allowed only under a treaty concurred in by the Senate (and, when Congress requires, ratified by the people) and recognized as a treaty by the other State." },
-    "jgsom.f3.r1": { "provision": "Art. VII, §23: “The President shall address the Congress at the opening of its regular session. He may also appear before it at any other time.” (The SONA: the fourth Monday of July.)" },
-    "jgsom.f3.r2": { "provision": "Art. VII, §22: Within 30 days from the opening of every regular session, the President shall submit to Congress, as the basis of the general appropriations bill, a budget of expenditures and sources of financing, including receipts from existing and proposed revenue measures. Art. VI, §25(1): Congress may not increase the appropriations the President recommends for the operation of the Government." },
-    "jgsom.f3.r3": { "provision": "Art. VI, §27(1): Every bill passed is presented to the President, who signs it or vetoes it and returns it with objections to the House of origin; Congress overrides by 2/3 of all the Members of each House, voting separately. A bill becomes law if the President does not act within 30 days of receipt. §27(2): item veto for particular items in appropriation, revenue or tariff bills; the veto does not affect items he does not object to." },
-    "jgsom.f3.r4": { "provision": "Art. VI, §23(2): Delegated emergency powers need (1) war or other national emergency, (2) a law, (3) a limited period, (4) restrictions set by Congress, and (5) a declared national policy. They cease upon the next adjournment of Congress unless sooner withdrawn by resolution." },
-    "pldtctc.f1.r1": { "provision": "No express text in the 1987 Constitution (the 1973 Constitution had one). Immunity is implied from the office: the sitting President may not be sued during tenure. It is personal and may be waived, does not extend to alter egos, and ends when the term ends (Estrada v. Desierto)." },
-    "secc.f1.r1": { "provision": "Art. VII, §3: There shall be a Vice-President with the same qualifications and term as the President, elected with and in the same manner as the President, and removable in the same manner. The VP may be appointed to the Cabinet without confirmation. §4: no VP may serve more than two successive terms; a voluntary renunciation is not an interruption." },
-    "secc.f2.r1": { "provision": "§6: VP salary follows the President’s rules. §13: the VP is under the same prohibitions as the President. §8: the VP succeeds the President. §9: if the VP office is vacant, the President nominates a VP from among the Members of Congress, who takes office upon confirmation by a majority of all the Members of both Houses, voting separately." }
+ "_about": "Executive district (V-B). src: digest = Zen's Nov 3 digest; claude = Claude's summary, verify; claude-low = Claude's summary, low confidence; pending = no summary yet.",
+ "rooms": {
+  "leong.f1.r1": {
+   "provision": "Art. VII, §2: The President must be a natural-born citizen, a registered voter, able to read and write, at least 40 years old on election day, and a resident for at least 10 years immediately before the election. §4: one 6-year term, “not eligible for any reelection”; a successor who served more than 4 years may not run. The Supreme Court en banc is the sole judge of presidential and VP contests. §5: the oath."
   },
-  "cases": {
-    "pormento-v-estrada-2010": {
-      "src": "claude",
-      "doctrine": "The Court decides only live controversies. Whether a former President who is not the incumbent may run again under the “not eligible for any reelection” clause (Art. VII, §4) was left undecided because the case became moot.",
-      "facts": "Pormento sought to disqualify former President Estrada from the 2010 presidential race, arguing that §4 bars any reelection. COMELEC denied the petition. Estrada then ran and lost, placing second.",
-      "issue": "Is Estrada, a former President, disqualified from running again for President?",
-      "ruling": "Dismissed as moot: Estrada lost the election, so there was no longer any actual controversy to resolve.",
-      "mnemonic": { "hook": "Erap’s movie reel titled RE-ELECTION unspools onto a 2nd-place medal. The film never premiered, so no critic reviews it: MOOT.",
-        "props": [ { "t": "reel", "x": -0.2, "z": 0 }, { "t": "medal", "x": 0.3, "z": 0.1, "text": "2nd" }, { "t": "sign", "x": 0.05, "z": -0.35, "text": "MOOT" } ] }
-    },
-    "pamatong-v-duterte-2019": {
-      "src": "pending",
-      "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (G.R. No. 239339, January 22, 2019) and add your own digest.",
-      "mnemonic": { "hook": "Pamatong sounds like “pamato,” your piko stone. The stone lands on a ballot box. Fill in what the Court did with the throw.",
-        "props": [ { "t": "ballot", "x": 0, "z": 0 }, { "t": "coins", "x": 0, "z": 0, "y": 0.39, "n": 1 }, { "t": "sign", "x": 0.35, "z": -0.25, "text": "ADD DIGEST" } ] }
-    },
-    "buenafe-v-comelec-2022": {
-      "src": "claude",
-      "doctrine": "Cancelling a COC under §78 of the Omnibus Election Code needs a false material representation about eligibility made with deliberate intent to deceive. Failure to file an income tax return is not a crime involving moral turpitude, and perpetual disqualification was never imposed on Marcos Jr.",
-      "facts": "Petitioners sought to cancel Ferdinand Marcos Jr.’s 2022 presidential COC, citing his conviction (modified by the CA in 1997) for failing to file income tax returns for 1982–1985. COMELEC dismissed the petitions.",
-      "issue": "Did COMELEC gravely abuse its discretion in refusing to cancel or deny due course to Marcos Jr.’s COC?",
-      "ruling": "Dismissed: no grave abuse. There was no false material representation; the perpetual-disqualification penalty, added only by a later amendment, was not imposed on him.",
-      "mnemonic": { "hook": "BBM folds his unfiled ITR into a paper plane. It sails clean past COMELEC’s DQ stamp: no moral turpitude, no stain.",
-        "props": [ { "t": "plane", "x": -0.05, "z": 0.05, "y": 0.1, "ry": 0.4 }, { "t": "stamp", "x": 0.2, "z": -0.25, "text": "DQ?" }, { "t": "sign", "x": -0.35, "z": -0.3, "text": "ITR" } ] }
-    },
-    "republic-sb-152154": {
-      "src": "claude",
-      "doctrine": "Under R.A. 1379, property manifestly out of proportion to a public officer’s lawful income is presumed ill-gotten and forfeited. The President’s lawful income is the salary fixed by law, and he may receive no other emolument (Art. VII, §6).",
-      "facts": "The Republic sought forfeiture of about US$658 million in Swiss deposits held through foundations for the Marcoses. Their lawful income as public officers, mainly salaries, totaled only about US$304,000.",
-      "issue": "Are the Swiss deposits ill-gotten wealth forfeitable to the Republic, and was summary judgment proper?",
-      "ruling": "Yes: summary judgment for the Republic; the Swiss deposits were forfeited in its favor.",
-      "mnemonic": { "hook": "A tiny piggy bank (the presidential salary) stands beside a giant Swiss cheese stuffed with dollars. The holes don’t add up: FORFEITED.",
-        "props": [ { "t": "piggy", "x": -0.3, "z": 0.1, "s": 0.7, "text": "SALARY" }, { "t": "cheese", "x": 0.15, "z": 0 }, { "t": "moneybag", "x": 0.3, "z": -0.3, "s": 0.8 } ] }
-    },
-    "marcos-jr-v-republic-2014": {
-      "src": "claude",
-      "doctrine": "Applying R.A. 1379, the Marcoses’ lawful income was limited to their government salaries; assets grossly disproportionate to it are presumed ill-gotten, and summary judgment is proper where respondents raise no genuine issue of fact.",
-      "facts": "The Republic sought forfeiture of the assets of Arelma, S.A., a Panamanian corporation, held in a Merrill Lynch account in New York and traced to the Marcoses.",
-      "issue": "Was the forfeiture of the Arelma assets by partial summary judgment proper?",
-      "ruling": "Yes: the Sandiganbayan’s partial summary judgment was affirmed, and the Arelma assets were forfeited to the Republic.",
-      "mnemonic": { "hook": "A Wall Street bull drags a treasure chest marked ARELMA out of the room while the Marcos payslip flutters behind it. Salary too small, chest forfeited.",
-        "props": [ { "t": "chest", "x": 0.1, "z": 0 }, { "t": "sign", "x": 0.1, "z": -0.3, "text": "ARELMA" }, { "t": "envelope", "x": -0.35, "z": 0.15, "s": 0.8, "ry": 0.5, "text": "PAYSLIP" } ] }
-    },
-    "estrada-v-arroyo-2001": {
-      "src": "claude",
-      "doctrine": "Resignation needs intent to resign and acts of relinquishment. It may be oral or written, express or implied, and is judged by the totality of the President’s acts before, during and after the event (the Angara Diary). A non-sitting President is not immune from suit.",
-      "facts": "During EDSA II, after the impeachment trial collapsed, Estrada left Malacañang on January 20, 2001, as Arroyo took her oath. He later claimed he was only temporarily unable to govern (§11) and still immune from suit.",
-      "issue": "Did Estrada resign, making Arroyo the de jure President? Is he immune from suit?",
-      "ruling": "Estrada resigned; Arroyo is the de jure President. He enjoys no immunity as a non-sitting President. Petitions dismissed.",
-      "mnemonic": { "hook": "Erap rows a bangka away from a cardboard Malacañang, reading aloud from the Angara Diary. Every entry just says “bye.”",
-        "props": [ { "t": "house", "x": -0.25, "z": -0.2, "s": 0.8 }, { "t": "boat", "x": 0.15, "z": 0.15, "s": 0.8, "ry": -0.3 }, { "t": "book", "x": 0.3, "z": -0.3, "open": true, "text": "ANGARA DIARY" } ] }
-    },
-    "de-leon-v-duterte-2020": {
-      "src": "claude",
-      "doctrine": "Art. VII, §12 requires informing the public of the President’s health only in case of serious illness, which the petitioner must show. The incumbent President is also immune from suit.",
-      "facts": "De Leon sought mandamus to compel the release of President Duterte’s medical records and health bulletins, citing his absences from public view.",
-      "issue": "May the Court compel the disclosure of the President’s medical records under §12?",
-      "ruling": "Dismissed: no showing of serious illness, and the sitting President cannot be sued.",
-      "mnemonic": { "hook": "A giant thermometer reads normal beside a sealed medical chart. No fever shown, so the chart stays sealed.",
-        "props": [ { "t": "thermometer", "x": -0.2, "z": 0, "level": 0.12 }, { "t": "envelope", "x": 0.2, "z": 0, "text": "MEDICAL CHART" }, { "t": "lock", "x": 0.2, "z": 0.05, "y": 0.22, "s": 0.5 } ] }
-    },
-    "civil-liberties-union-v-executive-secretary-1991": {
-      "src": "claude",
-      "doctrine": "Art. VII, §13 is stricter than Art. IX-B, §7: the President, VP, Cabinet members and their deputies or assistants may hold no other office unless the Constitution itself provides. The only exception is an ex officio post required by the primary functions of their office, without additional pay.",
-      "facts": "Executive Order No. 284 (1987) allowed Cabinet members, undersecretaries and assistant secretaries to hold up to two other government positions besides their primary posts.",
-      "issue": "Is E.O. 284 consistent with Art. VII, §13?",
-      "ruling": "No: E.O. 284 is unconstitutional. The officials must give up the extra posts, and ex officio positions carry no additional compensation.",
-      "mnemonic": { "hook": "A Cabinet secretary balances three hats (E.O. 284). Two topple off; only the ex officio cap, sewn to her scalp, stays, and it pays nothing.",
-        "props": [ { "t": "person", "x": -0.15, "z": 0, "role": "lawyer" }, { "t": "hats", "x": -0.15, "z": 0, "y": 0.6, "s": 0.6, "colors": ["#2c3e50"] }, { "t": "hats", "x": 0.3, "z": 0.1, "s": 0.7, "colors": ["#c0392b", "#1f4fa3"], "rz": 0.5 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "EO 284 VOID" } ] }
-    },
-    "cruz-v-coa-2001": {
-      "src": "claude-low",
-      "doctrine": "Following Civil Liberties Union, Cabinet officials who sit ex officio on government boards, and those who sit for them, may not receive additional compensation such as per diems or allowances; COA properly disallows them.",
-      "facts": "COA disallowed per diems or allowances paid to board members who sat ex officio for Cabinet officials. (Claude is not sure of the board involved; check the full text.)",
-      "issue": "May ex officio board members, or their alternates, receive additional compensation?",
-      "ruling": "No: the disallowance was upheld. (Check whether a refund was required.)",
-      "mnemonic": { "hook": "A board chair with a coin slot jammed shut by a Civil Liberties Union padlock. Ex officio means the seat comes free and pays nothing.",
-        "props": [ { "t": "chair", "x": -0.15, "z": 0 }, { "t": "lock", "x": -0.15, "z": 0.12, "y": 0.25, "s": 0.8 }, { "t": "coins", "x": 0.3, "z": 0.1, "n": 4 }, { "t": "stamp", "x": 0.25, "z": -0.25, "text": "DISALLOWED" } ] }
-    },
-    "national-amnesty-commission-v-coa-2004": {
-      "src": "claude",
-      "doctrine": "Representatives of ex officio members cannot receive compensation their principals are barred from receiving: the agent can have no better right than the principal. Ex officio posts carry no additional pay (Civil Liberties Union).",
-      "facts": "The National Amnesty Commission paid honoraria to the representatives of its ex officio members (the Secretaries of Justice, National Defense and the Interior). COA disallowed the payments.",
-      "issue": "Are the representatives of the NAC’s ex officio members entitled to honoraria?",
-      "ruling": "No: COA’s disallowance was affirmed.",
-      "mnemonic": { "hook": "A stand-in wearing a cardboard mask of the Secretary holds out a hand for honoraria. COA’s stamp slaps it: the shadow can’t out-earn the body.",
-        "props": [ { "t": "person", "x": -0.2, "z": 0, "role": "civilian", "text": "STAND-IN" }, { "t": "coins", "x": 0.15, "z": 0.15, "n": 5 }, { "t": "stamp", "x": 0.15, "z": -0.25, "text": "DISALLOWED" } ] }
-    },
-    "marcos-v-manglapus-1989": {
-      "src": "claude",
-      "doctrine": "Executive power is more than the sum of the enumerated powers; it includes residual powers to protect the general welfare and keep the peace. The President may bar the return of a person whose return endangers national security, if she does not act arbitrarily.",
-      "facts": "Ousted and ailing in Hawaii, Ferdinand Marcos sought to return to the Philippines. President Aquino barred his return, citing threats to the government’s stability and to public safety.",
-      "issue": "May the President bar the return of the Marcoses, and did she act with grave abuse of discretion?",
-      "ruling": "Petition dismissed (8–7): the President has the power and did not act arbitrarily.",
-      "mnemonic": { "hook": "Marcos’s plane circles above NAIA forever, because a bouncer in a yellow shirt guards the runway holding a sign: RESIDUAL POWERS.",
-        "props": [ { "t": "plane", "x": 0.05, "z": 0.1, "y": 0.35, "s": 0.8, "ry": 0.6 }, { "t": "person", "x": -0.3, "z": -0.1, "c": "#f1c40f", "text": "RESIDUAL POWERS" }, { "t": "island", "x": 0.35, "z": -0.3, "s": 0.4 } ] }
-    },
-    "province-of-north-cotabato-v-grp-peace-panel-on--2008": {
-      "src": "claude",
-      "doctrine": "The President may not guarantee constitutional amendments or legal changes in a peace agreement; she may only propose them to Congress and the people. The MOA-AD’s “associative relationship” and its promise to amend the Constitution were unconstitutional, and the rights to information and consultation were violated.",
-      "facts": "The GRP Peace Panel and the MILF were set to sign the Memorandum of Agreement on Ancestral Domain (MOA-AD), creating a Bangsamoro Juridical Entity, without public consultation. LGUs sought to stop the signing.",
-      "issue": "Is the MOA-AD constitutional, and is the case moot after the government said it would not sign?",
-      "ruling": "Not moot; the MOA-AD was declared contrary to law and the Constitution (8–7).",
-      "mnemonic": { "hook": "A peace dove carries a scroll that promises “We’ll amend the Constitution for you!” and bursts into flames mid-flight.",
-        "props": [ { "t": "dove", "x": -0.15, "z": 0.05, "y": 0.25, "s": 1.2 }, { "t": "scroll", "x": 0.25, "z": -0.1, "s": 0.8, "text": "MOA-AD" }, { "t": "fire", "x": 0.25, "z": 0.2, "s": 0.8 } ] }
-    },
-    "denr-v-denr-region-12-employees-2003": {
-      "src": "claude",
-      "doctrine": "Doctrine of qualified political agency: department secretaries are the President’s alter egos, and their acts within their departments are presumptively the President’s unless the President disapproves or reprobates them. This covers ordering the transfer of a regional office.",
-      "facts": "The DENR Region XII Executive Director, acting on the DENR Secretary’s order, directed the transfer of the regional office from Cotabato City to Koronadal, South Cotabato. Employees sued to stop it.",
-      "issue": "Was the order transferring the DENR regional office valid?",
-      "ruling": "Yes: the transfer was the act of the President through his alter ego; the trial court’s injunction was reversed.",
-      "mnemonic": { "hook": "A moving truck hauls DENR desks from Cotabato to Koronadal, driven by a puppet with the President’s face. The puppet is the alter ego.",
-        "props": [ { "t": "truck", "x": 0.05, "z": 0.15, "text": "DENR XII" }, { "t": "puppet", "x": -0.3, "z": -0.2, "role": "president", "s": 0.75 } ] }
-    },
-    "banda-v-ermita-2010": {
-      "src": "claude",
-      "doctrine": "The President has continuing authority to reorganize the offices under the Office of the President (Admin. Code, Bk. III, §31), so she may let agencies source printing services from outside the National Printing Office. A good-faith reorganization is valid.",
-      "facts": "Executive Order No. 378 (2004) allowed government agencies to obtain printing services from the private sector, ending the National Printing Office’s exclusive jurisdiction. NPO employees challenged it.",
-      "issue": "Is E.O. 378 a valid exercise of the President’s power to reorganize?",
-      "ruling": "Yes: petition dismissed; E.O. 378 is valid.",
-      "mnemonic": { "hook": "The National Printing Office’s printer jams while the President rearranges the office furniture with one finger: reorganizing in good faith.",
-        "props": [ { "t": "printer", "x": -0.2, "z": 0.05, "text": "NPO" }, { "t": "desk", "x": 0.25, "z": 0, "s": 0.7, "ry": 0.4 }, { "t": "sign", "x": 0.25, "z": -0.32, "text": "EO 378" } ] }
-    },
-    "biraogo-v-philippine-truth-commission-of-2010-2010": {
-      "src": "claude",
-      "doctrine": "The President may create an ad hoc fact-finding body under his duty to faithfully execute the laws (§17), not his power to reorganize. But E.O. 1 violated equal protection by singling out only the previous (Arroyo) administration.",
-      "facts": "President Aquino III’s Executive Order No. 1 (2010) created the Philippine Truth Commission to investigate graft and corruption during the Arroyo administration.",
-      "issue": "May the President create the Truth Commission, and does E.O. 1 violate equal protection?",
-      "ruling": "E.O. 1 was declared unconstitutional for violating the equal protection clause.",
-      "mnemonic": { "hook": "A spotlight labeled TRUTH shines on only one chair, GMA’s, while every other administration hides in the dark.",
-        "props": [ { "t": "spotlight", "x": -0.3, "z": -0.25 }, { "t": "chair", "x": 0.1, "z": 0.15 }, { "t": "sign", "x": 0.35, "z": -0.3, "text": "ONLY GMA?" } ] }
-    },
-    "blaquera-v-alcala-1998": {
-      "src": "claude",
-      "doctrine": "Through the power of control and as head of the government’s fiscal policy, the President may limit the grant of productivity incentive benefits; they are not a vested right. Employees who received them in good faith need not refund.",
-      "facts": "President Ramos’s A.O. 29 (1993) capped productivity incentive benefits for 1992 at ₱1,000 and ordered refunds of excess amounts; A.O. 268 barred such benefits without prior approval.",
-      "issue": "Are A.O. 29 and A.O. 268 valid, and must the excess be refunded?",
-      "ruling": "Both orders upheld, but the employees need not refund what they received in good faith.",
-      "mnemonic": { "hook": "A bonus jar crammed with cash gets a lid shaped like a ₱1,000 bill, and the President screws it shut.",
-        "props": [ { "t": "bills", "x": -0.15, "z": 0.05, "n": 6 }, { "t": "lock", "x": -0.15, "z": 0.05, "y": 0.28, "s": 0.7 }, { "t": "sign", "x": 0.3, "z": -0.2, "text": "₱1,000 CAP" } ] }
-    },
-    "hutchison-ports-v-sbma-2000": {
-      "src": "claude",
-      "doctrine": "The SBMA is under the President’s control, so the Office of the President may review and set aside its bid award. A bidder whose award is under review has no clear legal right to it, and injunction will not issue.",
-      "facts": "The SBMA awarded the Subic Bay container terminal project to Hutchison after bidding. Losing bidders protested, and the Office of the President ordered a rebidding. Hutchison sought an injunction.",
-      "issue": "Is Hutchison entitled to an injunction against the rebidding?",
-      "ruling": "No: Hutchison had no clear right to the award; the petition was denied.",
-      "mnemonic": { "hook": "A Subic crane lowers a red shipping container stamped REBID, because the President pressed a remote control.",
-        "props": [ { "t": "crane", "x": -0.25, "z": -0.1, "s": 0.9 }, { "t": "container", "x": 0.1, "z": 0.15, "text": "REBID" } ] }
-    },
-    "nea-v-coa-2002": {
-      "src": "claude-low",
-      "doctrine": "Compensation increases granted by a government corporation’s board must conform to the issuances of the President and the DBM; under the President’s control of the executive branch, increases without the required approval are disallowed.",
-      "facts": "The NEA Board granted salary increases or benefits to NEA employees, and COA disallowed them. (Claude is not sure of the details; check the full text.)",
-      "issue": "Was COA’s disallowance of the NEA salary increases proper?",
-      "ruling": "Check the full text before relying on this card.",
-      "mnemonic": { "hook": "An NEA electric post sparks a salary raise; a COA stamp cuts the power line.",
-        "props": [ { "t": "sign", "x": -0.25, "z": 0, "text": "NEA RAISE" }, { "t": "fire", "x": -0.25, "z": 0, "y": 0.75, "s": 0.4 }, { "t": "stamp", "x": 0.2, "z": 0.1, "text": "COA" } ] }
-    },
-    "zabal-v-duterte-2019": {
-      "src": "claude",
-      "doctrine": "Closing Boracay for rehabilitation was a valid police-power measure, which the President may implement under environmental and other laws. The restriction on travel was only an indirect consequence, and there was no taking.",
-      "facts": "Proclamation No. 475 (2018) closed Boracay to tourists for six months for rehabilitation. A local worker and a vendor challenged it.",
-      "issue": "Does Proclamation No. 475 violate the right to travel and due process?",
-      "ruling": "No: petition dismissed; the proclamation was upheld.",
-      "mnemonic": { "hook": "Boracay sits under a giant CLOSED sign; a tourist bounces off it, still holding a mango shake.",
-        "props": [ { "t": "island", "x": 0, "z": 0.05, "s": 0.9 }, { "t": "sign", "x": -0.2, "z": -0.3, "text": "CLOSED 6 MONTHS" }, { "t": "person", "x": 0.4, "z": 0.25, "role": "tourist", "rz": 0.4, "s": 0.8 } ] }
-    },
-    "pimentel-v-aguirre-2000": {
-      "src": "claude",
-      "doctrine": "The President exercises only general supervision over LGUs, not control: he ensures they follow the law but cannot substitute his judgment. A 25% spending cut was valid as merely advisory; withholding 10% of the IRA violated its automatic release (Art. X, §6).",
-      "facts": "President Ramos’s A.O. 372 (1997), issued during the Asian financial crisis, directed LGUs to cut expenditures by 25% and withheld 10% of their internal revenue allotment (IRA).",
-      "issue": "Is A.O. 372 a valid exercise of the President’s supervision over LGUs?",
-      "ruling": "§1 (the spending cut, read as advisory) upheld; §4 (withholding 10% of the IRA) void.",
-      "mnemonic": { "hook": "A hand reaches for 10% of an LGU piggy bank labeled IRA; the Constitution slaps it away: “Supervise, don’t grab!”",
-        "props": [ { "t": "piggy", "x": -0.1, "z": 0.05, "text": "IRA" }, { "t": "coins", "x": 0.3, "z": 0.1, "n": 3 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "AUTOMATIC RELEASE" } ] }
-    },
-    "sarmiento-v-mison-1987": {
-      "src": "claude",
-      "doctrine": "Only the first group in §16 needs CA confirmation: heads of executive departments, ambassadors, other public ministers and consuls, AFP officers from colonel or naval captain up, and officers whose appointments the Constitution vests in the President. Bureau heads do not.",
-      "facts": "President Aquino appointed Salvador Mison as Commissioner of the Bureau of Customs without submitting the appointment to the Commission on Appointments.",
-      "issue": "Does the appointment of the Customs Commissioner need CA confirmation?",
-      "ruling": "No: Mison’s appointment was valid without confirmation.",
-      "mnemonic": { "hook": "Mison wheels a balikbayan box through Customs, past the CA turnstile. The guard waves him through: “Bureau heads, no ticket needed.”",
-        "props": [ { "t": "gate", "x": -0.15, "z": 0, "text": "CA" }, { "t": "chest", "x": 0.3, "z": 0.15, "s": 0.7, "c": "#c8a165" }, { "t": "person", "x": 0.3, "z": -0.15, "role": "civilian" } ] }
-    },
-    "calderon-v-carale-1992": {
-      "src": "claude",
-      "doctrine": "Congress cannot by law expand the list of appointments that need CA confirmation beyond the first sentence of §16. R.A. 6715’s requirement that NLRC commissioners be confirmed is unconstitutional.",
-      "facts": "R.A. 6715 required CA confirmation of the NLRC Chairman and Commissioners. President Aquino appointed them without submitting the appointments to the CA.",
-      "issue": "Are the NLRC appointments valid without CA confirmation?",
-      "ruling": "Yes: the appointments are valid, and the confirmation requirement in R.A. 6715 is void.",
-      "mnemonic": { "hook": "Congress tries to bolt a fifth padlock onto the CA gate, but the Constitution’s gate has only four keyholes.",
-        "props": [ { "t": "gate", "x": 0, "z": 0, "closed": true, "text": "CA: 4 ONLY" }, { "t": "lock", "x": 0.35, "z": 0.2, "s": 0.8 }, { "t": "sign", "x": -0.35, "z": 0.25, "text": "NLRC", "s": 0.7 } ] }
-    },
-    "manalo-v-sistoza-1999": {
-      "src": "claude",
-      "doctrine": "PNP officers need no CA confirmation: the PNP is civilian in character (Art. XVI, §6), not part of the AFP. A law requiring confirmation of senior PNP officers is unconstitutional.",
-      "facts": "R.A. 6975 required CA confirmation of senior PNP officers. The President promoted PNP officers without submitting the promotions to the CA.",
-      "issue": "Do promotions of senior PNP officers need CA confirmation?",
-      "ruling": "No: the promotions are valid, and the confirmation requirement is void.",
-      "mnemonic": { "hook": "A soldier and a police officer line up at the CA gate. Only the soldier needs a ticket; the cop is civilian and walks straight in.",
-        "props": [ { "t": "gate", "x": 0, "z": -0.1, "text": "CA" }, { "t": "person", "x": -0.1, "z": -0.1, "role": "soldier" }, { "t": "person", "x": 0.3, "z": 0.25, "role": "police" } ] }
-    },
-    "soriano-v-lista-2003": {
-      "src": "claude",
-      "doctrine": "The Philippine Coast Guard, transferred to the DOTC, is no longer part of the AFP (Philippine Navy), so promotions of its officers need no CA confirmation.",
-      "facts": "Officers of the Philippine Coast Guard were promoted without CA confirmation, and the promotions were challenged.",
-      "issue": "Do promotions in the Coast Guard need CA confirmation?",
-      "ruling": "No: the promotions are valid.",
-      "mnemonic": { "hook": "A Coast Guard boat flying a DOTC flag sails right past the CA gate; the Navy boats behind it still have to queue.",
-        "props": [ { "t": "boat", "x": 0.05, "z": 0.15 }, { "t": "flag", "x": 0.1, "z": 0.15, "y": 0.1, "kind": "x", "text": "DOTC", "s": 0.7 }, { "t": "gate", "x": -0.2, "z": -0.25, "s": 0.7, "text": "CA" } ] }
-    },
-    "pimentel-v-ermita-2005": {
-      "src": "claude",
-      "doctrine": "The President may issue acting appointments to department secretaries even while Congress is in session. Acting appointments are temporary and need no CA confirmation (Admin. Code, Bk. III, §17).",
-      "facts": "While Congress was in session, President Arroyo appointed acting secretaries to several departments; after Congress adjourned, she gave them ad interim appointments.",
-      "issue": "Are acting appointments of department secretaries while Congress is in session valid?",
-      "ruling": "Yes: petition dismissed.",
-      "mnemonic": { "hook": "Secretaries perform a play called ACTING on stage while Congress, in session, watches from the gallery and can’t even boo.",
-        "props": [ { "t": "person", "x": -0.15, "z": 0.1, "role": "lawyer", "text": "ACTING SEC." }, { "t": "person", "x": 0.2, "z": 0.1, "role": "lawyer", "text": "ACTING SEC." }, { "t": "sign", "x": 0.05, "z": -0.32, "text": "CONGRESS IN SESSION" } ] }
-    },
-    "general-v-urra-2011": {
-      "src": "claude-low",
-      "doctrine": "One who holds only an acting (temporary) appointment has no security of tenure and may be replaced at the appointing power’s will; quo warranto fails without a clear right to the office.",
-      "facts": "General held an acting appointment as NAPOLCOM Commissioner from President Arroyo. President Aquino III later appointed Urra and others to NAPOLCOM, and General sued by quo warranto. (Check the full text.)",
-      "issue": "Does General have a clear right to the NAPOLCOM post?",
-      "ruling": "No: petition dismissed.",
-      "mnemonic": { "hook": "General’s NAPOLCOM seat is a folding chair labeled ACTING. It folds up the moment the new President walks in.",
-        "props": [ { "t": "chair", "x": -0.1, "z": 0, "rz": 0.6 }, { "t": "person", "x": 0.3, "z": 0.1, "role": "police" }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "ACTING" } ] }
-    },
-    "de-castro-v-jbc-2010": {
-      "src": "claude",
-      "doctrine": "The §15 ban on appointments before elections does not apply to the Judiciary: Art. VIII, §4(1) requires filling a Supreme Court vacancy within 90 days. The outgoing President could appoint the next Chief Justice (In re Valenzuela reversed).",
-      "facts": "Chief Justice Puno was to retire on May 17, 2010, within the election ban. The JBC asked whether to submit its shortlist to President Arroyo.",
-      "issue": "May the incumbent President appoint the Chief Justice during the §15 ban?",
-      "ruling": "Yes: the JBC must submit its list to the President.",
-      "mnemonic": { "hook": "A Chief Justice throne is delivered at midnight past a crossed-out EXECUTIVE BAN sign, while a 90-day hourglass runs out on top of it.",
-        "props": [ { "t": "chair", "x": -0.1, "z": 0, "throne": true }, { "t": "hourglass", "x": 0.3, "z": 0.15, "s": 0.6 }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "BAN ≠ JUDICIARY" } ] }
-    },
-    "de-rama-v-court-of-appeals-2001": {
-      "src": "claude",
-      "doctrine": "The §15 midnight-appointment ban applies only to the President, not to local officials. A completed appointment confers security of tenure and may be recalled only for cause, after notice and hearing, under civil service law.",
-      "facts": "Newly elected Mayor De Rama of Pagbilao, Quezon (next door to Lucena), sought to recall 14 appointments made by his predecessor before his term ended, calling them “midnight appointments.”",
-      "issue": "May a mayor recall his predecessor’s appointments as midnight appointments?",
-      "ruling": "No: the recall was invalid, and the appointees keep their posts.",
-      "mnemonic": { "hook": "At midnight in Pagbilao’s town hall, the mayor tries to wind back the clock, but the clock’s sticker says “Midnight ban: President only.”",
-        "props": [ { "t": "house", "x": -0.25, "z": -0.15, "s": 0.7 }, { "t": "clock", "x": 0.2, "z": 0.1 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "PRESIDENT ONLY" } ] }
-    },
-    "velicaria-garafil-v-office-of-the-president-2015": {
-      "src": "claude",
-      "doctrine": "A valid appointment needs: authority to appoint; a signed appointment paper; its transmittal (release); and the appointee’s receipt and acceptance, all before the §15 ban. E.O. 2’s revocation of midnight appointments not released before the ban was valid.",
-      "facts": "Velicaria-Garafil’s appointment as State Solicitor was dated shortly before the election ban began on March 10, 2010, with no proof that it was released before the ban. President Aquino III’s E.O. 2 revoked such midnight appointments.",
-      "issue": "Is E.O. 2 valid as applied to appointments dated before but released after the ban began?",
-      "ruling": "Yes: the petitions were dismissed.",
-      "mnemonic": { "hook": "An appointment envelope dated before midnight gets stuck in the mail chute and pops out after the ban; the stamp says VOID.",
-        "props": [ { "t": "envelope", "x": -0.15, "z": 0.1, "text": "APPOINTMENT" }, { "t": "clock", "x": 0.3, "z": -0.1, "s": 0.8 }, { "t": "stamp", "x": -0.1, "z": -0.25, "text": "EO 2: VOID" } ] }
-    },
-    "matibag-v-benipayo-2002": {
-      "src": "claude",
-      "doctrine": "An ad interim appointment is permanent and effective at once; it ends only on CA disapproval or the next adjournment of Congress. Renewing a by-passed ad interim appointment is not a prohibited reappointment.",
-      "facts": "President Arroyo gave COMELEC Chairman Benipayo and two Commissioners ad interim appointments; the CA by-passed them, and she renewed the appointments. Matibag, reassigned by Benipayo, challenged his authority.",
-      "issue": "Are ad interim appointments, and their renewal after a by-pass, valid?",
-      "ruling": "Yes: the appointments were valid, and the petition was dismissed.",
-      "mnemonic": { "hook": "Benipayo signs his name with a PERMANENT marker the size of a baseball bat, while the CA bus bypasses him and loops right back.",
-        "props": [ { "t": "person", "x": -0.2, "z": 0, "role": "lawyer", "text": "AD INTERIM" }, { "t": "sign", "x": 0.25, "z": -0.25, "text": "PERMANENT" }, { "t": "arrow", "x": 0.2, "z": 0.2, "ry": 3.1, "s": 0.8 } ] }
-    },
-    "larin-v-executive-secretary-1997": {
-      "src": "claude-low",
-      "doctrine": "The power to remove follows the power to appoint, but presidential appointees in the career service have security of tenure: removal needs cause and due process. A reorganization must be in good faith; abolishing an office to oust its holder is void.",
-      "facts": "Larin, a BIR Assistant Commissioner, was dismissed by the Office of the President after an administrative investigation, and his office was abolished in a BIR reorganization. (Check the full text.)",
-      "issue": "Was Larin validly removed?",
-      "ruling": "Check the full text before relying on this card.",
-      "mnemonic": { "hook": "The BIR tries to erase Larin’s chair with a giant eraser labeled REORG, but the eraser leaves a smudge: bad faith.",
-        "props": [ { "t": "chair", "x": -0.15, "z": 0 }, { "t": "eraser", "x": 0.25, "z": 0.1, "text": "REORG" }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "BIR" } ] }
-    },
-    "funa-v-coa-chair-2012": {
-      "src": "digest",
-      "doctrine": "Promoting a Commissioner to Chairman is not a barred reappointment if the total service does not exceed 7 years and the chairmanship was vacated by death, resignation, disability or impeachment. No one may serve over 7 years in aggregate, and the President cannot split terms.",
-      "facts": "Villar, a COA Commissioner since 2004 (term to 2011), was appointed COA Chairman in 2008 after Chairman Carague’s term expired, to serve only until 2011.",
-      "issue": "Was Villar’s appointment as COA Chairman valid, and for how long?",
-      "ruling": "Partly granted (12–3): the appointment was void. A vacancy from an expired term needs a full 7-year appointee, which would exceed Villar’s aggregate limit. Matibag’s “fourth situation” abandoned.",
-      "mnemonic": { "hook": "Villar climbs a ladder from COMMISSIONER to CHAIRMAN, but the 7-year hourglass runs out halfway up.",
-        "props": [ { "t": "ladder", "x": -0.15, "z": 0, "h": 0.8 }, { "t": "hourglass", "x": 0.3, "z": 0.1, "s": 0.7 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "7 YRS MAX" } ] }
-    },
-    "funa-v-agra-2013": {
-      "src": "digest",
-      "doctrine": "§13 bars Cabinet members, deputies and assistants from holding other offices, even in an acting or temporary capacity. The only exceptions are those the Constitution provides and ex officio posts. The SOJ and SolGen are not ex officio to each other. A void designee is a de facto officer.",
-      "facts": "President Arroyo designated Alberto Agra as Acting Secretary of Justice while he was concurrently Acting Solicitor General.",
-      "issue": "Does the concurrent designation violate §13? Are Agra’s acts valid?",
-      "ruling": "Granted (15–0): the designation violated §13, but Agra’s acts remain valid because he was a de facto officer.",
-      "mnemonic": { "hook": "Agra juggles two “acting” hats, DOJ and OSG. Acting still counts as holding: one hat must go, but his past tricks stay valid (de facto).",
-        "props": [ { "t": "person", "x": 0, "z": 0, "role": "lawyer", "text": "AGRA" }, { "t": "hats", "x": -0.3, "z": 0.1, "y": 0.5, "s": 0.5, "colors": ["#c0392b"] }, { "t": "hats", "x": 0.3, "z": 0.1, "y": 0.5, "s": 0.5, "colors": ["#1f4fa3"] }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "DOJ + OSG = NO" } ] }
-    },
-    "funa-v-civil-service-commission-2014": {
-      "src": "digest",
-      "doctrine": "Constitutional Commission members fall under Art. IX-B, §7(2), not §13. An ex officio post is valid only if it flows from the primary functions of the office and carries no extra pay. The CSC Chair cannot sit on the GSIS, PhilHealth, ECC and HDMF boards, which exercise non-personnel powers and pay per diems.",
-      "facts": "Executive Order No. 864 (2010) made CSC Chairman Francisco Duque III an ex officio board member of the GSIS, PhilHealth, the ECC and the HDMF.",
-      "issue": "Does Duque’s ex officio designation violate Art. IX-A, §§1 and 2?",
-      "ruling": "Partly granted (13–0): E.O. 864 and the designation are void; E.O. 292’s Bk. V provision is valid; Duque’s acts are valid as a de facto officer.",
-      "mnemonic": { "hook": "Duque sits on four board chairs at once (GSIS, PhilHealth, ECC, Pag-IBIG), collecting per-diem coins from each, until the chairs collapse into one.",
-        "props": [ { "t": "chair", "x": -0.25, "z": -0.1, "s": 0.75 }, { "t": "chair", "x": 0.05, "z": -0.15, "s": 0.75, "ry": 0.3 }, { "t": "chair", "x": 0.3, "z": 0.05, "s": 0.75, "ry": -0.5 }, { "t": "coins", "x": -0.1, "z": 0.3, "n": 5 } ] }
-    },
-    "gaminde-v-coa-2000": {
-      "src": "digest",
-      "doctrine": "Under the rotational plan, the terms of the first appointees start on a common date, February 2, 1987, whatever their appointment dates; later appointees serve only the unexpired balance. Term (the right to hold) differs from tenure (actual holding). A good-faith holdover is a de facto officer entitled to pay.",
-      "facts": "Gaminde was appointed CSC Commissioner in 1993 “for a term expiring February 2, 1999.” She stayed on, claiming her term ran until February 2, 2000; COA disallowed her pay after February 2, 1999.",
-      "issue": "When did her term expire, and was the disallowance of her pay proper?",
-      "ruling": "Partly granted (11–2): her term expired on February 2, 1999, but she is entitled to pay for actual service as a de facto officer.",
-      "mnemonic": { "hook": "A carousel whose horses all started on Feb. 2, 1987. Gaminde rides one extra lap, and still gets paid for the ride (de facto).",
-        "props": [ { "t": "calendar", "x": -0.2, "z": 0, "text": "FEB 2 1987" }, { "t": "clock", "x": 0.25, "z": -0.1, "s": 0.8 }, { "t": "coins", "x": 0.2, "z": 0.3, "n": 4 } ] }
-    },
-    "ifurung-v-carpio-morales-2018": {
-      "src": "digest",
-      "doctrine": "Every successor Ombudsman or Deputy, whatever caused the vacancy, gets a full 7-year term counted from appointment. Art. XI, §10 equates them with Commission members only in rank and salary; the Ombudsman is not a constitutional commission, so there is no rotation and Gaminde does not apply.",
-      "facts": "Ifurung challenged R.A. 6770, §8(3), which gives a successor a full term, arguing that Ombudsman Carpio-Morales and her Deputies should serve only unexpired terms under a rotational plan.",
-      "issue": "Is §8(3) of R.A. 6770 unconstitutional?",
-      "ruling": "No: dismissed (14–0).",
-      "mnemonic": { "hook": "Each new Ombudsman unwraps a fresh, whole seven-candle cake; no leftover slices from the last one.",
-        "props": [ { "t": "cake", "x": 0, "z": 0.05, "n": 7 }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "FULL 7 YEARS" } ] }
-    },
-    "gonzales-iii-v-office-of-the-president-2012": {
-      "src": "claude",
-      "doctrine": "Giving the President disciplinary power over a Deputy Ombudsman (R.A. 6770, §8(2)) impairs the independence of the Office of the Ombudsman and is unconstitutional as to the Deputies. It stands as to the Special Prosecutor, for lack of the votes to strike it.",
-      "facts": "The Office of the President dismissed Deputy Ombudsman Emilio Gonzales III for gross neglect over the delayed case of Capt. Rolando Mendoza, the policeman behind the 2010 Luneta hostage crisis.",
-      "issue": "May the President remove a Deputy Ombudsman?",
-      "ruling": "2012: the dismissal was reversed. 2014 (on reconsideration): §8(2) is unconstitutional as to Deputy Ombudsmen; Gonzales was reinstated with backwages.",
-      "mnemonic": { "hook": "The President’s long arm reaches into the Ombudsman’s glass booth to fire the Deputy, but the glass is a shield labeled INDEPENDENCE.",
-        "props": [ { "t": "person", "x": 0, "z": 0, "role": "lawyer", "text": "DEPUTY OMB" }, { "t": "bubble", "x": 0, "z": 0, "r": 0.42 }, { "t": "shield", "x": 0.4, "z": 0.25, "s": 0.7, "text": "INDEPENDENT" } ] }
-    },
-    "barrioquinto-v-fernandez-1949": {
-      "src": "digest",
-      "doctrine": "Amnesty (President with Congress’s concurrence; a public act the courts notice; looks backward and abolishes the offense) differs from pardon (President alone; a private act to be pleaded and proved; after conviction; looks forward). An accused need not admit the crime to claim amnesty, and once shown, it cannot be waived.",
-      "facts": "Charged with murder, Jimenez and Barrioquinto invoked the guerrilla Amnesty Proclamation No. 8 (1946). The Amnesty Commission returned their cases to court because they had not admitted the killing.",
-      "issue": "Must an accused first admit the crime to claim amnesty?",
-      "ruling": "No: granted (6–2); the Commission must hear and decide their claims. (Later superseded by Vera.)",
-      "mnemonic": { "hook": "A guerrilla gets a giant eraser that wipes the crime off the record, no “sorry” required.",
-        "props": [ { "t": "person", "x": -0.25, "z": 0, "role": "soldier" }, { "t": "eraser", "x": 0.15, "z": 0.1, "s": 1.3, "text": "AMNESTY" }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "NO ADMISSION (1949)" } ] }
-    },
-    "vera-v-people-1963": {
-      "src": "digest",
-      "doctrine": "Amnesty presupposes a crime: an accused who denies committing it cannot invoke amnesty (Barrioquinto superseded by Llanita and Guillermo). Invoking amnesty is a plea of confession and avoidance, and the accused must prove the proclamation’s conditions.",
-      "facts": "Vera and others, charged with kidnapping with murder of a guerrilla lieutenant, invoked Proclamation No. 8 while denying the killing. The Amnesty Commission refused to take cognizance.",
-      "issue": "Must an accused admit the crime to avail of Proclamation No. 8?",
-      "ruling": "Yes: CA affirmed (10–0). Also, a killing from guerrilla rivalry is not covered.",
-      "mnemonic": { "hook": "Vera kneels at the confessional but insists, “I didn’t do it!” The priest slams the little window shut: no confession, no amnesty.",
-        "props": [ { "t": "confessional", "x": -0.1, "z": -0.1 }, { "t": "person", "x": 0.3, "z": 0.2, "role": "civilian" }, { "t": "sign", "x": 0.35, "z": -0.3, "text": "ADMIT FIRST (1963)" } ] }
-    },
-    "cristobal-v-labrador-1941": {
-      "src": "digest",
-      "doctrine": "The pardoning power is limited only by the Constitution (after conviction; not in impeachment) and cannot be restricted by statute. An absolute pardon blots out the crime and removes all disabilities from the conviction, including disqualification to vote.",
-      "facts": "Santos, convicted of estafa in 1930, served his sentence and later received a pardon restoring his full civil and political rights. A statute disqualifying such convicts was invoked to exclude him from the voters’ list.",
-      "issue": "Did the pardon restore Santos’s right to vote despite the statute?",
-      "ruling": "Yes: the CFI’s denial of the exclusion was upheld; Santos stays on the voters’ list.",
-      "mnemonic": { "hook": "Santos’s ballot gets a pardon heart stamped on it and slides right into the ballot box.",
-        "props": [ { "t": "ballot", "x": -0.1, "z": 0, "text": "VOTE" }, { "t": "heart", "x": 0.3, "z": 0.1, "s": 0.8 }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "NO STATUTE LIMITS" } ] }
-    },
-    "monsanto-v-factoran-1989": {
-      "src": "digest",
-      "doctrine": "An absolute pardon restores eligibility to public office, not the office itself; the pardonee must be reappointed. Pardon implies guilt: “forgiveness, not forgetfulness.” It looks forward, so there is no backpay, and it does not extinguish civil liability.",
-      "facts": "Monsanto, Calbayog’s assistant city treasurer, was convicted of estafa through falsification. She accepted an absolute pardon from President Marcos and asked to be reinstated without a new appointment.",
-      "issue": "Is a pardoned officer automatically reinstated, with backpay and free of civil indemnity?",
-      "ruling": "No on all counts: affirmed (15–0).",
-      "mnemonic": { "hook": "Monsanto returns to her treasury desk, but the chair is chained, with a sticky note: “Forgiven, not forgotten. Re-apply.”",
-        "props": [ { "t": "chair", "x": -0.1, "z": 0 }, { "t": "chain", "x": -0.05, "z": 0.18, "y": 0.2, "n": 5 }, { "t": "sign", "x": 0.3, "z": -0.25, "text": "FORGIVEN ≠ FORGOTTEN" } ] }
-    },
-    "torres-v-gonzales-1987": {
-      "src": "digest",
-      "doctrine": "For breach of a conditional pardon, the President may recommit the convict under §64(i) of the Revised Administrative Code without any judicial finding or conviction for the new crime. Choosing §64(i) or Art. 159 RPC is an executive prerogative. Due process is not always judicial.",
-      "facts": "Torres, granted a conditional pardon in 1979 on condition that he not break the law again, was later charged with new crimes. The President cancelled the pardon and ordered his rearrest and recommitment.",
-      "issue": "Is a final conviction for a new crime needed before recommitment?",
-      "ruling": "No: dismissed (10–2).",
-      "mnemonic": { "hook": "Torres walks out of jail tied to a rubber band. The moment he’s charged, it snaps him back behind bars, no court needed.",
-        "props": [ { "t": "bars", "x": -0.1, "z": -0.15 }, { "t": "person", "x": 0.3, "z": 0.2, "role": "prisoner" }, { "t": "sign", "x": -0.35, "z": 0.25, "s": 0.8, "text": "COND. PARDON" } ] }
-    },
-    "risos-vidal-v-comelec-2015": {
-      "src": "digest",
-      "doctrine": "Pardon cannot be limited by legislative action; the only constitutional limits are impeachment, no final conviction, and election offenses without COMELEC’s favorable recommendation. “Restored to his civil and political rights” remits perpetual absolute disqualification. A whereas clause cannot make a pardon conditional.",
-      "facts": "Estrada, convicted of plunder in 2007 and pardoned by Arroyo, ran for Mayor of Manila in 2013. Risos-Vidal sought his disqualification, citing the pardon’s whereas clause that he would no longer seek elective office.",
-      "issue": "Did the pardon restore Estrada’s right to run for public office?",
-      "ruling": "Yes: dismissed (11–3); Lim, the second placer, could not be proclaimed.",
-      "mnemonic": { "hook": "Erap tears the WHEREAS preamble off his pardon scroll and uses it as a banner for his Manila mayoral campaign.",
-        "props": [ { "t": "scroll", "x": -0.2, "z": 0, "text": "PARDON" }, { "t": "person", "x": 0.25, "z": 0.15, "role": "president" }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "WHEREAS ≠ CONDITION" } ] }
-    },
-    "trillanes-iv-v-medialdea-2024": {
-      "src": "digest",
-      "doctrine": "Revoking an amnesty needs Congress’s concurrence, just like granting it. An amnesty may be revoked for unmet conditions only as the Constitution and the grant’s procedure allow; the President’s control cannot undo a final DND decision. Dismissal on amnesty bars a new case (double jeopardy), and stripping it is ex post facto.",
-      "facts": "In 2018, President Duterte’s Proclamation No. 572 declared void Trillanes’s 2011 amnesty (under Proclamation No. 75) for the Oakwood mutiny and the Manila Peninsula incident, claiming he never applied or admitted guilt.",
-      "issue": "Is Proclamation No. 572 valid?",
-      "ruling": "No: granted (15–0); Proclamation No. 572 is void.",
-      "mnemonic": { "hook": "Duterte tries to reel back an amnesty eraser with a fishing line, but it’s chained to Congress’s anchor. The line snaps.",
-        "props": [ { "t": "eraser", "x": -0.2, "z": 0.05, "s": 1.2, "text": "AMNESTY 2011" }, { "t": "chain", "x": 0.2, "z": 0.1, "n": 5, "broken": true }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "PROC 572 VOID" } ] }
-    },
-    "ibp-v-zamora-2000": {
-      "src": "digest",
-      "doctrine": "Calling out the armed forces is for the President to decide “whenever it becomes necessary.” Review is limited to grave abuse, and the petitioner must show the decision was totally bereft of factual basis. Marines aiding the PNP don’t violate civilian supremacy while the PNP stays in control.",
-      "facts": "President Estrada ordered joint Marines–PNP visibility patrols in Metro Manila to curb crime (LOI 02/2000, Task Force Tulungan). The IBP challenged the deployment.",
-      "issue": "Is the deployment subject to review, and does it violate civilian supremacy?",
-      "ruling": "Dismissed: no grave abuse and no violation; the IBP lacked standing, but the rule was relaxed.",
-      "mnemonic": { "hook": "A Marine and a cop patrol a Metro Manila mall arm in arm, with the cop holding the leash. The IBP lawyer trips trying to sue them.",
-        "props": [ { "t": "person", "x": -0.15, "z": 0, "role": "soldier" }, { "t": "person", "x": 0.15, "z": 0, "role": "police" }, { "t": "sign", "x": 0, "z": -0.32, "text": "TASK FORCE TULUNGAN" } ] }
-    },
-    "ampatuan-v-puno-2011": {
-      "src": "digest",
-      "doctrine": "Calling out the AFP and PNP to suppress lawless violence is a power vested directly in the President (Art. VII, §18), not an emergency power under Art. VI, §23(2), so it needs no law. Courts defer unless there is grave abuse. ARMM autonomy is not violated absent an actual takeover.",
-      "facts": "After the Maguindanao massacre (November 23, 2009), President Arroyo placed Maguindanao, Sultan Kudarat and Cotabato City under a state of emergency (Proc. 1946) and delegated ARMM supervision to the DILG.",
-      "issue": "Did the proclamation and orders violate ARMM autonomy, or invalidly exercise emergency powers?",
-      "ruling": "No: dismissed.",
-      "mnemonic": { "hook": "The President calls out the troops through a megaphone, with no script from Congress. The ARMM office door stays open: no takeover.",
-        "props": [ { "t": "megaphone", "x": -0.25, "z": 0.1 }, { "t": "person", "x": 0.15, "z": 0.1, "role": "soldier" }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "NO LAW NEEDED" } ] }
-    },
-    "sanlakas-v-executive-secretary-2004": {
-      "src": "digest",
-      "doctrine": "The President may declare a “state of rebellion,” but it is an utter superfluity with no legal effect: it cannot diminish rights or justify warrantless arrests. Calling out needs only necessity, not actual rebellion. A moot case may be decided if capable of repetition yet evading review.",
-      "facts": "During the Oakwood mutiny (July 27, 2003), President Arroyo issued Proclamation No. 427 and General Order No. 4 declaring a state of rebellion and calling out the AFP and PNP.",
-      "issue": "May the President declare a state of rebellion, and what is its effect?",
-      "ruling": "Dismissed (11–2): the declaration is valid but legally superfluous.",
-      "mnemonic": { "hook": "Arroyo shouts “STATE OF REBELLION!” through a paper megaphone at the Oakwood lobby. It’s purely decorative, like a bellboy’s bow tie.",
-        "props": [ { "t": "megaphone", "x": -0.2, "z": 0.1, "c": "#f7f2e2" }, { "t": "house", "x": 0.2, "z": -0.15, "s": 0.7 }, { "t": "sign", "x": 0.3, "z": 0.25, "s": 0.8, "text": "SUPERFLUOUS" } ] }
-    },
-    "fortun-v-macapagal-arroyo-2012": {
-      "src": "digest",
-      "doctrine": "On martial law, the President and Congress act in tandem: the President initiates, but only Congress can maintain it. Validity is first a political question for Congress; the Court steps in only if Congress defaults. Lifting it before Congress acts moots the case. (Lagman v. Medialdea later made the Court’s review independent of Congress.)",
-      "facts": "After the Maguindanao massacre, President Arroyo placed Maguindanao under martial law and suspended the writ (Proc. 1959, December 2009), then lifted it after 8 days, before Congress could act.",
-      "issue": "Did the lifting moot the petitions?",
-      "ruling": "Yes: dismissed as moot (8–6).",
-      "mnemonic": { "hook": "An 8-day birthday cake with martial-law candles is blown out before Congress arrives at the party. The SC shrugs: nothing left to review.",
-        "props": [ { "t": "cake", "x": -0.1, "z": 0.05, "n": 8 }, { "t": "calendar", "x": 0.3, "z": -0.15, "text": "8 DAYS" }, { "t": "sign", "x": -0.3, "z": -0.3, "s": 0.8, "text": "MOOT" } ] }
-    },
-    "lagman-v-medialdea-2017": {
-      "src": "digest",
-      "doctrine": "The §18(3) review is sui generis: the test is sufficiency, not accuracy, of the factual basis, independent of Congress. Requisites: actual rebellion or invasion and public safety; probable cause suffices, judged on facts known to the President then. Territorial scope is the President’s call. Martial law has a 60-day “time fuse.”",
-      "facts": "After the Maute–Abu Sayyaf siege of Marawi on May 23, 2017, President Duterte issued Proclamation No. 216, placing the whole of Mindanao under martial law and suspending the writ.",
-      "issue": "Was there sufficient factual basis for Proclamation No. 216, and was whole-Mindanao coverage valid?",
-      "ruling": "Dismissed (11–4): sufficient basis; whole-Mindanao scope upheld. MRs denied (December 5, 2017); the proclamation’s expiry mooted them.",
-      "mnemonic": { "hook": "The SC holds a giant magnifying glass over Mindanao, checking for SUFFICIENT smoke, not ACCURATE smoke, while a 60-day time-fuse bomb ticks.",
-        "props": [ { "t": "magnifier", "x": -0.2, "z": 0, "s": 1.2 }, { "t": "bomb", "x": 0.25, "z": 0.15 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "SUFFICIENT ≠ ACCURATE" } ] }
-    },
-    "padilla-v-congress-2017": {
-      "src": "digest",
-      "doctrine": "Congress need not convene in joint session to review a martial law proclamation; “voting jointly” applies only to revocation. How each House concurs is left to its own rules. Mandamus needs a clear ministerial duty.",
-      "facts": "After Proclamation No. 216, the Senate and the House each passed resolutions supporting it without convening jointly. Petitioners sought to compel a joint session.",
-      "issue": "Must Congress convene jointly on every martial law proclamation?",
-      "ruling": "No: dismissed (13–2).",
-      "mnemonic": { "hook": "The Senate and House chairs sit back to back, refusing to hold hands; only a REVOKE button would glue them together.",
-        "props": [ { "t": "chair", "x": -0.2, "z": 0, "ry": 1.57 }, { "t": "chair", "x": 0.2, "z": 0, "ry": -1.57 }, { "t": "sign", "x": 0, "z": -0.32, "text": "JOINT ONLY TO REVOKE" } ] }
-    },
-    "lagman-v-pimentel-iii-2018": {
-      "src": "digest",
-      "doctrine": "Congress may extend martial law more than once and for the period it fixes. The only limits: the President’s initiative, persisting rebellion and public safety, and the Court’s review of sufficiency. Rebellion is a continuing crime; liberating Marawi did not end it.",
-      "facts": "Congress, through RBH No. 4, extended Proclamation No. 216 a second time, for the whole of 2018.",
-      "issue": "Is the second, year-long extension valid?",
-      "ruling": "Dismissed (10–5): the extension is valid.",
-      "mnemonic": { "hook": "Congress staples a whole new calendar, 2018, onto Mindanao’s martial law. The SC nods: as long as the rebellion keeps going.",
-        "props": [ { "t": "calendar", "x": -0.1, "z": 0, "text": "2018" }, { "t": "cake", "x": 0.3, "z": 0.15, "n": 2, "s": 0.7 }, { "t": "sign", "x": 0.3, "z": -0.3, "text": "EXTEND AGAIN" } ] }
-    },
-    "lagman-v-medialdea-2019": {
-      "src": "claude",
-      "doctrine": "Applying Lagman v. Pimentel III, the third extension of martial law in Mindanao (through December 31, 2019) had sufficient factual basis: the rebellion persisted and public safety required the extension.",
-      "facts": "On the President’s request, Congress in joint session (December 2018) extended Proclamation No. 216 for a third time, through the end of 2019.",
-      "issue": "Is there sufficient factual basis for the third extension?",
-      "ruling": "Yes: the petitions were dismissed and the extension upheld.",
-      "mnemonic": { "hook": "Third candle, third calendar: Congress flips martial law to 2019, and the SC nods once more.",
-        "props": [ { "t": "cake", "x": -0.15, "z": 0.05, "n": 3 }, { "t": "calendar", "x": 0.25, "z": -0.1, "text": "2019" } ] }
-    },
-    "olaguer-v-military-commission-no-34-1987": {
-      "src": "digest",
-      "doctrine": "Military tribunals cannot try civilians, even under martial law, while civil courts are open and functioning; such judgments are void (Aquino Jr. v. Military Commission No. 2 abandoned). Denial of a constitutional right ousts the tribunal of jurisdiction. Stare decisis yields: the Court “should be right.”",
-      "facts": "Olaguer and other civilians were arrested in 1979, charged with subversion, and tried and sentenced to death by Military Commission No. 34.",
-      "issue": "Can a military commission try civilians while civil courts are functioning?",
-      "ruling": "No: granted (13–0); the proceedings and death sentence are void.",
-      "mnemonic": { "hook": "A soldier bangs a gavel at civilians, but the courthouse next door is lit and open, so the gavel cracks in half.",
-        "props": [ { "t": "person", "x": -0.25, "z": 0, "role": "soldier" }, { "t": "gavel", "x": 0.05, "z": 0.15 }, { "t": "house", "x": 0.3, "z": -0.2, "s": 0.6 }, { "t": "sign", "x": 0.3, "z": -0.2, "y": 0.3, "s": 0.6, "text": "COURTS OPEN" } ] }
-    },
-    "in-re-de-villa-2004": {
-      "src": "digest",
-      "doctrine": "Habeas corpus after final conviction lies only if (a) a constitutional right was denied, (b) the court lacked jurisdiction to impose the sentence, or (c) the penalty was excessive. It is not a writ of error. New trial is available only before finality; DNA evidence obtainable with diligence is not newly discovered.",
-      "facts": "Reynaldo de Villa, convicted with finality of rape, sought habeas corpus and a new trial based on DNA tests showing he was not the father of the victim’s child.",
-      "issue": "Can habeas corpus or a new trial free a convict under a final judgment?",
-      "ruling": "No: dismissed (14–0).",
-      "mnemonic": { "hook": "A DNA-shaped key tries to pick the jail lock, but the lock has only three keyholes: rights denied, no jurisdiction, excessive penalty.",
-        "props": [ { "t": "bars", "x": -0.05, "z": -0.15 }, { "t": "key", "x": 0.15, "z": 0.2 }, { "t": "sign", "x": -0.35, "z": 0.25, "s": 0.8, "text": "HC ≠ APPEAL" } ] }
-    },
-    "david-v-arroyo-2006": {
-      "src": "claude",
-      "doctrine": "PP 1017 is valid only as a calling-out of the AFP. The President cannot issue decrees, and taking over private businesses in an emergency (Art. XII, §17) needs a law from Congress (Art. VI, §23(2)). The warrantless arrests and the Daily Tribune raid were illegal.",
-      "facts": "In February 2006, citing a plot to oust her, President Arroyo issued PP 1017, declaring a state of national emergency, and G.O. 5. Police arrested Prof. Randolf David at a rally and raided the Daily Tribune.",
-      "issue": "Are PP 1017 and G.O. 5 constitutional, and were the arrests and raid valid?",
-      "ruling": "PP 1017 is partly unconstitutional (decree-making and takeover without a law); G.O. 5 is valid except the undefined “acts of terrorism”; the arrests and raid were illegal.",
-      "mnemonic": { "hook": "Police raid the Daily Tribune; a newspaper flies out of the press reading “NO TAKEOVER WITHOUT CONGRESS.”",
-        "props": [ { "t": "printer", "x": -0.2, "z": 0, "text": "TRIBUNE" }, { "t": "newspaper", "x": 0.25, "z": 0.15, "text": "NO TAKEOVER W/O LAW" }, { "t": "person", "x": 0.25, "z": -0.2, "role": "police" } ] }
-    },
-    "constantino-v-cuisia-2005": {
-      "src": "claude",
-      "doctrine": "The power to contract or guarantee foreign loans (§20) may be exercised by the Secretary of Finance as the President’s alter ego; it is not one of the powers the President must exercise personally. Debt buybacks and bond conversions fall within it.",
-      "facts": "Under the 1992 Philippine Comprehensive Financing Program, the Finance Secretary negotiated buyback and bond-conversion deals with foreign creditor banks. Petitioners argued only the President could do so.",
-      "issue": "May the Finance Secretary exercise the President’s power to contract foreign loans?",
-      "ruling": "Yes: petition dismissed; the financing program was upheld.",
-      "mnemonic": { "hook": "Finance Secretary Cuisia, wearing a President mask, buys back IOUs with a shopping cart full of bonds.",
-        "props": [ { "t": "puppet", "x": -0.2, "z": 0, "role": "president", "s": 0.75 }, { "t": "bills", "x": 0.25, "z": 0.1, "n": 5 }, { "t": "sign", "x": 0.25, "z": -0.3, "text": "ALTER EGO" } ] }
-    },
-    "colmenares-v-duterte-2022": {
-      "src": "claude-low",
-      "doctrine": "The loan agreements with China for the Chico River and Kaliwa Dam projects were not shown to be unconstitutional: the waiver of sovereign immunity reached only patrimonial property, and the confidentiality and arbitration clauses did not violate the Constitution. (Check the full text.)",
-      "facts": "Colmenares and others challenged loan agreements with the Export-Import Bank of China for the Chico River Pump Irrigation and the New Centennial Water Source–Kaliwa Dam projects.",
-      "issue": "Are the China loan agreements unconstitutional?",
-      "ruling": "Petitions dismissed (check the full text).",
-      "mnemonic": { "hook": "A dam flying a Chinese flag holds back the Kaliwa River; only “patrimonial” coins leak through the waiver.",
-        "props": [ { "t": "dam", "x": -0.05, "z": 0 }, { "t": "flag", "x": 0.3, "z": -0.2, "kind": "cn", "s": 0.8 }, { "t": "coins", "x": -0.3, "z": 0.25, "n": 3 } ] }
-    },
-    "nicolas-v-romulo-2009": {
-      "src": "claude",
-      "doctrine": "The VFA is valid as an executive agreement implementing the Mutual Defense Treaty (Bayan v. Zamora). But the Romulo–Kenney Agreements keeping a convicted U.S. serviceman at the U.S. Embassy violated the VFA, which calls for detention in Philippine facilities agreed upon by both sides.",
-      "facts": "U.S. Lance Corporal Daniel Smith, convicted of rape in the Subic case, was held at the U.S. Embassy instead of a Philippine jail under the Romulo–Kenney Agreements.",
-      "issue": "Is the VFA valid, and are the Romulo–Kenney Agreements consistent with it?",
-      "ruling": "VFA upheld; the Romulo–Kenney Agreements were declared not in accordance with the VFA, and the DFA was ordered to negotiate Smith’s detention in Philippine facilities.",
-      "mnemonic": { "hook": "Smith naps on a bunk bed draped in the U.S. flag inside the embassy, while a Philippine jail cell next door waits with an empty cot.",
-        "props": [ { "t": "bed", "x": -0.15, "z": 0.1, "c": "#3c3b6e" }, { "t": "flag", "x": -0.4, "z": -0.2, "kind": "us", "s": 0.8 }, { "t": "bars", "x": 0.3, "z": -0.2, "s": 0.6 } ] }
-    },
-    "go-tek-v-deportation-board-1977": {
-      "src": "claude",
-      "doctrine": "The President’s power to deport undesirable aliens is an act of state and an attribute of sovereignty; it is not limited to the grounds in the Immigration Act. The Deportation Board may investigate even without a prior criminal conviction.",
-      "facts": "Go Tek, a Chinese national, was found with fake World War II guerrilla dollar certificates. Deportation proceedings were filed though he had not been convicted.",
-      "issue": "May the Deportation Board proceed without a prior conviction?",
-      "ruling": "Yes: the Board has jurisdiction, and the lower court’s writ of prohibition was set aside.",
-      "mnemonic": { "hook": "Go Tek’s suitcase of fake guerrilla dollars is booted out the gate by a giant sovereign boot. No conviction required.",
-        "props": [ { "t": "chest", "x": -0.15, "z": 0.1, "s": 0.8, "c": "#6b4f2a" }, { "t": "dollar", "x": -0.15, "z": 0.1, "y": 0.15, "text": "$ FAKE" }, { "t": "gate", "x": 0.25, "z": -0.15, "s": 0.8, "text": "EXIT" } ] }
-    },
-    "beltran-v-macasiar-1988": {
-      "src": "claude",
-      "doctrine": "Presidential immunity is personal to the President: she may waive it and may file a criminal complaint, such as libel, without thereby subjecting herself to suit.",
-      "facts": "President Corazon Aquino filed a libel complaint against columnist Luis Beltran and publisher Maximo Soliven over a column claiming she hid under her bed during a coup attempt.",
-      "issue": "May the President, who is immune from suit, file a criminal complaint?",
-      "ruling": "Yes: the petitions were dismissed, and the libel cases may proceed.",
-      "mnemonic": { "hook": "Cory, in yellow, crawls out from under a bed waving a libel newspaper: “My immunity, my choice to sue.”",
-        "props": [ { "t": "bed", "x": -0.1, "z": 0 }, { "t": "person", "x": 0.3, "z": 0.2, "c": "#f1c40f", "role": "civilian" }, { "t": "newspaper", "x": 0.25, "z": -0.25, "text": "UNDER THE BED?" } ] }
-    },
-    "gloria-v-court-of-appeals-2000": {
-      "src": "claude",
-      "doctrine": "Presidential immunity attaches to the person of the President alone; it cannot be invoked by subordinates, such as a department secretary, sued for acts done on presidential orders.",
-      "facts": "DECS Secretary Ricardo Gloria reassigned Dr. Bienvenido Icasiano, a school superintendent, to another post; Icasiano sued to stop the reassignment.",
-      "issue": "May the Secretary invoke presidential immunity?",
-      "ruling": "No: the petition was denied. (Check the full text on the security-of-tenure holding.)",
-      "mnemonic": { "hook": "The DECS Secretary hides inside the President’s bubble, but it pops: the bubble fits only one person.",
-        "props": [ { "t": "bubble", "x": -0.15, "z": 0, "r": 0.35 }, { "t": "person", "x": -0.15, "z": 0, "role": "president" }, { "t": "person", "x": 0.35, "z": 0.2, "role": "lawyer", "text": "DECS SEC." } ] }
-    },
-    "de-lima-v-duterte-2019": {
-      "src": "claude",
-      "doctrine": "The incumbent President is immune from suit during tenure, whatever the nature of the suit (here, a petition for a writ of habeas data), and the immunity need not be invoked by the President. (Leonen, J., dissenting: immunity should not bar writs that protect rights.)",
-      "facts": "Senator Leila de Lima filed a petition for a writ of habeas data against President Duterte over his public attacks on her private life.",
-      "issue": "Can a sitting President be the respondent in a habeas data petition?",
-      "ruling": "No: dismissed (2019); MR denied (2020).",
-      "mnemonic": { "hook": "De Lima throws USB sticks of “data” at Duterte inside an impenetrable glass bubble; they bounce off.",
-        "props": [ { "t": "bubble", "x": 0.1, "z": 0, "r": 0.38 }, { "t": "person", "x": 0.1, "z": 0, "role": "president" }, { "t": "sign", "x": -0.35, "z": 0.25, "s": 0.8, "text": "IMMUNE WHILE SITTING" } ] }
-    },
-    "marcos-v-robredo-2021": {
-      "src": "claude",
-      "doctrine": "Under PET Rule 65, an election protest is dismissed if the protestant fails to show substantial recovery in the three pilot provinces he chose. The recount in Camarines Sur, Iloilo and Negros Oriental widened Robredo’s lead.",
-      "facts": "Ferdinand Marcos Jr. protested the 2016 vice-presidential election won by Leni Robredo, naming three pilot provinces for revision and seeking annulment of results in three Mindanao provinces.",
-      "issue": "Should the protest proceed?",
-      "ruling": "No: protest dismissed unanimously (February 16, 2021).",
-      "mnemonic": { "hook": "Three paper planes labeled CAM SUR, ILOILO and NEGROS OR. nosedive into a ballot box, and Robredo’s lead grows.",
-        "props": [ { "t": "ballot", "x": 0, "z": 0, "text": "PET" }, { "t": "plane", "x": -0.3, "z": 0.2, "y": 0.4, "s": 0.45, "rz": -0.5 }, { "t": "plane", "x": 0.3, "z": 0.25, "y": 0.45, "s": 0.45, "ry": 3.1, "rz": -0.5 }, { "t": "plane", "x": 0, "z": -0.35, "y": 0.5, "s": 0.45, "ry": 1.5, "rz": -0.5 } ] }
-    }
+  "leong.f2.r1": {
+   "provision": "Art. VII, §6: The President has an official residence. Salaries of the President and VP are fixed by law and may not be decreased during their tenure; an increase takes effect only after the term during which it was approved. They may not receive any other emolument from the Government or any other source during their tenure."
+  },
+  "leong.f3.r1": {
+   "provision": "Art. VII, §8: On the President’s death, permanent disability, removal or resignation, the VP becomes President for the unexpired term (then the Senate President, then the Speaker, as Acting President). §11: inability by the President’s own written declaration or a Cabinet majority’s; Congress decides disputes by 2/3 of both Houses voting separately. §12: if the President is seriously ill, the public shall be informed."
+  },
+  "leong.f3.r2": {
+   "provision": "Art. XI, §2: The President may be removed on impeachment for, and conviction of, culpable violation of the Constitution, treason, bribery, graft and corruption, other high crimes, or betrayal of public trust. §3: the House has the exclusive power to initiate (1/3 of all Members to impeach); the Senate tries, and conviction needs 2/3 of all Senators. When the President is on trial, the Chief Justice presides but does not vote."
+  },
+  "leong.f4.r1": {
+   "provision": "Art. VII, §13: The President, VP, Cabinet members and their deputies or assistants shall not, unless otherwise provided in this Constitution, hold any other office or employment during their tenure; practice any other profession; participate in any business; or be financially interested in any government contract, franchise or privilege. Spouses and relatives within the 4th civil degree may not be appointed to the posts listed in §13 during the President’s tenure."
+  },
+  "seca.f1.r1": {
+   "provision": "Art. VII, §1: “The executive power shall be vested in the President of the Philippines.” §17: “He shall ensure that the laws be faithfully executed.”"
+  },
+  "seca.f2.r1": {
+   "provision": "Art. VII, §17: “The President shall have control of all the executive departments, bureaus, and offices. He shall ensure that the laws be faithfully executed.” Control = power to alter, modify or set aside a subordinate’s act and substitute one’s own judgment."
+  },
+  "seca.f3.r1": {
+   "provision": "Art. X, §4: “The President of the Philippines shall exercise general supervision over local governments.” Supervision = seeing that subordinates perform their duties according to law; it does not include substituting one’s judgment (that is control). Art. X, §6: LGUs’ just share in national taxes shall be automatically released to them."
+  },
+  "secb.f1.r1": {
+   "provision": "Art. VII, §16: With the consent of the Commission on Appointments, the President appoints (1) heads of executive departments, (2) ambassadors, other public ministers and consuls, (3) AFP officers from colonel or naval captain up, and (4) other officers whose appointments are vested in him by the Constitution. He also appoints, without CA consent, all others whose appointments are not otherwise provided by law and those he is authorized by law to appoint. Congress may vest the appointment of lower-ranked officers in the President alone, the courts, or heads of departments, agencies, commissions or boards."
+  },
+  "secb.f2.r1": {
+   "provision": "Art. VII, §15: Two months before the next presidential election and until the end of his term, the President shall not make appointments, except temporary appointments to executive positions when continued vacancies will prejudice public service or endanger public safety. §16(2): Appointments during the recess of Congress (ad interim) are effective only until disapproval by the CA or until the next adjournment of Congress. §14: Appointments by an Acting President remain effective unless revoked by the elected President within 90 days from assumption."
+  },
+  "secb.f3.r1": {
+   "provision": "Art. VII, §13 (Cabinet: no other office unless the Constitution provides). Art. IX-B, §7(2): other appointive officials may hold another office only if allowed by law or the primary functions of their position. Art. IX-D, §1(2): COA members serve 7 years without reappointment; an appointee to a vacancy serves only the unexpired term. Art. XI, §11: the Ombudsman and Deputies serve 7 years without reappointment."
+  },
+  "gesu.f1.r1": {
+   "provision": "Art. VII, §19: Except in cases of impeachment, or as otherwise provided in this Constitution, the President may grant reprieves, commutations, and pardons, and remit fines and forfeitures, after conviction by final judgment. He may also grant amnesty with the concurrence of a majority of all the Members of Congress. Art. IX-C, §5: no pardon, amnesty, parole or suspension of sentence for election-law violations without the COMELEC’s favorable recommendation."
+  },
+  "observatory.f1.r1": {
+   "provision": "Art. VII, §18: “The President shall be the Commander-in-Chief of all armed forces of the Philippines and whenever it becomes necessary, he may call out such armed forces to prevent or suppress lawless violence, invasion or rebellion.” Graduated powers: calling out < suspension of the writ < martial law."
+  },
+  "observatory.f2.r1": {
+   "provision": "Art. VII, §18: In case of invasion or rebellion, when public safety requires it, the President may, for not more than 60 days, suspend the privilege of the writ of habeas corpus or place the Philippines or any part of it under martial law. Report to Congress within 48 hours; Congress, voting jointly by a majority of all its Members, may revoke, and may extend on the President’s initiative. Any citizen may ask the SC to review the sufficiency of the factual basis; it must decide within 30 days. Persons arrested must be judicially charged within 3 days or released."
+  },
+  "observatory.f3.r1": {
+   "provision": "Art. VII, §18: A state of martial law does not suspend the operation of the Constitution, supplant the functioning of the civil courts or legislative assemblies, nor authorize conferring jurisdiction on military courts and agencies over civilians where civil courts are able to function, nor automatically suspend the privilege of the writ. Art. III, §15: the privilege of the writ shall not be suspended except in cases of invasion or rebellion when public safety requires it."
+  },
+  "observatory.f4.r1": {
+   "provision": "Art. VI, §23(2): In times of war or other national emergency, Congress may, by law, authorize the President, for a limited period and subject to its restrictions, to exercise powers necessary and proper to carry out a declared national policy. Unless sooner withdrawn by resolution of Congress, these powers cease upon its next adjournment. Art. XII, §17: in a national emergency, the State may temporarily take over or direct the operation of privately owned public utilities or businesses affected with public interest."
+  },
+  "jgsom.f1.r1": {
+   "provision": "Art. VII, §20: The President may contract or guarantee foreign loans on behalf of the Republic with the prior concurrence of the Monetary Board, subject to limits provided by law. The Monetary Board reports to Congress within 30 days after every quarter on its decisions on loan applications."
+  },
+  "jgsom.f2.r1": {
+   "provision": "Art. VII, §21: “No treaty or international agreement shall be valid and effective unless concurred in by at least two-thirds of all the Members of the Senate.” Art. XVIII, §25: foreign military bases, troops or facilities are allowed only under a treaty concurred in by the Senate (and, when Congress requires, ratified by the people) and recognized as a treaty by the other State."
+  },
+  "jgsom.f3.r1": {
+   "provision": "Art. VII, §23: “The President shall address the Congress at the opening of its regular session. He may also appear before it at any other time.” (The SONA: the fourth Monday of July.)"
+  },
+  "jgsom.f3.r2": {
+   "provision": "Art. VII, §22: Within 30 days from the opening of every regular session, the President shall submit to Congress, as the basis of the general appropriations bill, a budget of expenditures and sources of financing, including receipts from existing and proposed revenue measures. Art. VI, §25(1): Congress may not increase the appropriations the President recommends for the operation of the Government."
+  },
+  "jgsom.f3.r3": {
+   "provision": "Art. VI, §27(1): Every bill passed is presented to the President, who signs it or vetoes it and returns it with objections to the House of origin; Congress overrides by 2/3 of all the Members of each House, voting separately. A bill becomes law if the President does not act within 30 days of receipt. §27(2): item veto for particular items in appropriation, revenue or tariff bills; the veto does not affect items he does not object to."
+  },
+  "jgsom.f3.r4": {
+   "provision": "Art. VI, §23(2): Delegated emergency powers need (1) war or other national emergency, (2) a law, (3) a limited period, (4) restrictions set by Congress, and (5) a declared national policy. They cease upon the next adjournment of Congress unless sooner withdrawn by resolution."
+  },
+  "pldtctc.f1.r1": {
+   "provision": "No express text in the 1987 Constitution (the 1973 Constitution had one). Immunity is implied from the office: the sitting President may not be sued during tenure. It is personal and may be waived, does not extend to alter egos, and ends when the term ends (Estrada v. Desierto)."
+  },
+  "secc.f1.r1": {
+   "provision": "Art. VII, §3: There shall be a Vice-President with the same qualifications and term as the President, elected with and in the same manner as the President, and removable in the same manner. The VP may be appointed to the Cabinet without confirmation. §4: no VP may serve more than two successive terms; a voluntary renunciation is not an interruption."
+  },
+  "secc.f2.r1": {
+   "provision": "§6: VP salary follows the President’s rules. §13: the VP is under the same prohibitions as the President. §8: the VP succeeds the President. §9: if the VP office is vacant, the President nominates a VP from among the Members of Congress, who takes office upon confirmation by a majority of all the Members of both Houses, voting separately."
   }
+ },
+ "cases": {
+  "pormento-v-estrada-2010": {
+   "src": "claude",
+   "doctrine": "The Court decides only live controversies. Whether a former President who is not the incumbent may run again under the “not eligible for any reelection” clause (Art. VII, §4) was left undecided because the case became moot.",
+   "facts": "Pormento sought to disqualify former President Estrada from the 2010 presidential race, arguing that §4 bars any reelection. COMELEC denied the petition. Estrada then ran and lost, placing second.",
+   "issue": "Is Estrada, a former President, disqualified from running again for President?",
+   "ruling": "Dismissed as moot: Estrada lost the election, so there was no longer any actual controversy to resolve.",
+   "mnemonic": {
+    "hook": "Erap’s movie reel titled RE-ELECTION unspools onto a 2nd-place medal. The film never premiered, so no critic reviews it: MOOT.",
+    "props": [
+     {
+      "t": "reel",
+      "x": -0.2,
+      "z": 0
+     },
+     {
+      "t": "medal",
+      "x": 0.3,
+      "z": 0.1,
+      "text": "2nd"
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": -0.35,
+      "text": "MOOT"
+     }
+    ]
+   }
+  },
+  "pamatong-v-duterte-2019": {
+   "src": "pending",
+   "doctrine": "No summary yet: Claude has no reliable summary of this case. Read the full text (G.R. No. 239339, January 22, 2019) and add your own digest.",
+   "mnemonic": {
+    "hook": "Pamatong sounds like “pamato,” your piko stone. The stone lands on a ballot box. Fill in what the Court did with the throw.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0,
+      "z": 0
+     },
+     {
+      "t": "coins",
+      "x": 0,
+      "z": 0,
+      "y": 0.39,
+      "n": 1
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.25,
+      "text": "ADD DIGEST"
+     }
+    ]
+   }
+  },
+  "buenafe-v-comelec-2022": {
+   "src": "claude",
+   "doctrine": "Cancelling a COC under §78 of the Omnibus Election Code needs a false material representation about eligibility made with deliberate intent to deceive. Failure to file an income tax return is not a crime involving moral turpitude, and perpetual disqualification was never imposed on Marcos Jr.",
+   "facts": "Petitioners sought to cancel Ferdinand Marcos Jr.’s 2022 presidential COC, citing his conviction (modified by the CA in 1997) for failing to file income tax returns for 1982–1985. COMELEC dismissed the petitions.",
+   "issue": "Did COMELEC gravely abuse its discretion in refusing to cancel or deny due course to Marcos Jr.’s COC?",
+   "ruling": "Dismissed: no grave abuse. There was no false material representation; the perpetual-disqualification penalty, added only by a later amendment, was not imposed on him.",
+   "mnemonic": {
+    "hook": "BBM folds his unfiled ITR into a paper plane. It sails clean past COMELEC’s DQ stamp: no moral turpitude, no stain.",
+    "props": [
+     {
+      "t": "plane",
+      "x": -0.05,
+      "z": 0.05,
+      "y": 0.1,
+      "ry": 0.4
+     },
+     {
+      "t": "stamp",
+      "x": 0.2,
+      "z": -0.25,
+      "text": "DQ?"
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": -0.3,
+      "text": "ITR"
+     }
+    ]
+   }
+  },
+  "republic-sb-152154": {
+   "src": "claude",
+   "doctrine": "Under R.A. 1379, property manifestly out of proportion to a public officer’s lawful income is presumed ill-gotten and forfeited. The President’s lawful income is the salary fixed by law, and he may receive no other emolument (Art. VII, §6).",
+   "facts": "The Republic sought forfeiture of about US$658 million in Swiss deposits held through foundations for the Marcoses. Their lawful income as public officers, mainly salaries, totaled only about US$304,000.",
+   "issue": "Are the Swiss deposits ill-gotten wealth forfeitable to the Republic, and was summary judgment proper?",
+   "ruling": "Yes: summary judgment for the Republic; the Swiss deposits were forfeited in its favor.",
+   "mnemonic": {
+    "hook": "A tiny piggy bank (the presidential salary) stands beside a giant Swiss cheese stuffed with dollars. The holes don’t add up: FORFEITED.",
+    "props": [
+     {
+      "t": "piggy",
+      "x": -0.3,
+      "z": 0.1,
+      "s": 0.7,
+      "text": "SALARY"
+     },
+     {
+      "t": "cheese",
+      "x": 0.15,
+      "z": 0
+     },
+     {
+      "t": "moneybag",
+      "x": 0.3,
+      "z": -0.3,
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  "marcos-jr-v-republic-2014": {
+   "src": "claude",
+   "doctrine": "Applying R.A. 1379, the Marcoses’ lawful income was limited to their government salaries; assets grossly disproportionate to it are presumed ill-gotten, and summary judgment is proper where respondents raise no genuine issue of fact.",
+   "facts": "The Republic sought forfeiture of the assets of Arelma, S.A., a Panamanian corporation, held in a Merrill Lynch account in New York and traced to the Marcoses.",
+   "issue": "Was the forfeiture of the Arelma assets by partial summary judgment proper?",
+   "ruling": "Yes: the Sandiganbayan’s partial summary judgment was affirmed, and the Arelma assets were forfeited to the Republic.",
+   "mnemonic": {
+    "hook": "A Wall Street bull drags a treasure chest marked ARELMA out of the room while the Marcos payslip flutters behind it. Salary too small, chest forfeited.",
+    "props": [
+     {
+      "t": "chest",
+      "x": 0.1,
+      "z": 0
+     },
+     {
+      "t": "sign",
+      "x": 0.1,
+      "z": -0.3,
+      "text": "ARELMA"
+     },
+     {
+      "t": "envelope",
+      "x": -0.35,
+      "z": 0.15,
+      "s": 0.8,
+      "ry": 0.5,
+      "text": "PAYSLIP"
+     }
+    ]
+   }
+  },
+  "estrada-v-arroyo-2001": {
+   "src": "claude",
+   "doctrine": "Resignation needs intent to resign and acts of relinquishment. It may be oral or written, express or implied, and is judged by the totality of the President’s acts before, during and after the event (the Angara Diary). A non-sitting President is not immune from suit.",
+   "facts": "During EDSA II, after the impeachment trial collapsed, Estrada left Malacañang on January 20, 2001, as Arroyo took her oath. He later claimed he was only temporarily unable to govern (§11) and still immune from suit.",
+   "issue": "Did Estrada resign, making Arroyo the de jure President? Is he immune from suit?",
+   "ruling": "Estrada resigned; Arroyo is the de jure President. He enjoys no immunity as a non-sitting President. Petitions dismissed.",
+   "mnemonic": {
+    "hook": "Erap rows a bangka away from a cardboard Malacañang, reading aloud from the Angara Diary. Every entry just says “bye.”",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.25,
+      "z": -0.2,
+      "s": 0.8
+     },
+     {
+      "t": "boat",
+      "x": 0.15,
+      "z": 0.15,
+      "s": 0.8,
+      "ry": -0.3
+     },
+     {
+      "t": "book",
+      "x": 0.3,
+      "z": -0.3,
+      "open": true,
+      "text": "ANGARA DIARY"
+     }
+    ]
+   }
+  },
+  "de-leon-v-duterte-2020": {
+   "src": "claude",
+   "doctrine": "Art. VII, §12 requires informing the public of the President’s health only in case of serious illness, which the petitioner must show. The incumbent President is also immune from suit.",
+   "facts": "De Leon sought mandamus to compel the release of President Duterte’s medical records and health bulletins, citing his absences from public view.",
+   "issue": "May the Court compel the disclosure of the President’s medical records under §12?",
+   "ruling": "Dismissed: no showing of serious illness, and the sitting President cannot be sued.",
+   "mnemonic": {
+    "hook": "Juan asks for the President’s medical chart. The thermometer reads normal, so the chart stays sealed.",
+    "props": [
+     {
+      "t": "thermometer",
+      "x": -0.2,
+      "z": 0,
+      "level": 0.12
+     },
+     {
+      "t": "envelope",
+      "x": 0.2,
+      "z": 0,
+      "text": "MEDICAL CHART"
+     },
+     {
+      "t": "lock",
+      "x": 0.2,
+      "z": 0.05,
+      "y": 0.22,
+      "s": 0.5
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": 0.42,
+      "z": -0.28
+     },
+     {
+      "t": "person",
+      "role": "juan",
+      "x": -0.42,
+      "z": 0.25
+     }
+    ]
+   }
+  },
+  "civil-liberties-union-v-executive-secretary-1991": {
+   "src": "claude",
+   "doctrine": "Art. VII, §13 is stricter than Art. IX-B, §7: the President, VP, Cabinet members and their deputies or assistants may hold no other office unless the Constitution itself provides. The only exception is an ex officio post required by the primary functions of their office, without additional pay.",
+   "facts": "Executive Order No. 284 (1987) allowed Cabinet members, undersecretaries and assistant secretaries to hold up to two other government positions besides their primary posts.",
+   "issue": "Is E.O. 284 consistent with Art. VII, §13?",
+   "ruling": "No: E.O. 284 is unconstitutional. The officials must give up the extra posts, and ex officio positions carry no additional compensation.",
+   "mnemonic": {
+    "hook": "A Cabinet secretary balances three hats (E.O. 284). Two topple off; only the ex officio cap, sewn to her scalp, stays, and it pays nothing.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0,
+      "role": "lawyer"
+     },
+     {
+      "t": "hats",
+      "x": -0.15,
+      "z": 0,
+      "y": 0.6,
+      "s": 0.6,
+      "colors": [
+       "#2c3e50"
+      ]
+     },
+     {
+      "t": "hats",
+      "x": 0.3,
+      "z": 0.1,
+      "s": 0.7,
+      "colors": [
+       "#c0392b",
+       "#1f4fa3"
+      ],
+      "rz": 0.5
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "EO 284 VOID"
+     }
+    ]
+   }
+  },
+  "cruz-v-coa-2001": {
+   "src": "claude-low",
+   "doctrine": "Following Civil Liberties Union, Cabinet officials who sit ex officio on government boards, and those who sit for them, may not receive additional compensation such as per diems or allowances; COA properly disallows them.",
+   "facts": "COA disallowed per diems or allowances paid to board members who sat ex officio for Cabinet officials. (Claude is not sure of the board involved; check the full text.)",
+   "issue": "May ex officio board members, or their alternates, receive additional compensation?",
+   "ruling": "No: the disallowance was upheld. (Check whether a refund was required.)",
+   "mnemonic": {
+    "hook": "Tita COA (green visor) jams a padlock on a board chair’s coin slot. Ex officio means the seat comes free and pays nothing.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.15,
+      "z": 0
+     },
+     {
+      "t": "lock",
+      "x": -0.15,
+      "z": 0.12,
+      "y": 0.25,
+      "s": 0.8
+     },
+     {
+      "t": "coins",
+      "x": 0.3,
+      "z": 0.1,
+      "n": 4
+     },
+     {
+      "t": "stamp",
+      "x": 0.25,
+      "z": -0.25,
+      "text": "DISALLOWED"
+     },
+     {
+      "t": "person",
+      "role": "auditor",
+      "x": -0.42,
+      "z": -0.3
+     }
+    ]
+   }
+  },
+  "national-amnesty-commission-v-coa-2004": {
+   "src": "claude",
+   "doctrine": "Representatives of ex officio members cannot receive compensation their principals are barred from receiving: the agent can have no better right than the principal. Ex officio posts carry no additional pay (Civil Liberties Union).",
+   "facts": "The National Amnesty Commission paid honoraria to the representatives of its ex officio members (the Secretaries of Justice, National Defense and the Interior). COA disallowed the payments.",
+   "issue": "Are the representatives of the NAC’s ex officio members entitled to honoraria?",
+   "ruling": "No: COA’s disallowance was affirmed.",
+   "mnemonic": {
+    "hook": "A stand-in wearing the Secretary’s mask holds out a hand for honoraria. Tita COA stamps it: the shadow can’t out-earn the body.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.2,
+      "z": 0,
+      "role": "civilian",
+      "text": "STAND-IN"
+     },
+     {
+      "t": "coins",
+      "x": 0.15,
+      "z": 0.15,
+      "n": 5
+     },
+     {
+      "t": "stamp",
+      "x": 0.15,
+      "z": -0.25,
+      "text": "DISALLOWED"
+     },
+     {
+      "t": "person",
+      "role": "auditor",
+      "x": 0.42,
+      "z": -0.3
+     }
+    ]
+   }
+  },
+  "marcos-v-manglapus-1989": {
+   "src": "claude",
+   "doctrine": "Executive power is more than the sum of the enumerated powers; it includes residual powers to protect the general welfare and keep the peace. The President may bar the return of a person whose return endangers national security, if she does not act arbitrarily.",
+   "facts": "Ousted and ailing in Hawaii, Ferdinand Marcos sought to return to the Philippines. President Aquino barred his return, citing threats to the government’s stability and to public safety.",
+   "issue": "May the President bar the return of the Marcoses, and did she act with grave abuse of discretion?",
+   "ruling": "Petition dismissed (8–7): the President has the power and did not act arbitrarily.",
+   "mnemonic": {
+    "hook": "Marcos’s plane circles above NAIA forever, because a bouncer in a yellow shirt guards the runway holding a sign: RESIDUAL POWERS.",
+    "props": [
+     {
+      "t": "plane",
+      "x": 0.05,
+      "z": 0.1,
+      "y": 0.35,
+      "s": 0.8,
+      "ry": 0.6
+     },
+     {
+      "t": "person",
+      "x": -0.3,
+      "z": -0.1,
+      "c": "#f1c40f",
+      "text": "RESIDUAL POWERS"
+     },
+     {
+      "t": "island",
+      "x": 0.35,
+      "z": -0.3,
+      "s": 0.4
+     }
+    ]
+   }
+  },
+  "province-of-north-cotabato-v-grp-peace-panel-on--2008": {
+   "src": "claude",
+   "doctrine": "The President may not guarantee constitutional amendments or legal changes in a peace agreement; she may only propose them to Congress and the people. The MOA-AD’s “associative relationship” and its promise to amend the Constitution were unconstitutional, and the rights to information and consultation were violated.",
+   "facts": "The GRP Peace Panel and the MILF were set to sign the Memorandum of Agreement on Ancestral Domain (MOA-AD), creating a Bangsamoro Juridical Entity, without public consultation. LGUs sought to stop the signing.",
+   "issue": "Is the MOA-AD constitutional, and is the case moot after the government said it would not sign?",
+   "ruling": "Not moot; the MOA-AD was declared contrary to law and the Constitution (8–7).",
+   "mnemonic": {
+    "hook": "A peace dove carries a scroll that promises “We’ll amend the Constitution for you!” and bursts into flames mid-flight.",
+    "props": [
+     {
+      "t": "dove",
+      "x": -0.15,
+      "z": 0.05,
+      "y": 0.25,
+      "s": 1.2
+     },
+     {
+      "t": "scroll",
+      "x": 0.25,
+      "z": -0.1,
+      "s": 0.8,
+      "text": "MOA-AD"
+     },
+     {
+      "t": "fire",
+      "x": 0.25,
+      "z": 0.2,
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  "denr-v-denr-region-12-employees-2003": {
+   "src": "claude",
+   "doctrine": "Doctrine of qualified political agency: department secretaries are the President’s alter egos, and their acts within their departments are presumptively the President’s unless the President disapproves or reprobates them. This covers ordering the transfer of a regional office.",
+   "facts": "The DENR Region XII Executive Director, acting on the DENR Secretary’s order, directed the transfer of the regional office from Cotabato City to Koronadal, South Cotabato. Employees sued to stop it.",
+   "issue": "Was the order transferring the DENR regional office valid?",
+   "ruling": "Yes: the transfer was the act of the President through his alter ego; the trial court’s injunction was reversed.",
+   "mnemonic": {
+    "hook": "A moving truck hauls DENR desks from Cotabato to Koronadal, driven by a puppet with the President’s face. The puppet is the alter ego.",
+    "props": [
+     {
+      "t": "truck",
+      "x": 0.05,
+      "z": 0.15,
+      "text": "DENR XII"
+     },
+     {
+      "t": "puppet",
+      "x": -0.3,
+      "z": -0.2,
+      "role": "president",
+      "s": 0.75
+     }
+    ]
+   }
+  },
+  "banda-v-ermita-2010": {
+   "src": "claude",
+   "doctrine": "The President has continuing authority to reorganize the offices under the Office of the President (Admin. Code, Bk. III, §31), so she may let agencies source printing services from outside the National Printing Office. A good-faith reorganization is valid.",
+   "facts": "Executive Order No. 378 (2004) allowed government agencies to obtain printing services from the private sector, ending the National Printing Office’s exclusive jurisdiction. NPO employees challenged it.",
+   "issue": "Is E.O. 378 a valid exercise of the President’s power to reorganize?",
+   "ruling": "Yes: petition dismissed; E.O. 378 is valid.",
+   "mnemonic": {
+    "hook": "The National Printing Office’s printer jams while the President rearranges the office furniture with one finger: reorganizing in good faith.",
+    "props": [
+     {
+      "t": "printer",
+      "x": -0.2,
+      "z": 0.05,
+      "text": "NPO"
+     },
+     {
+      "t": "desk",
+      "x": 0.25,
+      "z": 0,
+      "s": 0.7,
+      "ry": 0.4
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.32,
+      "text": "EO 378"
+     }
+    ]
+   }
+  },
+  "biraogo-v-philippine-truth-commission-of-2010-2010": {
+   "src": "claude",
+   "doctrine": "The President may create an ad hoc fact-finding body under his duty to faithfully execute the laws (§17), not his power to reorganize. But E.O. 1 violated equal protection by singling out only the previous (Arroyo) administration.",
+   "facts": "President Aquino III’s Executive Order No. 1 (2010) created the Philippine Truth Commission to investigate graft and corruption during the Arroyo administration.",
+   "issue": "May the President create the Truth Commission, and does E.O. 1 violate equal protection?",
+   "ruling": "E.O. 1 was declared unconstitutional for violating the equal protection clause.",
+   "mnemonic": {
+    "hook": "A spotlight labeled TRUTH shines on only one chair, GMA’s, while every other administration hides in the dark.",
+    "props": [
+     {
+      "t": "spotlight",
+      "x": -0.3,
+      "z": -0.25
+     },
+     {
+      "t": "chair",
+      "x": 0.1,
+      "z": 0.15
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.3,
+      "text": "ONLY GMA?"
+     }
+    ]
+   }
+  },
+  "blaquera-v-alcala-1998": {
+   "src": "claude",
+   "doctrine": "Through the power of control and as head of the government’s fiscal policy, the President may limit the grant of productivity incentive benefits; they are not a vested right. Employees who received them in good faith need not refund.",
+   "facts": "President Ramos’s A.O. 29 (1993) capped productivity incentive benefits for 1992 at ₱1,000 and ordered refunds of excess amounts; A.O. 268 barred such benefits without prior approval.",
+   "issue": "Are A.O. 29 and A.O. 268 valid, and must the excess be refunded?",
+   "ruling": "Both orders upheld, but the employees need not refund what they received in good faith.",
+   "mnemonic": {
+    "hook": "The President screws a ₱1,000-bill lid onto a bonus jar crammed with cash.",
+    "props": [
+     {
+      "t": "bills",
+      "x": -0.15,
+      "z": 0.05,
+      "n": 6
+     },
+     {
+      "t": "lock",
+      "x": -0.15,
+      "z": 0.05,
+      "y": 0.28,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.2,
+      "text": "₱1,000 CAP"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": -0.4,
+      "z": -0.2
+     }
+    ]
+   }
+  },
+  "hutchison-ports-v-sbma-2000": {
+   "src": "claude",
+   "doctrine": "The SBMA is under the President’s control, so the Office of the President may review and set aside its bid award. A bidder whose award is under review has no clear legal right to it, and injunction will not issue.",
+   "facts": "The SBMA awarded the Subic Bay container terminal project to Hutchison after bidding. Losing bidders protested, and the Office of the President ordered a rebidding. Hutchison sought an injunction.",
+   "issue": "Is Hutchison entitled to an injunction against the rebidding?",
+   "ruling": "No: Hutchison had no clear right to the award; the petition was denied.",
+   "mnemonic": {
+    "hook": "The President (shades on) presses a remote, and a Subic crane lowers a red container stamped REBID.",
+    "props": [
+     {
+      "t": "crane",
+      "x": -0.25,
+      "z": -0.1,
+      "s": 0.9
+     },
+     {
+      "t": "container",
+      "x": 0.1,
+      "z": 0.15,
+      "text": "REBID"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": 0.4,
+      "z": -0.25
+     }
+    ]
+   }
+  },
+  "nea-v-coa-2002": {
+   "src": "claude-low",
+   "doctrine": "Compensation increases granted by a government corporation’s board must conform to the issuances of the President and the DBM; under the President’s control of the executive branch, increases without the required approval are disallowed.",
+   "facts": "The NEA Board granted salary increases or benefits to NEA employees, and COA disallowed them. (Claude is not sure of the details; check the full text.)",
+   "issue": "Was COA’s disallowance of the NEA salary increases proper?",
+   "ruling": "Check the full text before relying on this card.",
+   "mnemonic": {
+    "hook": "An NEA electric post sparks a salary raise; Tita COA cuts the power line with her stamp.",
+    "props": [
+     {
+      "t": "sign",
+      "x": -0.25,
+      "z": 0,
+      "text": "NEA RAISE"
+     },
+     {
+      "t": "fire",
+      "x": -0.25,
+      "z": 0,
+      "y": 0.75,
+      "s": 0.4
+     },
+     {
+      "t": "stamp",
+      "x": 0.2,
+      "z": 0.1,
+      "text": "COA"
+     },
+     {
+      "t": "person",
+      "role": "auditor",
+      "x": -0.42,
+      "z": 0.3
+     }
+    ]
+   }
+  },
+  "zabal-v-duterte-2019": {
+   "src": "claude",
+   "doctrine": "Closing Boracay for rehabilitation was a valid police-power measure, which the President may implement under environmental and other laws. The restriction on travel was only an indirect consequence, and there was no taking.",
+   "facts": "Proclamation No. 475 (2018) closed Boracay to tourists for six months for rehabilitation. A local worker and a vendor challenged it.",
+   "issue": "Does Proclamation No. 475 violate the right to travel and due process?",
+   "ruling": "No: petition dismissed; the proclamation was upheld.",
+   "mnemonic": {
+    "hook": "Boracay sits under a giant CLOSED sign; a tourist bounces off it, still holding a mango shake.",
+    "props": [
+     {
+      "t": "island",
+      "x": 0,
+      "z": 0.05,
+      "s": 0.9
+     },
+     {
+      "t": "sign",
+      "x": -0.2,
+      "z": -0.3,
+      "text": "CLOSED 6 MONTHS"
+     },
+     {
+      "t": "person",
+      "x": 0.4,
+      "z": 0.25,
+      "role": "tourist",
+      "rz": 0.4,
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  "pimentel-v-aguirre-2000": {
+   "src": "claude",
+   "doctrine": "The President exercises only general supervision over LGUs, not control: he ensures they follow the law but cannot substitute his judgment. A 25% spending cut was valid as merely advisory; withholding 10% of the IRA violated its automatic release (Art. X, §6).",
+   "facts": "President Ramos’s A.O. 372 (1997), issued during the Asian financial crisis, directed LGUs to cut expenditures by 25% and withheld 10% of their internal revenue allotment (IRA).",
+   "issue": "Is A.O. 372 a valid exercise of the President’s supervision over LGUs?",
+   "ruling": "§1 (the spending cut, read as advisory) upheld; §4 (withholding 10% of the IRA) void.",
+   "mnemonic": {
+    "hook": "The President reaches for 10% of an LGU piggy bank labeled IRA; the Constitution slaps his hand away: “Supervise, don’t grab!”",
+    "props": [
+     {
+      "t": "piggy",
+      "x": -0.1,
+      "z": 0.05,
+      "text": "IRA"
+     },
+     {
+      "t": "coins",
+      "x": 0.3,
+      "z": 0.1,
+      "n": 3
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "AUTOMATIC RELEASE"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": -0.42,
+      "z": -0.25
+     }
+    ]
+   }
+  },
+  "sarmiento-v-mison-1987": {
+   "src": "claude",
+   "doctrine": "Only the first group in §16 needs CA confirmation: heads of executive departments, ambassadors, other public ministers and consuls, AFP officers from colonel or naval captain up, and officers whose appointments the Constitution vests in the President. Bureau heads do not.",
+   "facts": "President Aquino appointed Salvador Mison as Commissioner of the Bureau of Customs without submitting the appointment to the Commission on Appointments.",
+   "issue": "Does the appointment of the Customs Commissioner need CA confirmation?",
+   "ruling": "No: Mison’s appointment was valid without confirmation.",
+   "mnemonic": {
+    "hook": "Mison wheels a balikbayan box through Customs, past the CA turnstile. The guard waves him through: “Bureau heads, no ticket needed.”",
+    "props": [
+     {
+      "t": "gate",
+      "x": -0.15,
+      "z": 0,
+      "text": "CA"
+     },
+     {
+      "t": "chest",
+      "x": 0.3,
+      "z": 0.15,
+      "s": 0.7,
+      "c": "#c8a165"
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": -0.15,
+      "role": "civilian"
+     }
+    ]
+   }
+  },
+  "calderon-v-carale-1992": {
+   "src": "claude",
+   "doctrine": "Congress cannot by law expand the list of appointments that need CA confirmation beyond the first sentence of §16. R.A. 6715’s requirement that NLRC commissioners be confirmed is unconstitutional.",
+   "facts": "R.A. 6715 required CA confirmation of the NLRC Chairman and Commissioners. President Aquino appointed them without submitting the appointments to the CA.",
+   "issue": "Are the NLRC appointments valid without CA confirmation?",
+   "ruling": "Yes: the appointments are valid, and the confirmation requirement in R.A. 6715 is void.",
+   "mnemonic": {
+    "hook": "Congress tries to bolt a fifth padlock onto the CA gate, but the Constitution’s gate has only four keyholes.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": 0,
+      "closed": true,
+      "text": "CA: 4 ONLY"
+     },
+     {
+      "t": "lock",
+      "x": 0.35,
+      "z": 0.2,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "text": "NLRC",
+      "s": 0.7
+     }
+    ]
+   }
+  },
+  "manalo-v-sistoza-1999": {
+   "src": "claude",
+   "doctrine": "PNP officers need no CA confirmation: the PNP is civilian in character (Art. XVI, §6), not part of the AFP. A law requiring confirmation of senior PNP officers is unconstitutional.",
+   "facts": "R.A. 6975 required CA confirmation of senior PNP officers. The President promoted PNP officers without submitting the promotions to the CA.",
+   "issue": "Do promotions of senior PNP officers need CA confirmation?",
+   "ruling": "No: the promotions are valid, and the confirmation requirement is void.",
+   "mnemonic": {
+    "hook": "A soldier and a police officer line up at the CA gate. Only the soldier needs a ticket; the cop is civilian and walks straight in.",
+    "props": [
+     {
+      "t": "gate",
+      "x": 0,
+      "z": -0.1,
+      "text": "CA"
+     },
+     {
+      "t": "person",
+      "x": -0.1,
+      "z": -0.1,
+      "role": "soldier"
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.25,
+      "role": "police"
+     }
+    ]
+   }
+  },
+  "soriano-v-lista-2003": {
+   "src": "claude",
+   "doctrine": "The Philippine Coast Guard, transferred to the DOTC, is no longer part of the AFP (Philippine Navy), so promotions of its officers need no CA confirmation.",
+   "facts": "Officers of the Philippine Coast Guard were promoted without CA confirmation, and the promotions were challenged.",
+   "issue": "Do promotions in the Coast Guard need CA confirmation?",
+   "ruling": "No: the promotions are valid.",
+   "mnemonic": {
+    "hook": "A Coast Guard boat flying a DOTC flag sails right past the CA gate; the Navy boats behind it still have to queue.",
+    "props": [
+     {
+      "t": "boat",
+      "x": 0.05,
+      "z": 0.15
+     },
+     {
+      "t": "flag",
+      "x": 0.1,
+      "z": 0.15,
+      "y": 0.1,
+      "kind": "x",
+      "text": "DOTC",
+      "s": 0.7
+     },
+     {
+      "t": "gate",
+      "x": -0.2,
+      "z": -0.25,
+      "s": 0.7,
+      "text": "CA"
+     }
+    ]
+   }
+  },
+  "pimentel-v-ermita-2005": {
+   "src": "claude",
+   "doctrine": "The President may issue acting appointments to department secretaries even while Congress is in session. Acting appointments are temporary and need no CA confirmation (Admin. Code, Bk. III, §17).",
+   "facts": "While Congress was in session, President Arroyo appointed acting secretaries to several departments; after Congress adjourned, she gave them ad interim appointments.",
+   "issue": "Are acting appointments of department secretaries while Congress is in session valid?",
+   "ruling": "Yes: petition dismissed.",
+   "mnemonic": {
+    "hook": "Secretaries perform a play called ACTING on stage while Congress, in session, watches from the gallery and can’t even boo.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0.1,
+      "role": "lawyer",
+      "text": "ACTING SEC."
+     },
+     {
+      "t": "person",
+      "x": 0.2,
+      "z": 0.1,
+      "role": "lawyer",
+      "text": "ACTING SEC."
+     },
+     {
+      "t": "sign",
+      "x": 0.05,
+      "z": -0.32,
+      "text": "CONGRESS IN SESSION"
+     }
+    ]
+   }
+  },
+  "general-v-urra-2011": {
+   "src": "claude-low",
+   "doctrine": "One who holds only an acting (temporary) appointment has no security of tenure and may be replaced at the appointing power’s will; quo warranto fails without a clear right to the office.",
+   "facts": "General held an acting appointment as NAPOLCOM Commissioner from President Arroyo. President Aquino III later appointed Urra and others to NAPOLCOM, and General sued by quo warranto. (Check the full text.)",
+   "issue": "Does General have a clear right to the NAPOLCOM post?",
+   "ruling": "No: petition dismissed.",
+   "mnemonic": {
+    "hook": "General’s NAPOLCOM seat is a folding chair labeled ACTING. It folds up the moment the new President walks in.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.1,
+      "z": 0,
+      "rz": 0.6
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.1,
+      "role": "police"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "ACTING"
+     }
+    ]
+   }
+  },
+  "de-castro-v-jbc-2010": {
+   "src": "claude",
+   "doctrine": "The §15 ban on appointments before elections does not apply to the Judiciary: Art. VIII, §4(1) requires filling a Supreme Court vacancy within 90 days. The outgoing President could appoint the next Chief Justice (In re Valenzuela reversed).",
+   "facts": "Chief Justice Puno was to retire on May 17, 2010, within the election ban. The JBC asked whether to submit its shortlist to President Arroyo.",
+   "issue": "May the incumbent President appoint the Chief Justice during the §15 ban?",
+   "ruling": "Yes: the JBC must submit its list to the President.",
+   "mnemonic": {
+    "hook": "A Chief Justice throne is delivered at midnight past a crossed-out EXECUTIVE BAN sign, while a 90-day hourglass runs out on top of it.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.1,
+      "z": 0,
+      "throne": true
+     },
+     {
+      "t": "hourglass",
+      "x": 0.3,
+      "z": 0.15,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "BAN ≠ JUDICIARY"
+     }
+    ]
+   }
+  },
+  "de-rama-v-court-of-appeals-2001": {
+   "src": "claude",
+   "doctrine": "The §15 midnight-appointment ban applies only to the President, not to local officials. A completed appointment confers security of tenure and may be recalled only for cause, after notice and hearing, under civil service law.",
+   "facts": "Newly elected Mayor De Rama of Pagbilao, Quezon (next door to Lucena), sought to recall 14 appointments made by his predecessor before his term ended, calling them “midnight appointments.”",
+   "issue": "May a mayor recall his predecessor’s appointments as midnight appointments?",
+   "ruling": "No: the recall was invalid, and the appointees keep their posts.",
+   "mnemonic": {
+    "hook": "At midnight in Pagbilao’s town hall, the mayor tries to wind back the clock, but the clock’s sticker says “Midnight ban: President only.”",
+    "props": [
+     {
+      "t": "house",
+      "x": -0.25,
+      "z": -0.15,
+      "s": 0.7
+     },
+     {
+      "t": "clock",
+      "x": 0.2,
+      "z": 0.1
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "PRESIDENT ONLY"
+     }
+    ]
+   }
+  },
+  "velicaria-garafil-v-office-of-the-president-2015": {
+   "src": "claude",
+   "doctrine": "A valid appointment needs: authority to appoint; a signed appointment paper; its transmittal (release); and the appointee’s receipt and acceptance, all before the §15 ban. E.O. 2’s revocation of midnight appointments not released before the ban was valid.",
+   "facts": "Velicaria-Garafil’s appointment as State Solicitor was dated shortly before the election ban began on March 10, 2010, with no proof that it was released before the ban. President Aquino III’s E.O. 2 revoked such midnight appointments.",
+   "issue": "Is E.O. 2 valid as applied to appointments dated before but released after the ban began?",
+   "ruling": "Yes: the petitions were dismissed.",
+   "mnemonic": {
+    "hook": "An appointment envelope dated before midnight gets stuck in the mail chute and pops out after the ban; the stamp says VOID.",
+    "props": [
+     {
+      "t": "envelope",
+      "x": -0.15,
+      "z": 0.1,
+      "text": "APPOINTMENT"
+     },
+     {
+      "t": "clock",
+      "x": 0.3,
+      "z": -0.1,
+      "s": 0.8
+     },
+     {
+      "t": "stamp",
+      "x": -0.1,
+      "z": -0.25,
+      "text": "EO 2: VOID"
+     }
+    ]
+   }
+  },
+  "matibag-v-benipayo-2002": {
+   "src": "claude",
+   "doctrine": "An ad interim appointment is permanent and effective at once; it ends only on CA disapproval or the next adjournment of Congress. Renewing a by-passed ad interim appointment is not a prohibited reappointment.",
+   "facts": "President Arroyo gave COMELEC Chairman Benipayo and two Commissioners ad interim appointments; the CA by-passed them, and she renewed the appointments. Matibag, reassigned by Benipayo, challenged his authority.",
+   "issue": "Are ad interim appointments, and their renewal after a by-pass, valid?",
+   "ruling": "Yes: the appointments were valid, and the petition was dismissed.",
+   "mnemonic": {
+    "hook": "Benipayo signs his name with a PERMANENT marker the size of a baseball bat, while the CA bus bypasses him and loops right back.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.2,
+      "z": 0,
+      "role": "lawyer",
+      "text": "AD INTERIM"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.25,
+      "text": "PERMANENT"
+     },
+     {
+      "t": "arrow",
+      "x": 0.2,
+      "z": 0.2,
+      "ry": 3.1,
+      "s": 0.8
+     }
+    ]
+   }
+  },
+  "larin-v-executive-secretary-1997": {
+   "src": "claude-low",
+   "doctrine": "The power to remove follows the power to appoint, but presidential appointees in the career service have security of tenure: removal needs cause and due process. A reorganization must be in good faith; abolishing an office to oust its holder is void.",
+   "facts": "Larin, a BIR Assistant Commissioner, was dismissed by the Office of the President after an administrative investigation, and his office was abolished in a BIR reorganization. (Check the full text.)",
+   "issue": "Was Larin validly removed?",
+   "ruling": "Check the full text before relying on this card.",
+   "mnemonic": {
+    "hook": "The BIR tries to erase Larin’s chair with a giant eraser labeled REORG, but the eraser leaves a smudge: bad faith.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.15,
+      "z": 0
+     },
+     {
+      "t": "eraser",
+      "x": 0.25,
+      "z": 0.1,
+      "text": "REORG"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "BIR"
+     }
+    ]
+   }
+  },
+  "funa-v-coa-chair-2012": {
+   "src": "digest",
+   "doctrine": "Promoting a Commissioner to Chairman is not a barred reappointment if the total service does not exceed 7 years and the chairmanship was vacated by death, resignation, disability or impeachment. No one may serve over 7 years in aggregate, and the President cannot split terms.",
+   "facts": "Villar, a COA Commissioner since 2004 (term to 2011), was appointed COA Chairman in 2008 after Chairman Carague’s term expired, to serve only until 2011.",
+   "issue": "Was Villar’s appointment as COA Chairman valid, and for how long?",
+   "ruling": "Partly granted (12–3): the appointment was void. A vacancy from an expired term needs a full 7-year appointee, which would exceed Villar’s aggregate limit. Matibag’s “fourth situation” abandoned.",
+   "mnemonic": {
+    "hook": "Villar climbs a ladder from COMMISSIONER to CHAIRMAN, but the 7-year hourglass runs out halfway up.",
+    "props": [
+     {
+      "t": "ladder",
+      "x": -0.15,
+      "z": 0,
+      "h": 0.8
+     },
+     {
+      "t": "hourglass",
+      "x": 0.3,
+      "z": 0.1,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "7 YRS MAX"
+     }
+    ]
+   }
+  },
+  "funa-v-agra-2013": {
+   "src": "digest",
+   "doctrine": "§13 bars Cabinet members, deputies and assistants from holding other offices, even in an acting or temporary capacity. The only exceptions are those the Constitution provides and ex officio posts. The SOJ and SolGen are not ex officio to each other. A void designee is a de facto officer.",
+   "facts": "President Arroyo designated Alberto Agra as Acting Secretary of Justice while he was concurrently Acting Solicitor General.",
+   "issue": "Does the concurrent designation violate §13? Are Agra’s acts valid?",
+   "ruling": "Granted (15–0): the designation violated §13, but Agra’s acts remain valid because he was a de facto officer.",
+   "mnemonic": {
+    "hook": "Agra juggles two “acting” hats, DOJ and OSG. Acting still counts as holding: one hat must go, but his past tricks stay valid (de facto).",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0,
+      "role": "lawyer",
+      "text": "AGRA"
+     },
+     {
+      "t": "hats",
+      "x": -0.3,
+      "z": 0.1,
+      "y": 0.5,
+      "s": 0.5,
+      "colors": [
+       "#c0392b"
+      ]
+     },
+     {
+      "t": "hats",
+      "x": 0.3,
+      "z": 0.1,
+      "y": 0.5,
+      "s": 0.5,
+      "colors": [
+       "#1f4fa3"
+      ]
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "DOJ + OSG = NO"
+     }
+    ]
+   }
+  },
+  "funa-v-civil-service-commission-2014": {
+   "src": "digest",
+   "doctrine": "Constitutional Commission members fall under Art. IX-B, §7(2), not §13. An ex officio post is valid only if it flows from the primary functions of the office and carries no extra pay. The CSC Chair cannot sit on the GSIS, PhilHealth, ECC and HDMF boards, which exercise non-personnel powers and pay per diems.",
+   "facts": "Executive Order No. 864 (2010) made CSC Chairman Francisco Duque III an ex officio board member of the GSIS, PhilHealth, the ECC and the HDMF.",
+   "issue": "Does Duque’s ex officio designation violate Art. IX-A, §§1 and 2?",
+   "ruling": "Partly granted (13–0): E.O. 864 and the designation are void; E.O. 292’s Bk. V provision is valid; Duque’s acts are valid as a de facto officer.",
+   "mnemonic": {
+    "hook": "Duque sits on four board chairs at once (GSIS, PhilHealth, ECC, Pag-IBIG), collecting per-diem coins from each, until the chairs collapse into one.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.25,
+      "z": -0.1,
+      "s": 0.75
+     },
+     {
+      "t": "chair",
+      "x": 0.05,
+      "z": -0.15,
+      "s": 0.75,
+      "ry": 0.3
+     },
+     {
+      "t": "chair",
+      "x": 0.3,
+      "z": 0.05,
+      "s": 0.75,
+      "ry": -0.5
+     },
+     {
+      "t": "coins",
+      "x": -0.1,
+      "z": 0.3,
+      "n": 5
+     }
+    ]
+   }
+  },
+  "gaminde-v-coa-2000": {
+   "src": "digest",
+   "doctrine": "Under the rotational plan, the terms of the first appointees start on a common date, February 2, 1987, whatever their appointment dates; later appointees serve only the unexpired balance. Term (the right to hold) differs from tenure (actual holding). A good-faith holdover is a de facto officer entitled to pay.",
+   "facts": "Gaminde was appointed CSC Commissioner in 1993 “for a term expiring February 2, 1999.” She stayed on, claiming her term ran until February 2, 2000; COA disallowed her pay after February 2, 1999.",
+   "issue": "When did her term expire, and was the disallowance of her pay proper?",
+   "ruling": "Partly granted (11–2): her term expired on February 2, 1999, but she is entitled to pay for actual service as a de facto officer.",
+   "mnemonic": {
+    "hook": "A carousel whose horses all started on Feb. 2, 1987. Gaminde rides one extra lap, and Tita COA still pays her for the ride (de facto).",
+    "props": [
+     {
+      "t": "calendar",
+      "x": -0.2,
+      "z": 0,
+      "text": "FEB 2 1987"
+     },
+     {
+      "t": "clock",
+      "x": 0.25,
+      "z": -0.1,
+      "s": 0.8
+     },
+     {
+      "t": "coins",
+      "x": 0.2,
+      "z": 0.3,
+      "n": 4
+     },
+     {
+      "t": "person",
+      "role": "auditor",
+      "x": -0.42,
+      "z": -0.3
+     }
+    ]
+   }
+  },
+  "ifurung-v-carpio-morales-2018": {
+   "src": "digest",
+   "doctrine": "Every successor Ombudsman or Deputy, whatever caused the vacancy, gets a full 7-year term counted from appointment. Art. XI, §10 equates them with Commission members only in rank and salary; the Ombudsman is not a constitutional commission, so there is no rotation and Gaminde does not apply.",
+   "facts": "Ifurung challenged R.A. 6770, §8(3), which gives a successor a full term, arguing that Ombudsman Carpio-Morales and her Deputies should serve only unexpired terms under a rotational plan.",
+   "issue": "Is §8(3) of R.A. 6770 unconstitutional?",
+   "ruling": "No: dismissed (14–0).",
+   "mnemonic": {
+    "hook": "Each new Ombudsman unwraps a fresh, whole seven-candle cake; no leftover slices from the last one.",
+    "props": [
+     {
+      "t": "cake",
+      "x": 0,
+      "z": 0.05,
+      "n": 7
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "FULL 7 YEARS"
+     }
+    ]
+   }
+  },
+  "gonzales-iii-v-office-of-the-president-2012": {
+   "src": "claude",
+   "doctrine": "Giving the President disciplinary power over a Deputy Ombudsman (R.A. 6770, §8(2)) impairs the independence of the Office of the Ombudsman and is unconstitutional as to the Deputies. It stands as to the Special Prosecutor, for lack of the votes to strike it.",
+   "facts": "The Office of the President dismissed Deputy Ombudsman Emilio Gonzales III for gross neglect over the delayed case of Capt. Rolando Mendoza, the policeman behind the 2010 Luneta hostage crisis.",
+   "issue": "May the President remove a Deputy Ombudsman?",
+   "ruling": "2012: the dismissal was reversed. 2014 (on reconsideration): §8(2) is unconstitutional as to Deputy Ombudsmen; Gonzales was reinstated with backwages.",
+   "mnemonic": {
+    "hook": "The President’s long arm reaches into the Ombudsman’s glass booth to fire the Deputy, but the glass is a shield labeled INDEPENDENCE.",
+    "props": [
+     {
+      "t": "person",
+      "x": 0,
+      "z": 0,
+      "role": "lawyer",
+      "text": "DEPUTY OMB"
+     },
+     {
+      "t": "bubble",
+      "x": 0,
+      "z": 0,
+      "r": 0.42
+     },
+     {
+      "t": "shield",
+      "x": 0.4,
+      "z": 0.25,
+      "s": 0.7,
+      "text": "INDEPENDENT"
+     }
+    ]
+   }
+  },
+  "barrioquinto-v-fernandez-1949": {
+   "src": "digest",
+   "doctrine": "Amnesty (President with Congress’s concurrence; a public act the courts notice; looks backward and abolishes the offense) differs from pardon (President alone; a private act to be pleaded and proved; after conviction; looks forward). An accused need not admit the crime to claim amnesty, and once shown, it cannot be waived.",
+   "facts": "Charged with murder, Jimenez and Barrioquinto invoked the guerrilla Amnesty Proclamation No. 8 (1946). The Amnesty Commission returned their cases to court because they had not admitted the killing.",
+   "issue": "Must an accused first admit the crime to claim amnesty?",
+   "ruling": "No: granted (6–2); the Commission must hear and decide their claims. (Later superseded by Vera.)",
+   "mnemonic": {
+    "hook": "A guerrilla gets a giant eraser that wipes the crime off the record, no “sorry” required.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0,
+      "role": "soldier"
+     },
+     {
+      "t": "eraser",
+      "x": 0.15,
+      "z": 0.1,
+      "s": 1.3,
+      "text": "AMNESTY"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "NO ADMISSION (1949)"
+     }
+    ]
+   }
+  },
+  "vera-v-people-1963": {
+   "src": "digest",
+   "doctrine": "Amnesty presupposes a crime: an accused who denies committing it cannot invoke amnesty (Barrioquinto superseded by Llanita and Guillermo). Invoking amnesty is a plea of confession and avoidance, and the accused must prove the proclamation’s conditions.",
+   "facts": "Vera and others, charged with kidnapping with murder of a guerrilla lieutenant, invoked Proclamation No. 8 while denying the killing. The Amnesty Commission refused to take cognizance.",
+   "issue": "Must an accused admit the crime to avail of Proclamation No. 8?",
+   "ruling": "Yes: CA affirmed (10–0). Also, a killing from guerrilla rivalry is not covered.",
+   "mnemonic": {
+    "hook": "Vera kneels at the confessional but insists, “I didn’t do it!” The priest slams the little window shut: no confession, no amnesty.",
+    "props": [
+     {
+      "t": "confessional",
+      "x": -0.1,
+      "z": -0.1
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.2,
+      "role": "civilian"
+     },
+     {
+      "t": "sign",
+      "x": 0.35,
+      "z": -0.3,
+      "text": "ADMIT FIRST (1963)"
+     }
+    ]
+   }
+  },
+  "cristobal-v-labrador-1941": {
+   "src": "digest",
+   "doctrine": "The pardoning power is limited only by the Constitution (after conviction; not in impeachment) and cannot be restricted by statute. An absolute pardon blots out the crime and removes all disabilities from the conviction, including disqualification to vote.",
+   "facts": "Santos, convicted of estafa in 1930, served his sentence and later received a pardon restoring his full civil and political rights. A statute disqualifying such convicts was invoked to exclude him from the voters’ list.",
+   "issue": "Did the pardon restore Santos’s right to vote despite the statute?",
+   "ruling": "Yes: the CFI’s denial of the exclusion was upheld; Santos stays on the voters’ list.",
+   "mnemonic": {
+    "hook": "Santos’s ballot gets a pardon heart stamped on it and slides right into the ballot box.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": -0.1,
+      "z": 0,
+      "text": "VOTE"
+     },
+     {
+      "t": "heart",
+      "x": 0.3,
+      "z": 0.1,
+      "s": 0.8
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "NO STATUTE LIMITS"
+     }
+    ]
+   }
+  },
+  "monsanto-v-factoran-1989": {
+   "src": "digest",
+   "doctrine": "An absolute pardon restores eligibility to public office, not the office itself; the pardonee must be reappointed. Pardon implies guilt: “forgiveness, not forgetfulness.” It looks forward, so there is no backpay, and it does not extinguish civil liability.",
+   "facts": "Monsanto, Calbayog’s assistant city treasurer, was convicted of estafa through falsification. She accepted an absolute pardon from President Marcos and asked to be reinstated without a new appointment.",
+   "issue": "Is a pardoned officer automatically reinstated, with backpay and free of civil indemnity?",
+   "ruling": "No on all counts: affirmed (15–0).",
+   "mnemonic": {
+    "hook": "Monsanto returns to her treasury desk, but the chair is chained, with a sticky note: “Forgiven, not forgotten. Re-apply.”",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.1,
+      "z": 0
+     },
+     {
+      "t": "chain",
+      "x": -0.05,
+      "z": 0.18,
+      "y": 0.2,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.25,
+      "text": "FORGIVEN ≠ FORGOTTEN"
+     }
+    ]
+   }
+  },
+  "torres-v-gonzales-1987": {
+   "src": "digest",
+   "doctrine": "For breach of a conditional pardon, the President may recommit the convict under §64(i) of the Revised Administrative Code without any judicial finding or conviction for the new crime. Choosing §64(i) or Art. 159 RPC is an executive prerogative. Due process is not always judicial.",
+   "facts": "Torres, granted a conditional pardon in 1979 on condition that he not break the law again, was later charged with new crimes. The President cancelled the pardon and ordered his rearrest and recommitment.",
+   "issue": "Is a final conviction for a new crime needed before recommitment?",
+   "ruling": "No: dismissed (10–2).",
+   "mnemonic": {
+    "hook": "Torres walks out of jail tied to a rubber band. The moment he’s charged, it snaps him back behind bars, no court needed.",
+    "props": [
+     {
+      "t": "bars",
+      "x": -0.1,
+      "z": -0.15
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.2,
+      "role": "prisoner"
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "COND. PARDON"
+     }
+    ]
+   }
+  },
+  "risos-vidal-v-comelec-2015": {
+   "src": "digest",
+   "doctrine": "Pardon cannot be limited by legislative action; the only constitutional limits are impeachment, no final conviction, and election offenses without COMELEC’s favorable recommendation. “Restored to his civil and political rights” remits perpetual absolute disqualification. A whereas clause cannot make a pardon conditional.",
+   "facts": "Estrada, convicted of plunder in 2007 and pardoned by Arroyo, ran for Mayor of Manila in 2013. Risos-Vidal sought his disqualification, citing the pardon’s whereas clause that he would no longer seek elective office.",
+   "issue": "Did the pardon restore Estrada’s right to run for public office?",
+   "ruling": "Yes: dismissed (11–3); Lim, the second placer, could not be proclaimed.",
+   "mnemonic": {
+    "hook": "Erap tears the WHEREAS preamble off his pardon scroll and uses it as a banner for his Manila mayoral campaign.",
+    "props": [
+     {
+      "t": "scroll",
+      "x": -0.2,
+      "z": 0,
+      "text": "PARDON"
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": 0.15,
+      "role": "president"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "WHEREAS ≠ CONDITION"
+     }
+    ]
+   }
+  },
+  "trillanes-iv-v-medialdea-2024": {
+   "src": "digest",
+   "doctrine": "Revoking an amnesty needs Congress’s concurrence, just like granting it. An amnesty may be revoked for unmet conditions only as the Constitution and the grant’s procedure allow; the President’s control cannot undo a final DND decision. Dismissal on amnesty bars a new case (double jeopardy), and stripping it is ex post facto.",
+   "facts": "In 2018, President Duterte’s Proclamation No. 572 declared void Trillanes’s 2011 amnesty (under Proclamation No. 75) for the Oakwood mutiny and the Manila Peninsula incident, claiming he never applied or admitted guilt.",
+   "issue": "Is Proclamation No. 572 valid?",
+   "ruling": "No: granted (15–0); Proclamation No. 572 is void.",
+   "mnemonic": {
+    "hook": "The President tries to reel back an amnesty eraser with a fishing line, but it’s chained to Congress’s anchor. The line snaps.",
+    "props": [
+     {
+      "t": "eraser",
+      "x": -0.2,
+      "z": 0.05,
+      "s": 1.2,
+      "text": "AMNESTY 2011"
+     },
+     {
+      "t": "chain",
+      "x": 0.2,
+      "z": 0.1,
+      "n": 5,
+      "broken": true
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "PROC 572 VOID"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": -0.4,
+      "z": -0.3,
+      "s": 0.9
+     }
+    ]
+   }
+  },
+  "ibp-v-zamora-2000": {
+   "src": "digest",
+   "doctrine": "Calling out the armed forces is for the President to decide “whenever it becomes necessary.” Review is limited to grave abuse, and the petitioner must show the decision was totally bereft of factual basis. Marines aiding the PNP don’t violate civilian supremacy while the PNP stays in control.",
+   "facts": "President Estrada ordered joint Marines–PNP visibility patrols in Metro Manila to curb crime (LOI 02/2000, Task Force Tulungan). The IBP challenged the deployment.",
+   "issue": "Is the deployment subject to review, and does it violate civilian supremacy?",
+   "ruling": "Dismissed: no grave abuse and no violation; the IBP lacked standing, but the rule was relaxed.",
+   "mnemonic": {
+    "hook": "A Marine and a cop patrol a Metro Manila mall arm in arm, with the cop holding the leash. Juan, the IBP petitioner, trips trying to sue them.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0,
+      "role": "soldier"
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": 0,
+      "role": "police"
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.32,
+      "text": "TASK FORCE TULUNGAN"
+     },
+     {
+      "t": "person",
+      "role": "juan",
+      "x": 0.42,
+      "z": 0.25,
+      "rz": 1.2,
+      "y": 0.05
+     }
+    ]
+   }
+  },
+  "ampatuan-v-puno-2011": {
+   "src": "digest",
+   "doctrine": "Calling out the AFP and PNP to suppress lawless violence is a power vested directly in the President (Art. VII, §18), not an emergency power under Art. VI, §23(2), so it needs no law. Courts defer unless there is grave abuse. ARMM autonomy is not violated absent an actual takeover.",
+   "facts": "After the Maguindanao massacre (November 23, 2009), President Arroyo placed Maguindanao, Sultan Kudarat and Cotabato City under a state of emergency (Proc. 1946) and delegated ARMM supervision to the DILG.",
+   "issue": "Did the proclamation and orders violate ARMM autonomy, or invalidly exercise emergency powers?",
+   "ruling": "No: dismissed.",
+   "mnemonic": {
+    "hook": "The President calls out the troops through a megaphone, with no script from Congress. The ARMM office door stays open: no takeover.",
+    "props": [
+     {
+      "t": "megaphone",
+      "x": -0.25,
+      "z": 0.1
+     },
+     {
+      "t": "person",
+      "x": 0.15,
+      "z": 0.1,
+      "role": "soldier"
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "NO LAW NEEDED"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": -0.4,
+      "z": -0.25
+     }
+    ]
+   }
+  },
+  "sanlakas-v-executive-secretary-2004": {
+   "src": "digest",
+   "doctrine": "The President may declare a “state of rebellion,” but it is an utter superfluity with no legal effect: it cannot diminish rights or justify warrantless arrests. Calling out needs only necessity, not actual rebellion. A moot case may be decided if capable of repetition yet evading review.",
+   "facts": "During the Oakwood mutiny (July 27, 2003), President Arroyo issued Proclamation No. 427 and General Order No. 4 declaring a state of rebellion and calling out the AFP and PNP.",
+   "issue": "May the President declare a state of rebellion, and what is its effect?",
+   "ruling": "Dismissed (11–2): the declaration is valid but legally superfluous.",
+   "mnemonic": {
+    "hook": "The President shouts “STATE OF REBELLION!” through a paper megaphone at the Oakwood lobby. It’s purely decorative, like a bellboy’s bow tie.",
+    "props": [
+     {
+      "t": "megaphone",
+      "x": -0.2,
+      "z": 0.1,
+      "c": "#f7f2e2"
+     },
+     {
+      "t": "house",
+      "x": 0.2,
+      "z": -0.15,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "SUPERFLUOUS"
+     },
+     {
+      "t": "person",
+      "role": "president",
+      "x": -0.42,
+      "z": -0.25
+     }
+    ]
+   }
+  },
+  "fortun-v-macapagal-arroyo-2012": {
+   "src": "digest",
+   "doctrine": "On martial law, the President and Congress act in tandem: the President initiates, but only Congress can maintain it. Validity is first a political question for Congress; the Court steps in only if Congress defaults. Lifting it before Congress acts moots the case. (Lagman v. Medialdea later made the Court’s review independent of Congress.)",
+   "facts": "After the Maguindanao massacre, President Arroyo placed Maguindanao under martial law and suspended the writ (Proc. 1959, December 2009), then lifted it after 8 days, before Congress could act.",
+   "issue": "Did the lifting moot the petitions?",
+   "ruling": "Yes: dismissed as moot (8–6).",
+   "mnemonic": {
+    "hook": "An 8-day birthday cake with martial-law candles is blown out before Congress arrives at the party. The SC shrugs: nothing left to review.",
+    "props": [
+     {
+      "t": "cake",
+      "x": -0.1,
+      "z": 0.05,
+      "n": 8
+     },
+     {
+      "t": "calendar",
+      "x": 0.3,
+      "z": -0.15,
+      "text": "8 DAYS"
+     },
+     {
+      "t": "sign",
+      "x": -0.3,
+      "z": -0.3,
+      "s": 0.8,
+      "text": "MOOT"
+     }
+    ]
+   }
+  },
+  "lagman-v-medialdea-2017": {
+   "src": "digest",
+   "doctrine": "The §18(3) review is sui generis: the test is sufficiency, not accuracy, of the factual basis, independent of Congress. Requisites: actual rebellion or invasion and public safety; probable cause suffices, judged on facts known to the President then. Territorial scope is the President’s call. Martial law has a 60-day “time fuse.”",
+   "facts": "After the Maute–Abu Sayyaf siege of Marawi on May 23, 2017, President Duterte issued Proclamation No. 216, placing the whole of Mindanao under martial law and suspending the writ.",
+   "issue": "Was there sufficient factual basis for Proclamation No. 216, and was whole-Mindanao coverage valid?",
+   "ruling": "Dismissed (11–4): sufficient basis; whole-Mindanao scope upheld. MRs denied (December 5, 2017); the proclamation’s expiry mooted them.",
+   "mnemonic": {
+    "hook": "The SC holds a giant magnifying glass over Mindanao, checking for SUFFICIENT smoke, not ACCURATE smoke, while a 60-day time-fuse bomb ticks.",
+    "props": [
+     {
+      "t": "magnifier",
+      "x": -0.2,
+      "z": 0,
+      "s": 1.2
+     },
+     {
+      "t": "bomb",
+      "x": 0.25,
+      "z": 0.15
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "SUFFICIENT ≠ ACCURATE"
+     }
+    ]
+   }
+  },
+  "padilla-v-congress-2017": {
+   "src": "digest",
+   "doctrine": "Congress need not convene in joint session to review a martial law proclamation; “voting jointly” applies only to revocation. How each House concurs is left to its own rules. Mandamus needs a clear ministerial duty.",
+   "facts": "After Proclamation No. 216, the Senate and the House each passed resolutions supporting it without convening jointly. Petitioners sought to compel a joint session.",
+   "issue": "Must Congress convene jointly on every martial law proclamation?",
+   "ruling": "No: dismissed (13–2).",
+   "mnemonic": {
+    "hook": "Juan tugs at the Senate and House chairs, sitting back to back; only a REVOKE button would glue them together.",
+    "props": [
+     {
+      "t": "chair",
+      "x": -0.2,
+      "z": 0,
+      "ry": 1.57
+     },
+     {
+      "t": "chair",
+      "x": 0.2,
+      "z": 0,
+      "ry": -1.57
+     },
+     {
+      "t": "sign",
+      "x": 0,
+      "z": -0.32,
+      "text": "JOINT ONLY TO REVOKE"
+     },
+     {
+      "t": "person",
+      "role": "juan",
+      "x": 0.42,
+      "z": 0.25
+     }
+    ]
+   }
+  },
+  "lagman-v-pimentel-iii-2018": {
+   "src": "digest",
+   "doctrine": "Congress may extend martial law more than once and for the period it fixes. The only limits: the President’s initiative, persisting rebellion and public safety, and the Court’s review of sufficiency. Rebellion is a continuing crime; liberating Marawi did not end it.",
+   "facts": "Congress, through RBH No. 4, extended Proclamation No. 216 a second time, for the whole of 2018.",
+   "issue": "Is the second, year-long extension valid?",
+   "ruling": "Dismissed (10–5): the extension is valid.",
+   "mnemonic": {
+    "hook": "Congress staples a whole new calendar, 2018, onto Mindanao’s martial law. The SC nods: as long as the rebellion keeps going.",
+    "props": [
+     {
+      "t": "calendar",
+      "x": -0.1,
+      "z": 0,
+      "text": "2018"
+     },
+     {
+      "t": "cake",
+      "x": 0.3,
+      "z": 0.15,
+      "n": 2,
+      "s": 0.7
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.3,
+      "text": "EXTEND AGAIN"
+     }
+    ]
+   }
+  },
+  "lagman-v-medialdea-2019": {
+   "src": "claude",
+   "doctrine": "Applying Lagman v. Pimentel III, the third extension of martial law in Mindanao (through December 31, 2019) had sufficient factual basis: the rebellion persisted and public safety required the extension.",
+   "facts": "On the President’s request, Congress in joint session (December 2018) extended Proclamation No. 216 for a third time, through the end of 2019.",
+   "issue": "Is there sufficient factual basis for the third extension?",
+   "ruling": "Yes: the petitions were dismissed and the extension upheld.",
+   "mnemonic": {
+    "hook": "Third candle, third calendar: Congress flips martial law to 2019, and the SC nods once more.",
+    "props": [
+     {
+      "t": "cake",
+      "x": -0.15,
+      "z": 0.05,
+      "n": 3
+     },
+     {
+      "t": "calendar",
+      "x": 0.25,
+      "z": -0.1,
+      "text": "2019"
+     }
+    ]
+   }
+  },
+  "olaguer-v-military-commission-no-34-1987": {
+   "src": "digest",
+   "doctrine": "Military tribunals cannot try civilians, even under martial law, while civil courts are open and functioning; such judgments are void (Aquino Jr. v. Military Commission No. 2 abandoned). Denial of a constitutional right ousts the tribunal of jurisdiction. Stare decisis yields: the Court “should be right.”",
+   "facts": "Olaguer and other civilians were arrested in 1979, charged with subversion, and tried and sentenced to death by Military Commission No. 34.",
+   "issue": "Can a military commission try civilians while civil courts are functioning?",
+   "ruling": "No: granted (13–0); the proceedings and death sentence are void.",
+   "mnemonic": {
+    "hook": "A soldier bangs a gavel at civilians, but the courthouse next door is lit and open, so the gavel cracks in half.",
+    "props": [
+     {
+      "t": "person",
+      "x": -0.25,
+      "z": 0,
+      "role": "soldier"
+     },
+     {
+      "t": "gavel",
+      "x": 0.05,
+      "z": 0.15
+     },
+     {
+      "t": "house",
+      "x": 0.3,
+      "z": -0.2,
+      "s": 0.6
+     },
+     {
+      "t": "sign",
+      "x": 0.3,
+      "z": -0.2,
+      "y": 0.3,
+      "s": 0.6,
+      "text": "COURTS OPEN"
+     }
+    ]
+   }
+  },
+  "in-re-de-villa-2004": {
+   "src": "digest",
+   "doctrine": "Habeas corpus after final conviction lies only if (a) a constitutional right was denied, (b) the court lacked jurisdiction to impose the sentence, or (c) the penalty was excessive. It is not a writ of error. New trial is available only before finality; DNA evidence obtainable with diligence is not newly discovered.",
+   "facts": "Reynaldo de Villa, convicted with finality of rape, sought habeas corpus and a new trial based on DNA tests showing he was not the father of the victim’s child.",
+   "issue": "Can habeas corpus or a new trial free a convict under a final judgment?",
+   "ruling": "No: dismissed (14–0).",
+   "mnemonic": {
+    "hook": "A DNA-shaped key tries to pick the jail lock, but the lock has only three keyholes: rights denied, no jurisdiction, excessive penalty.",
+    "props": [
+     {
+      "t": "bars",
+      "x": -0.05,
+      "z": -0.15
+     },
+     {
+      "t": "key",
+      "x": 0.15,
+      "z": 0.2
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "HC ≠ APPEAL"
+     }
+    ]
+   }
+  },
+  "david-v-arroyo-2006": {
+   "src": "claude",
+   "doctrine": "PP 1017 is valid only as a calling-out of the AFP. The President cannot issue decrees, and taking over private businesses in an emergency (Art. XII, §17) needs a law from Congress (Art. VI, §23(2)). The warrantless arrests and the Daily Tribune raid were illegal.",
+   "facts": "In February 2006, citing a plot to oust her, President Arroyo issued PP 1017, declaring a state of national emergency, and G.O. 5. Police arrested Prof. Randolf David at a rally and raided the Daily Tribune.",
+   "issue": "Are PP 1017 and G.O. 5 constitutional, and were the arrests and raid valid?",
+   "ruling": "PP 1017 is partly unconstitutional (decree-making and takeover without a law); G.O. 5 is valid except the undefined “acts of terrorism”; the arrests and raid were illegal.",
+   "mnemonic": {
+    "hook": "Police raid the Daily Tribune; a newspaper flies out of the press reading “NO TAKEOVER WITHOUT CONGRESS.”",
+    "props": [
+     {
+      "t": "printer",
+      "x": -0.2,
+      "z": 0,
+      "text": "TRIBUNE"
+     },
+     {
+      "t": "newspaper",
+      "x": 0.25,
+      "z": 0.15,
+      "text": "NO TAKEOVER W/O LAW"
+     },
+     {
+      "t": "person",
+      "x": 0.25,
+      "z": -0.2,
+      "role": "police"
+     }
+    ]
+   }
+  },
+  "constantino-v-cuisia-2005": {
+   "src": "claude",
+   "doctrine": "The power to contract or guarantee foreign loans (§20) may be exercised by the Secretary of Finance as the President’s alter ego; it is not one of the powers the President must exercise personally. Debt buybacks and bond conversions fall within it.",
+   "facts": "Under the 1992 Philippine Comprehensive Financing Program, the Finance Secretary negotiated buyback and bond-conversion deals with foreign creditor banks. Petitioners argued only the President could do so.",
+   "issue": "May the Finance Secretary exercise the President’s power to contract foreign loans?",
+   "ruling": "Yes: petition dismissed; the financing program was upheld.",
+   "mnemonic": {
+    "hook": "Finance Secretary Cuisia, wearing a President mask, buys back IOUs with a shopping cart full of bonds.",
+    "props": [
+     {
+      "t": "puppet",
+      "x": -0.2,
+      "z": 0,
+      "role": "president",
+      "s": 0.75
+     },
+     {
+      "t": "bills",
+      "x": 0.25,
+      "z": 0.1,
+      "n": 5
+     },
+     {
+      "t": "sign",
+      "x": 0.25,
+      "z": -0.3,
+      "text": "ALTER EGO"
+     }
+    ]
+   }
+  },
+  "colmenares-v-duterte-2022": {
+   "src": "claude-low",
+   "doctrine": "The loan agreements with China for the Chico River and Kaliwa Dam projects were not shown to be unconstitutional: the waiver of sovereign immunity reached only patrimonial property, and the confidentiality and arbitration clauses did not violate the Constitution. (Check the full text.)",
+   "facts": "Colmenares and others challenged loan agreements with the Export-Import Bank of China for the Chico River Pump Irrigation and the New Centennial Water Source–Kaliwa Dam projects.",
+   "issue": "Are the China loan agreements unconstitutional?",
+   "ruling": "Petitions dismissed (check the full text).",
+   "mnemonic": {
+    "hook": "A dam flying a Chinese flag holds back the Kaliwa River; only “patrimonial” coins leak through the waiver.",
+    "props": [
+     {
+      "t": "dam",
+      "x": -0.05,
+      "z": 0
+     },
+     {
+      "t": "flag",
+      "x": 0.3,
+      "z": -0.2,
+      "kind": "cn",
+      "s": 0.8
+     },
+     {
+      "t": "coins",
+      "x": -0.3,
+      "z": 0.25,
+      "n": 3
+     }
+    ]
+   }
+  },
+  "nicolas-v-romulo-2009": {
+   "src": "claude",
+   "doctrine": "The VFA is valid as an executive agreement implementing the Mutual Defense Treaty (Bayan v. Zamora). But the Romulo–Kenney Agreements keeping a convicted U.S. serviceman at the U.S. Embassy violated the VFA, which calls for detention in Philippine facilities agreed upon by both sides.",
+   "facts": "U.S. Lance Corporal Daniel Smith, convicted of rape in the Subic case, was held at the U.S. Embassy instead of a Philippine jail under the Romulo–Kenney Agreements.",
+   "issue": "Is the VFA valid, and are the Romulo–Kenney Agreements consistent with it?",
+   "ruling": "VFA upheld; the Romulo–Kenney Agreements were declared not in accordance with the VFA, and the DFA was ordered to negotiate Smith’s detention in Philippine facilities.",
+   "mnemonic": {
+    "hook": "Smith naps on a bunk bed draped in the U.S. flag inside the embassy, while a Philippine jail cell next door waits with an empty cot.",
+    "props": [
+     {
+      "t": "bed",
+      "x": -0.15,
+      "z": 0.1,
+      "c": "#3c3b6e"
+     },
+     {
+      "t": "flag",
+      "x": -0.4,
+      "z": -0.2,
+      "kind": "us",
+      "s": 0.8
+     },
+     {
+      "t": "bars",
+      "x": 0.3,
+      "z": -0.2,
+      "s": 0.6
+     }
+    ]
+   }
+  },
+  "go-tek-v-deportation-board-1977": {
+   "src": "claude",
+   "doctrine": "The President’s power to deport undesirable aliens is an act of state and an attribute of sovereignty; it is not limited to the grounds in the Immigration Act. The Deportation Board may investigate even without a prior criminal conviction.",
+   "facts": "Go Tek, a Chinese national, was found with fake World War II guerrilla dollar certificates. Deportation proceedings were filed though he had not been convicted.",
+   "issue": "May the Deportation Board proceed without a prior conviction?",
+   "ruling": "Yes: the Board has jurisdiction, and the lower court’s writ of prohibition was set aside.",
+   "mnemonic": {
+    "hook": "Go Tek’s suitcase of fake guerrilla dollars is booted out the gate by a giant sovereign boot. No conviction required.",
+    "props": [
+     {
+      "t": "chest",
+      "x": -0.15,
+      "z": 0.1,
+      "s": 0.8,
+      "c": "#6b4f2a"
+     },
+     {
+      "t": "dollar",
+      "x": -0.15,
+      "z": 0.1,
+      "y": 0.15,
+      "text": "$ FAKE"
+     },
+     {
+      "t": "gate",
+      "x": 0.25,
+      "z": -0.15,
+      "s": 0.8,
+      "text": "EXIT"
+     }
+    ]
+   }
+  },
+  "beltran-v-macasiar-1988": {
+   "src": "claude",
+   "doctrine": "Presidential immunity is personal to the President: she may waive it and may file a criminal complaint, such as libel, without thereby subjecting herself to suit.",
+   "facts": "President Corazon Aquino filed a libel complaint against columnist Luis Beltran and publisher Maximo Soliven over a column claiming she hid under her bed during a coup attempt.",
+   "issue": "May the President, who is immune from suit, file a criminal complaint?",
+   "ruling": "Yes: the petitions were dismissed, and the libel cases may proceed.",
+   "mnemonic": {
+    "hook": "Cory, in yellow, crawls out from under a bed waving a libel newspaper: “My immunity, my choice to sue.”",
+    "props": [
+     {
+      "t": "bed",
+      "x": -0.1,
+      "z": 0
+     },
+     {
+      "t": "person",
+      "x": 0.3,
+      "z": 0.2,
+      "c": "#f1c40f",
+      "role": "civilian"
+     },
+     {
+      "t": "newspaper",
+      "x": 0.25,
+      "z": -0.25,
+      "text": "UNDER THE BED?"
+     }
+    ]
+   }
+  },
+  "gloria-v-court-of-appeals-2000": {
+   "src": "claude",
+   "doctrine": "Presidential immunity attaches to the person of the President alone; it cannot be invoked by subordinates, such as a department secretary, sued for acts done on presidential orders.",
+   "facts": "DECS Secretary Ricardo Gloria reassigned Dr. Bienvenido Icasiano, a school superintendent, to another post; Icasiano sued to stop the reassignment.",
+   "issue": "May the Secretary invoke presidential immunity?",
+   "ruling": "No: the petition was denied. (Check the full text on the security-of-tenure holding.)",
+   "mnemonic": {
+    "hook": "The DECS Secretary hides inside the President’s bubble, but it pops: the bubble fits only one person.",
+    "props": [
+     {
+      "t": "bubble",
+      "x": -0.15,
+      "z": 0,
+      "r": 0.35
+     },
+     {
+      "t": "person",
+      "x": -0.15,
+      "z": 0,
+      "role": "president"
+     },
+     {
+      "t": "person",
+      "x": 0.35,
+      "z": 0.2,
+      "role": "lawyer",
+      "text": "DECS SEC."
+     }
+    ]
+   }
+  },
+  "de-lima-v-duterte-2019": {
+   "src": "claude",
+   "doctrine": "The incumbent President is immune from suit during tenure, whatever the nature of the suit (here, a petition for a writ of habeas data), and the immunity need not be invoked by the President. (Leonen, J., dissenting: immunity should not bar writs that protect rights.)",
+   "facts": "Senator Leila de Lima filed a petition for a writ of habeas data against President Duterte over his public attacks on her private life.",
+   "issue": "Can a sitting President be the respondent in a habeas data petition?",
+   "ruling": "No: dismissed (2019); MR denied (2020).",
+   "mnemonic": {
+    "hook": "De Lima throws USB sticks of “data” at Duterte inside an impenetrable glass bubble; they bounce off.",
+    "props": [
+     {
+      "t": "bubble",
+      "x": 0.1,
+      "z": 0,
+      "r": 0.38
+     },
+     {
+      "t": "person",
+      "x": 0.1,
+      "z": 0,
+      "role": "president"
+     },
+     {
+      "t": "sign",
+      "x": -0.35,
+      "z": 0.25,
+      "s": 0.8,
+      "text": "IMMUNE WHILE SITTING"
+     }
+    ]
+   }
+  },
+  "marcos-v-robredo-2021": {
+   "src": "claude",
+   "doctrine": "Under PET Rule 65, an election protest is dismissed if the protestant fails to show substantial recovery in the three pilot provinces he chose. The recount in Camarines Sur, Iloilo and Negros Oriental widened Robredo’s lead.",
+   "facts": "Ferdinand Marcos Jr. protested the 2016 vice-presidential election won by Leni Robredo, naming three pilot provinces for revision and seeking annulment of results in three Mindanao provinces.",
+   "issue": "Should the protest proceed?",
+   "ruling": "No: protest dismissed unanimously (February 16, 2021).",
+   "mnemonic": {
+    "hook": "Three paper planes labeled CAM SUR, ILOILO and NEGROS OR. nosedive into a ballot box, and Robredo’s lead grows.",
+    "props": [
+     {
+      "t": "ballot",
+      "x": 0,
+      "z": 0,
+      "text": "PET"
+     },
+     {
+      "t": "plane",
+      "x": -0.3,
+      "z": 0.2,
+      "y": 0.4,
+      "s": 0.45,
+      "rz": -0.5
+     },
+     {
+      "t": "plane",
+      "x": 0.3,
+      "z": 0.25,
+      "y": 0.45,
+      "s": 0.45,
+      "ry": 3.1,
+      "rz": -0.5
+     },
+     {
+      "t": "plane",
+      "x": 0,
+      "z": -0.35,
+      "y": 0.5,
+      "s": 0.45,
+      "ry": 1.5,
+      "rz": -0.5
+     }
+    ]
+   }
+  }
+ }
 }

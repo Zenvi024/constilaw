@@ -48,7 +48,7 @@ const P = {
   // A person. role: president | soldier | police | judge | priest | prisoner | lawyer | civilian | senator | tourist | doctor
   person(o) {
     const role = o.role || 'civilian';
-    const outfit = { president: WHITE, soldier: '#4f5d2f', police: '#1d2f5e', judge: BLACK, priest: BLACK, prisoner: '#e67e22', lawyer: '#2d3340', senator: '#6b2737', tourist: '#f39c12', doctor: WHITE, civilian: o.c || '#3b6ea5' }[role] || o.c;
+    const outfit = { president: WHITE, soldier: '#4f5d2f', police: '#1d2f5e', judge: BLACK, priest: BLACK, prisoner: '#e67e22', lawyer: '#2d3340', senator: '#6b2737', tourist: '#f39c12', doctor: WHITE, auditor: '#eef2e6', juan: '#c0392b', civilian: o.c || '#3b6ea5' }[role] || o.c;
     const g = G(
       box(0.07, 0.22, 0.07, '#2b2f36', -0.045, 0.11, 0), box(0.07, 0.22, 0.07, '#2b2f36', 0.045, 0.11, 0),
       cyl(0.085, 0.1, role === 'judge' || role === 'priest' ? 0.42 : 0.24, o.c && role !== 'civilian' ? o.c : outfit, 0, role === 'judge' || role === 'priest' ? 0.21 : 0.34, 0),
@@ -62,6 +62,10 @@ const P = {
     if (role === 'priest') g.add(box(0.06, 0.03, 0.02, WHITE, 0, 0.44, 0.085));
     if (role === 'prisoner') for (let i = 0; i < 3; i++) g.add(cyl(0.091, 0.101, 0.02, BLACK, 0, 0.26 + i * 0.07, 0));
     if (role === 'doctor') g.add(tor(0.05, 0.008, GREY, 0, 0.4, 0.07));
+    // Recurring cast: the President always wears shades; Tita COA has a green visor and a calculator; Juan wears a salakot.
+    if (role === 'president') g.add(box(0.13, 0.03, 0.02, BLACK, 0, 0.54, 0.07));
+    if (role === 'auditor') g.add(box(0.17, 0.012, 0.11, '#1e8449', 0, 0.585, 0.04, { transparent: true, opacity: 0.8 }), box(0.07, 0.09, 0.02, '#34495e', 0.1, 0.3, 0.1), sph(0.078, '#5d4037', 0, 0.565, -0.015));
+    if (role === 'juan') g.add(cone(0.15, 0.08, '#d4ac6e', 0, 0.63, 0, 16));
     if (o.hat === 'crown') g.add(P.crown({ s: 0.35 }).translateY(0.58));
     if (o.hat === 'tophat') g.add(cyl(0.06, 0.06, 0.12, BLACK, 0, 0.66, 0), cyl(0.1, 0.1, 0.012, BLACK, 0, 0.6, 0));
     if (o.hat === 'hardhat') g.add(sph(0.085, '#f1c40f', 0, 0.57, 0));
@@ -170,3 +174,12 @@ export function buildMnemonic(spec) {
   return g;
 }
 export const PROP_TYPES = Object.keys(P);
+
+// The walker seen in third person: an Ateneo-blue student with a backpack.
+export function makeAvatar() {
+  const g = new THREE.Group();
+  const p = P.person({ role: 'civilian', c: '#1d3f8f', hair: '#1b1b1b' }); p.scale.setScalar(2.9); g.add(p);
+  const bag = box(0.34, 0.45, 0.16, '#f2c230', 0, 1.0, -0.36); g.add(bag);
+  g.traverse(o => { if (o.isMesh) o.castShadow = true; });
+  return g;
+}

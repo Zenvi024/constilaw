@@ -1,5 +1,8 @@
 // Loyola Heights campus layout (hybrid: loosely modeled on the Ateneo de Manila campus, not a survey-accurate map).
 // x = east, z = south, units in meters. Edit positions/landmark names here; topics come from data/palace.json.
+// Positions below are on the original grid; SCALE pulls everything toward the centre (building sizes stay the same).
+export const SCALE = 0.72;
+const sc = (v) => Math.round(v * SCALE * 10) / 10;
 
 export const DISTRICT_STYLE = {
   prelim:    { color: '#d9a21b', label: 'Preliminary Readings & Basic Concepts' },
@@ -12,12 +15,13 @@ export const DISTRICT_STYLE = {
 };
 
 // Road graph. Katipunan Avenue runs along the west edge; three gates lead into an inner loop.
-export const NODES = {
+const RAW_NODES = {
   KN: [-330, -320], KG1: [-330, -170], KG2: [-330, 0], KG3: [-330, 170], KS: [-330, 330],
   G1: [-292, -170], G2: [-292, 0], G3: [-292, 170],
   W: [-200, 0], NW: [-185, -175], N: [0, -225], NE: [190, -190], E: [262, 0],
   SE: [205, 195], S: [0, 238], SW: [-185, 175], C: [25, 0], CN: [25, -115], CS: [25, 120],
 };
+export const NODES = Object.fromEntries(Object.entries(RAW_NODES).map(([k, [x, z]]) => [k, [sc(x), sc(z)]]));
 export const EDGES = [
   ['KN', 'KG1', 18], ['KG1', 'KG2', 18], ['KG2', 'KG3', 18], ['KG3', 'KS', 18],
   ['KG1', 'G1', 9], ['KG2', 'G2', 11], ['KG3', 'G3', 9],
@@ -30,10 +34,10 @@ export const EDGES = [
 // style: white | cream | brick | blue | glass | concrete
 export const BUILDINGS = {
   // I. Gate 2
-  gate2:       { name: 'Gate 2 Pavilion', short: 'Gate 2',            x: -252, z: -38,  w: 30, d: 18, h: 2, style: 'white',    shape: 'pavilion' },
+  gate2:       { name: 'Gate 2 Pavilion', short: 'Gate 2',            x: -252, z: -30,  w: 30, d: 18, h: 2, style: 'white',    shape: 'pavilion' },
   // IV. People & Government (west, inside Gate 1-2)
-  xavier:      { name: 'Xavier Hall',                x: -246, z: -128, w: 40, d: 26, h: 3, style: 'cream' },
-  kostka:      { name: 'Kostka Hall',                x: -248, z: -84,  w: 38, d: 22, h: 3, style: 'cream' },
+  xavier:      { name: 'Xavier Hall',                x: -246, z: -136, w: 40, d: 24, h: 3, style: 'cream' },
+  kostka:      { name: 'Kostka Hall',                x: -248, z: -80,  w: 38, d: 22, h: 3, style: 'cream' },
   faber:       { name: 'Faber Hall',                 x: -128, z: -48,  w: 38, d: 24, h: 3, style: 'white' },
   // II-III. Academic core (southwest)
   oldrizal:    { name: 'Old Rizal Library', short: 'Old Rizal Lib.',          x: -140, z: 128,  w: 40, d: 28, h: 3, style: 'brick' },
@@ -43,13 +47,13 @@ export const BUILDINGS = {
   matteoricci: { name: 'Matteo Ricci Study Hall', short: 'Matteo Ricci',    x: -88,  z: 158,  w: 34, d: 22, h: 2, style: 'white' },
   gesu:        { name: 'Church of the Gesù', short: 'Gesù',         x: -246, z: 102,  w: 36, d: 46, h: 1, style: 'white',    shape: 'gesu' },
   // V-A. Congress (north)
-  beg:         { name: 'Blue Eagle Gym',             x: -92,  z: -150, w: 58, d: 40, h: 2, style: 'blue',     shape: 'gym' },
+  beg:         { name: 'Blue Eagle Gym',             x: -112, z: -150, w: 58, d: 40, h: 2, style: 'blue',     shape: 'gym' },
   henrysy:     { name: 'Henry Sy Sr. Hall', short: 'Henry Sy Hall',          x: -6,  z: -52,  w: 36, d: 26, h: 6, style: 'glass' },
   mvp:         { name: 'MVP Center for Student Leadership', short: 'MVP Center', x: 72, z: -50, w: 34, d: 24, h: 3, style: 'white' },
   gonzaga:     { name: 'Gonzaga Hall',               x: 64,  z: -132, w: 46, d: 26, h: 3, style: 'cream' },
   bellarmine:  { name: 'Bellarmine Hall', short: 'Bellarmine',            x: 150, z: -48,  w: 36, d: 24, h: 3, style: 'brick' },
   berchmans:   { name: 'Berchmans Hall', short: 'Berchmans',             x: 168, z: -128, w: 34, d: 22, h: 3, style: 'brick' },
-  coveredcourts:{ name: 'University Covered Courts', short: 'Covered Courts',  x: -10,  z: -160, w: 44, d: 30, h: 1, style: 'concrete', shape: 'courts' },
+  coveredcourts:{ name: 'University Covered Courts', short: 'Covered Courts',  x: -32,  z: -165, w: 44, d: 30, h: 1, style: 'concrete', shape: 'courts' },
   morolorenzo: { name: 'Moro Lorenzo Sports Center', short: 'Moro Lorenzo', x: 70,  z: -272, w: 66, d: 38, h: 3, style: 'blue',     shape: 'gym' },
   grandstand:  { name: 'Football Field Grandstand', short: 'Grandstand',  x: 200, z: -238, w: 56, d: 18, h: 2, style: 'concrete', shape: 'grandstand' },
   // V-B. Executive (east / southeast)
@@ -68,7 +72,9 @@ export const BUILDINGS = {
   eliazo:      { name: 'Eliazo Hall',                x: 236, z: 246,  w: 30, d: 22, h: 3, style: 'cream' },
 };
 
-export const FIELD = { x: 200, z: -292, w: 110, d: 60 }; // football field beside the grandstand (decor)
-export const EAGLE = { x: -238, z: 22 };                  // Blue Eagle statue at the Gate 2 plaza
-export const BOUNDS = { minX: -360, maxX: 360, minZ: -350, maxZ: 350 };
-export const SPAWN = { x: -312, z: 6, yaw: -Math.PI / 2 }; // just outside Gate 2 on Katipunan, facing the campus
+for (const b of Object.values(BUILDINGS)) { b.x = sc(b.x); b.z = sc(b.z); }
+
+export const FIELD = { x: sc(200), z: sc(-292) - 8, w: 100, d: 54 }; // football field beside the grandstand (decor)
+export const EAGLE = { x: sc(-238), z: sc(22) };                  // Blue Eagle statue at the Gate 2 plaza
+export const BOUNDS = { minX: sc(-360), maxX: sc(360), minZ: sc(-350), maxZ: sc(350) };
+export const SPAWN = { x: sc(-312), z: sc(6), yaw: -Math.PI / 2 }; // just outside Gate 2 on Katipunan, facing the campus
