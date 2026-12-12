@@ -48,6 +48,7 @@ nav.tabs,#psub,#printBtn,.gsearch,#focusBar{display:none!important}
 .xpctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .xpctl .btn{min-height:40px}
 .xpctl select{min-height:40px;font-size:.88rem}
+.xpctl .xpskip{font-variant-numeric:tabular-nums;padding-inline:10px}
 .xpprog{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
 .xpprog i{display:block;height:100%;width:0;background:var(--sun);transition:width .3s}
 .xptx{max-height:min(34vh,360px);overflow:auto;border:1px solid var(--line);border-radius:8px;background:var(--paper);padding:8px 10px}
@@ -60,6 +61,12 @@ nav.tabs,#psub,#printBtn,.gsearch,#focusBar{display:none!important}
 .xptx p.xpcur .xpw.xpdone{color:var(--muted)}
 .xpsrc{background:var(--sun-soft)!important;box-shadow:0 0 0 4px var(--sun-soft),inset 3px 0 0 var(--sun);border-radius:4px;transition:background .15s,box-shadow .15s}
 #xpFollow[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+/* wide screens: the transcript is a panel at the right, beside the rule map, above the player */
+@media (min-width:1000px){
+  .xptx{position:fixed;top:12px;right:12px;bottom:calc(var(--xpbarh,90px) + 12px);width:min(400px,32vw);max-height:none;z-index:61;box-shadow:0 8px 28px rgb(0 0 0 / .16);padding:10px 12px;background:var(--card)}
+  .xptx::before{content:"Transcript";display:block;font:700 .8rem/1 var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:2px 2px 10px}
+  body.xptxon{padding-right:calc(min(400px,32vw) + 28px)}
+}
 @media (max-width:640px){.xpnow{flex-basis:100%}.xpctl .xphide{display:none}.xptx{max-height:30vh}}
 </style>
 """
@@ -182,7 +189,7 @@ function xpSplit(p){
 const bar = document.createElement("div"); bar.className = "xpbar"; bar.hidden = true; bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Explanation player");
 bar.innerHTML = `<div class="xpin"><div class="xpprog"><i id="xpProg"></i></div>
   <div class="xprow"><div class="xpnow"><b id="xpTitle"></b><span class="xpst" id="xpStat" aria-live="polite"></span></div>
-  <div class="xpctl"><button class="btn" id="xpPause" type="button">Pause</button><button class="btn" id="xpStop" type="button">Stop</button>
+  <div class="xpctl"><button class="btn xpskip" id="xpBack" type="button" aria-label="Back 10 seconds" title="Back 10 seconds">↺ 10s</button><button class="btn" id="xpPause" type="button">Pause</button><button class="btn xpskip" id="xpFwd" type="button" aria-label="Forward 10 seconds" title="Forward 10 seconds">10s ↻</button><button class="btn" id="xpStop" type="button">Stop</button>
   <select id="xpRate" aria-label="Speed"><option value="0.85">0.85×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option><option value="1.5">1.5×</option></select>
   <select id="xpVoice" aria-label="Voice" class="xphide"></select>
   <button class="btn" id="xpTx" type="button" aria-expanded="false">Transcript</button><button class="btn" id="xpFollow" type="button" aria-pressed="true" title="Highlight and scroll to the part of the rule map being explained">Follow</button><button class="btn xphide" id="xpNew" type="button" title="Have Claude write a fresh explanation">New version</button>
@@ -190,7 +197,7 @@ bar.innerHTML = `<div class="xpin"><div class="xpprog"><i id="xpProg"></i></div>
   <div class="xptx" id="xpTxBox" hidden></div></div>`;
 document.body.append(bar);
 // keep everything on the page reachable above the player, whatever its height (the transcript makes it taller)
-try { new ResizeObserver(() => { document.body.style.paddingBottom = bar.hidden ? "" : (bar.offsetHeight + 16) + "px"; }).observe(bar); } catch(e){}
+try { new ResizeObserver(() => { document.body.style.paddingBottom = bar.hidden ? "" : (bar.offsetHeight + 16) + "px"; document.documentElement.style.setProperty("--xpbarh", bar.offsetHeight + "px"); }).observe(bar); } catch(e){}
 const $x = id => document.getElementById(id);
 const setStat = (s, warn) => { $x("xpStat").textContent = s; $x("xpStat").classList.toggle("xpwarn", !!warn); };
 let RATE = +(xpLS.get("xp:rate") || 1); $x("xpRate").value = String(RATE);
@@ -243,16 +250,32 @@ function fillVoices(){
   if (saved && [...sel.options].some(o => o.value === saved)) sel.value = saved;
   sel.hidden = !sel.options.length;
 }
-function speakFrom(i){                       // (re)start the reading at line i: only from a click
-  XP.playing = true; $x("xpPause").textContent = "Pause";
+function speakFrom(i, w){                    // (re)start the reading at line i (from word w of it): only from a click
+  w = w || 0; XP.playing = true; $x("xpPause").textContent = "Pause";
+  const W0 = xpWords(bareOf(XP.lines[i] || "")); if (w >= W0.ws.length) w = 0;
+  const at = w ? W0.ws[w].at : 0;
   if (XP.mode === "tts"){
-    const lines = XP.lines.slice(i).map((text, k) => ({text: bareOf(text), id: "l" + (i + k)}));
+    // a line started part-way has its own id ("l3.12": line 3 from word 12), so the word highlight can add the skipped words
+    const lines = XP.lines.slice(i).map((text, k) => ({text: k === 0 && at ? bareOf(text).slice(at) : bareOf(text), id: "l" + (i + k) + (k === 0 && w ? "." + w : "")}));
     XP.tts.speak(lines, {voice: $x("xpVoice").value || undefined, rate: RATE, language: "en"}).catch(xpSpeakErr);
     XP.queued = XP.lines.length;
   } else if (XP.mode === "web"){
-    speechSynthesis.cancel(); XP.queued = i; for (let k = i; k < XP.lines.length; k++) webQueue(k);
+    speechSynthesis.cancel(); if (XP.paused){ speechSynthesis.resume(); XP.paused = false; }
+    XP.queued = i; webQueue(i, w); for (let k = i + 1; k < XP.lines.length; k++) webQueue(k);
   }
-  setIdx(i);
+  setIdx(i); if (w) setWord(w);
+}
+/* back or forward by about ten seconds: the voice has no seek, so restart it at the word that far away */
+function xpSkip(sec){
+  if (!XP.mode || !XP.lines.length) return;
+  let i = Math.max(XP.idx, 0), W = xpWords(bareOf(XP.lines[i]));
+  let pos = (W.ws[Math.max(XP.wi, 0)] || {u: 0}).u + sec * 1000 * RATE / (XP.perU || 62);
+  while (pos < 0 && i > 0){ i--; W = xpWords(bareOf(XP.lines[i])); pos += W.total; }
+  while (pos >= W.total && i < XP.lines.length - 1){ pos -= W.total; i++; W = xpWords(bareOf(XP.lines[i])); }
+  pos = Math.max(0, pos); let j = 0;
+  while (j + 1 < W.ws.length && W.ws[j + 1].u <= pos) j++;
+  if (sec > 0 && i === XP.lines.length - 1 && pos >= W.total){ if (XP.done){ stopAll(); xpFinished(); } return; }   // past the end
+  speakFrom(i, j);
 }
 function queueMore(){                        // new lines arrived while generating
   if (!XP.playing){
@@ -266,10 +289,11 @@ function queueMore(){                        // new lines arrived while generati
     XP.tts.add(add, {voice: $x("xpVoice").value || undefined, rate: RATE, language: "en"}).catch(xpSpeakErr);
   } else if (XP.mode === "web"){ for (let k = XP.queued; k < XP.lines.length; k++) webQueue(k); }
 }
-function webQueue(k){
-  const u = new SpeechSynthesisUtterance(bareOf(XP.lines[k])); const v = webVoices().find(x => x.name === $x("xpVoice").value); if (v) u.voice = v;
-  u.rate = RATE; u.onstart = () => { setIdx(k); XP.webT0 = Date.now(); XP.webBound = false; XP.webPausedMs = 0; };
-  u.onboundary = e => { if (XP.idx !== k || !XP.W) return; XP.webBound = true; const c = e.charIndex; let j = 0; while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].at <= c) j++; setWord(j); };
+function webQueue(k, w){
+  const W0 = w ? xpWords(bareOf(XP.lines[k])) : null, at = w ? W0.ws[w].at : 0;
+  const u = new SpeechSynthesisUtterance(bareOf(XP.lines[k]).slice(at)); const v = webVoices().find(x => x.name === $x("xpVoice").value); if (v) u.voice = v;
+  u.rate = RATE; u.onstart = () => { setIdx(k); XP.webT0 = Date.now(); XP.webBound = false; XP.webPausedMs = 0; XP.webOffU = w ? W0.ws[w].u : 0; if (w) setWord(w); };
+  u.onboundary = e => { if (XP.idx !== k || !XP.W) return; XP.webBound = true; const c = e.charIndex + at; let j = 0; while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].at <= c) j++; setWord(j); };
   u.onend = () => { if (k === XP.lines.length - 1){ if (XP.done) xpFinished(); else { XP.playing = false; XP.resumeOnMore = true; setStat("Waiting for the next paragraph…"); } } };
   speechSynthesis.speak(u); XP.queued = k + 1;
 }
@@ -333,7 +357,7 @@ function stopAll(){
   XP.playing = false;
   if (XP.mode === "tts") XP.tts.stop().catch(() => {}); else if (XP.mode === "web") speechSynthesis.cancel();
 }
-function openTx(on){ const b = $x("xpTxBox"); b.hidden = !on; $x("xpTx").setAttribute("aria-expanded", String(on)); if (on) renderTx(); }
+function openTx(on){ const b = $x("xpTxBox"); b.hidden = !on; document.body.classList.toggle("xptxon", on && !bar.hidden); $x("xpTx").setAttribute("aria-expanded", String(on)); if (on) renderTx(); }
 function markSaved(h3){ const m = document.querySelector(`.xpmeta[data-xpm="${h3.id}"]`); if (m) m.textContent = "Saved · plays instantly"; }
 
 /* ---- controls ---- */
@@ -342,6 +366,8 @@ $x("xpPause").onclick = () => {
   if (XP.mode === "tts"){ if (XP.paused){ XP.tts.resume().catch(() => {}); } else XP.tts.pause().catch(() => {}); }
   else if (XP.mode === "web"){ if (XP.paused){ speechSynthesis.resume(); XP.webPausedMs += Date.now() - (XP.webPauseAt || Date.now()); } else { speechSynthesis.pause(); XP.webPauseAt = Date.now(); } XP.paused = !XP.paused; $x("xpPause").textContent = XP.paused ? "Resume" : "Pause"; }
 };
+$x("xpBack").onclick = () => xpSkip(-10);
+$x("xpFwd").onclick = () => xpSkip(10);
 $x("xpStop").onclick = () => { stopAll(); setStat("Stopped. Tap Play, or a paragraph in the transcript, to continue."); $x("xpPause").textContent = "Play"; };
 $x("xpRate").onchange = e => { RATE = +e.target.value; xpLS.set("xp:rate", RATE); if (XP.mode === "tts") XP.tts.setRate?.(RATE); else if (XP.mode === "web" && XP.playing) speakFrom(Math.max(XP.idx, 0)); };
 $x("xpVoice").onchange = e => { xpLS.set("xp:voice", e.target.value); if (XP.playing) speakFrom(Math.max(XP.idx, 0)); };
@@ -358,7 +384,7 @@ $x("xpNext").onclick = () => {
   const sec = nx.closest("section.rv"); if (sec !== XP.cur.closest("section.rv")) openSecById(sec.id);
   requestAnimationFrame(() => { nx.scrollIntoView({block: "start"}); explain(nx); });
 };
-$x("xpClose").onclick = () => { stopAll(); clearSrc(); bar.hidden = true; document.body.classList.remove("xpopen"); document.querySelectorAll(".xpbtn[aria-pressed=true]").forEach(b => b.setAttribute("aria-pressed", "false")); };
+$x("xpClose").onclick = () => { stopAll(); clearSrc(); document.body.classList.remove("xptxon"); bar.hidden = true; document.body.classList.remove("xpopen"); document.querySelectorAll(".xpbtn[aria-pressed=true]").forEach(b => b.setAttribute("aria-pressed", "false")); };
 
 /* ---- a button under every subsection heading ---- */
 document.querySelectorAll("#rcontent section.rv h3[id]").forEach(h3 => {
@@ -378,20 +404,21 @@ document.addEventListener("click", e => { const b = e.target.closest(".xpbtn[dat
   if (tts){
     XP.mode = "tts"; try { XP.voices = await tts.voices(); } catch(e){ XP.voices = ["buttery", "airy", "glassy", "rounded"]; }
     tts.setRate?.(RATE).catch?.(() => {});
-    tts.onLine(({id}) => { if (id && id[0] === "l") setIdx(+id.slice(1)); });
+    tts.onLine(({id}) => { if (id && id[0] === "l" && parseInt(id.slice(1)) !== XP.idx) setIdx(parseInt(id.slice(1))); });
     // the voice reports milliseconds heard, not words: estimate the word from a pace learned on the lines already finished
     let lastId = null, lastMs = 0, lastUnits = 0;
     tts.onPosition?.(({ms, id}) => {
       if (!id || id[0] !== "l") return;
       if (id !== lastId){
-        if (lastId && +id.slice(1) === +lastId.slice(1) + 1 && lastUnits > 80 && lastMs > 1500){
+        if (lastId && !lastId.includes(".") && parseInt(id.slice(1)) === parseInt(lastId.slice(1)) + 1 && lastUnits > 80 && lastMs > 1500){
           const per = lastMs * RATE / lastUnits; XP.perU = XP.perU ? XP.perU * .5 + per * .5 : per;
         }
-        lastId = id; lastMs = 0; if (+id.slice(1) !== XP.idx) setIdx(+id.slice(1));
+        lastId = id; lastMs = 0; if (parseInt(id.slice(1)) !== XP.idx) setIdx(parseInt(id.slice(1)));
         lastUnits = XP.W ? XP.W.total : 0;
       }
       lastMs = ms; if (!XP.W) return;
-      const u = ms * RATE / (XP.perU || 62); let j = 0;
+      const from = id.includes(".") ? (XP.W.ws[parseInt(id.split(".")[1])] || {u: 0}).u : 0;   // a line started part-way
+      const u = from + ms * RATE / (XP.perU || 62); let j = 0;
       while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].u <= u) j++;
       setWord(j);
     });
@@ -409,7 +436,7 @@ document.addEventListener("click", e => { const b = e.target.closest(".xpbtn[dat
     XP.mode = "web"; speechSynthesis.onvoiceschanged = fillVoices;
     setInterval(() => {
       if (!XP.playing || XP.paused || XP.webBound || !XP.W || !XP.webT0) return;
-      const u = (Date.now() - XP.webT0 - XP.webPausedMs) * RATE / 62; let j = 0;
+      const u = (XP.webOffU || 0) + (Date.now() - XP.webT0 - XP.webPausedMs) * RATE / 62; let j = 0;
       while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].u <= u) j++; setWord(j);
     }, 120);
   }
