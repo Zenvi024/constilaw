@@ -3,14 +3,17 @@
 button that has Claude write a 5-10 minute spoken explanation from that subsection's own text and
 case cards, read aloud in a natural voice.
 
-Usage: python3 site/app/build.py && python3 site/app/build_explain.py
-Reads site/dist/consti1-midterm-desk.html; writes site/dist/consti1-rulemaps-tutor.html.
-Publish with capabilities {"tts": {}, "sample": {}}.
+Usage: python3 site/app/build_explain.py [desk.html]
+Source: the desk page as PUBLISHED (site/dist/consti1-desk-published.html, a snapshot of the live desk
+artifact, whose rule maps are fuller than what site/app/build.py rebuilds from this repo). Refresh the
+snapshot from the live desk (Artifact read) before rebuilding, so the tutor never lags the desk.
+Writes site/dist/consti1-rulemaps-tutor.html. Publish with capabilities {"tts": {}, "sample": {}} and
+the two OpenDyslexic fonts copied from the desk artifact (files fonts/opendyslexic-400.woff2 and -700).
 """
-import os, re
+import os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.join(HERE, '..', 'dist', 'consti1-midterm-desk.html')
+SRC = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, '..', 'dist', 'consti1-desk-published.html')
 OUT = os.path.join(HERE, '..', 'dist', 'consti1-rulemaps-tutor.html')
 t = open(SRC, encoding='utf-8').read()
 
@@ -22,6 +25,7 @@ def sub1(pat, rep, s, flags=0):
 # 1. title, search tag, heading
 t = sub1(r'<title>[^<]*</title>', '<title>Rule map tutor</title>\n<meta name="claude:search" content="A Constitutional Law 1 study page that holds only the rule maps, diagrams and case cards. Every subsection has an Explain this to me button that plays a spoken tutor explanation, five to ten minutes long, with a transcript, speed and voice controls. A listening companion to the course review desk.">', t)
 t = sub1(r'<h1>[^<]*<em>[^<]*</em></h1>', '<h1>Consti 1 <em>Rule map tutor</em></h1>', t)
+t = t.replace('<!doctype html>', '', 1) if t.lstrip().lower().startswith('<!doctype') else t
 # 2. drop the full digests (the tutor never opens them): keeps the page light
 t = sub1(r'(<script type="application/octet-stream" id="fdz">)[^<]*(</script>)', r'\1\2', t)
 # 3. footer
@@ -241,15 +245,22 @@ function setIdx(i){ XP.idx = i; setSrc(i); const n = XP.lines.length; $x("xpProg
 const mins = L => Math.max(1, Math.round(L.join(" ").split(/\s+/).length / (150 * RATE)));
 
 /* ---- speaking: the Claude voice when offered, else the device's own voices ---- */
+// device voices: ones on the computer itself first (online ones cut out in background tabs), then the better-sounding ones
 function webVoices(){ const v = (window.speechSynthesis ? speechSynthesis.getVoices() : []).filter(x => /^en/i.test(x.lang));
-  const score = x => (/(natural|neural|premium|enhanced|siri|google)/i.test(x.name) ? 0 : 1) + (/en-(US|GB|PH|AU)/i.test(x.lang) ? 0 : 1); return v.sort((a, b) => score(a) - score(b)); }
+  const score = x => (x.localService ? 0 : 4) + (/(premium|enhanced|natural|neural|siri)/i.test(x.name) ? 0 : 2) + (/en-(US|GB|PH|AU)/i.test(x.lang) ? 0 : 1); return v.sort((a, b) => score(a) - score(b)); }
+const webVoice = () => { const v = $x("xpVoice").value; return v.startsWith("web:") ? webVoices().find(x => x.name === v.slice(4)) : null; };
 function fillVoices(){
-  const sel = $x("xpVoice"), saved = xpLS.get("xp:voice");
-  if (XP.mode === "tts") sel.innerHTML = XP.voices.map(v => `<option value="${esc(v)}">${esc(v[0].toUpperCase() + v.slice(1))} voice</option>`).join("");
-  else sel.innerHTML = webVoices().map(v => `<option value="${esc(v.name)}">${esc(v.name)}</option>`).join("");
+  const sel = $x("xpVoice"), saved = xpLS.get("xp:voice"), web = webVoices();
+  const dev = web.map(v => `<option value="web:${esc(v.name)}">${esc(v.name)}</option>`).join("");
+  sel.innerHTML = XP.tts
+    ? `<optgroup label="Claude voices (stop when you leave the page)">${XP.voices.map(v => `<option value="${esc(v)}">${esc(v[0].toUpperCase() + v.slice(1))} voice</option>`).join("")}</optgroup>` + (dev ? `<optgroup label="This device’s voices (keep playing in the background)">${dev}</optgroup>` : "")
+    : dev;
   if (saved && [...sel.options].some(o => o.value === saved)) sel.value = saved;
-  sel.hidden = !sel.options.length;
+  sel.hidden = !sel.options.length; xpPickMode();
 }
+// which engine reads: the Claude voice, or the device's own (chosen in the Voice menu)
+function xpPickMode(){ XP.mode = $x("xpVoice").value.startsWith("web:") || !XP.tts ? ("speechSynthesis" in window ? "web" : null) : "tts"; }
+const xpTtsVoice = () => { const v = $x("xpVoice").value; return v && !v.startsWith("web:") ? v : undefined; };
 function speakFrom(i, w){                    // (re)start the reading at line i (from word w of it): only from a click
   w = w || 0; XP.playing = true; $x("xpPause").textContent = "Pause";
   const W0 = xpWords(bareOf(XP.lines[i] || "")); if (w >= W0.ws.length) w = 0;
@@ -257,10 +268,10 @@ function speakFrom(i, w){                    // (re)start the reading at line i 
   if (XP.mode === "tts"){
     // a line started part-way has its own id ("l3.12": line 3 from word 12), so the word highlight can add the skipped words
     const lines = XP.lines.slice(i).map((text, k) => ({text: k === 0 && at ? bareOf(text).slice(at) : bareOf(text), id: "l" + (i + k) + (k === 0 && w ? "." + w : "")}));
-    XP.tts.speak(lines, {voice: $x("xpVoice").value || undefined, rate: RATE, language: "en"}).catch(xpSpeakErr);
+    XP.tts.speak(lines, {voice: xpTtsVoice(), rate: RATE, language: "en"}).catch(xpSpeakErr);
     XP.queued = XP.lines.length;
   } else if (XP.mode === "web"){
-    speechSynthesis.cancel(); if (XP.paused){ speechSynthesis.resume(); XP.paused = false; }
+    XP.wgen = (XP.wgen || 0) + 1; speechSynthesis.cancel(); if (XP.paused){ speechSynthesis.resume(); XP.paused = false; }
     XP.queued = i; webQueue(i, w); for (let k = i + 1; k < XP.lines.length; k++) webQueue(k);
   }
   setIdx(i); if (w) setWord(w);
@@ -286,15 +297,15 @@ function queueMore(){                        // new lines arrived while generati
   if (XP.mode === "tts"){
     const add = XP.lines.slice(XP.queued).map((text, k) => ({text: bareOf(text), id: "l" + (XP.queued + k)})); if (!add.length) return;
     XP.queued = XP.lines.length;
-    XP.tts.add(add, {voice: $x("xpVoice").value || undefined, rate: RATE, language: "en"}).catch(xpSpeakErr);
+    XP.tts.add(add, {voice: xpTtsVoice(), rate: RATE, language: "en"}).catch(xpSpeakErr);
   } else if (XP.mode === "web"){ for (let k = XP.queued; k < XP.lines.length; k++) webQueue(k); }
 }
 function webQueue(k, w){
   const W0 = w ? xpWords(bareOf(XP.lines[k])) : null, at = w ? W0.ws[w].at : 0;
-  const u = new SpeechSynthesisUtterance(bareOf(XP.lines[k]).slice(at)); const v = webVoices().find(x => x.name === $x("xpVoice").value); if (v) u.voice = v;
-  u.rate = RATE; u.onstart = () => { setIdx(k); XP.webT0 = Date.now(); XP.webBound = false; XP.webPausedMs = 0; XP.webOffU = w ? W0.ws[w].u : 0; if (w) setWord(w); };
-  u.onboundary = e => { if (XP.idx !== k || !XP.W) return; XP.webBound = true; const c = e.charIndex + at; let j = 0; while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].at <= c) j++; setWord(j); };
-  u.onend = () => { if (k === XP.lines.length - 1){ if (XP.done) xpFinished(); else { XP.playing = false; XP.resumeOnMore = true; setStat("Waiting for the next paragraph…"); } } };
+  const u = new SpeechSynthesisUtterance(bareOf(XP.lines[k]).slice(at)); const v = webVoice() || webVoices()[0]; try { if (v) u.voice = v; } catch(e){}
+  const g = XP.wgen; u.rate = RATE; u.onstart = () => { if (g !== XP.wgen) return; setIdx(k); XP.webT0 = Date.now(); XP.webBound = false; XP.webPausedMs = 0; XP.webOffU = w ? W0.ws[w].u : 0; if (w) setWord(w); };
+  u.onboundary = e => { if (g !== XP.wgen || XP.idx !== k || !XP.W) return; XP.webBound = true; const c = e.charIndex + at; let j = 0; while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].at <= c) j++; setWord(j); };
+  u.onend = () => { if (g !== XP.wgen) return; if (k === XP.lines.length - 1){ if (XP.done) xpFinished(); else { XP.playing = false; XP.resumeOnMore = true; setStat("Waiting for the next paragraph…"); } } };
   speechSynthesis.speak(u); XP.queued = k + 1;
 }
 function xpSpeakErr(e){
@@ -355,7 +366,8 @@ async function explain(h3, regen){
 function stopAll(){
   if (XP.gen){ XP.gen.abort(); XP.gen = null; }
   XP.playing = false;
-  if (XP.mode === "tts") XP.tts.stop().catch(() => {}); else if (XP.mode === "web") speechSynthesis.cancel();
+  if (XP.tts) XP.tts.stop().catch(() => {});
+  if ("speechSynthesis" in window){ XP.wgen = (XP.wgen || 0) + 1; speechSynthesis.cancel(); }
 }
 function openTx(on){ const b = $x("xpTxBox"); b.hidden = !on; document.body.classList.toggle("xptxon", on && !bar.hidden); $x("xpTx").setAttribute("aria-expanded", String(on)); if (on) renderTx(); }
 function markSaved(h3){ const m = document.querySelector(`.xpmeta[data-xpm="${h3.id}"]`); if (m) m.textContent = "Saved · plays instantly"; }
@@ -370,7 +382,12 @@ $x("xpBack").onclick = () => xpSkip(-10);
 $x("xpFwd").onclick = () => xpSkip(10);
 $x("xpStop").onclick = () => { stopAll(); setStat("Stopped. Tap Play, or a paragraph in the transcript, to continue."); $x("xpPause").textContent = "Play"; };
 $x("xpRate").onchange = e => { RATE = +e.target.value; xpLS.set("xp:rate", RATE); if (XP.mode === "tts") XP.tts.setRate?.(RATE); else if (XP.mode === "web" && XP.playing) speakFrom(Math.max(XP.idx, 0)); };
-$x("xpVoice").onchange = e => { xpLS.set("xp:voice", e.target.value); if (XP.playing) speakFrom(Math.max(XP.idx, 0)); };
+$x("xpVoice").onchange = e => {
+  const was = XP.playing, i = Math.max(XP.idx, 0), w = Math.max(XP.wi, 0);
+  if (was) stopAll();                                   // stop the old engine before switching
+  xpLS.set("xp:voice", e.target.value); xpPickMode();
+  if (was) speakFrom(i, w);
+};
 $x("xpTx").onclick = () => { const on = $x("xpTxBox").hidden; openTx(on); xpLS.set("xp:tx", on); };
 $x("xpFollow").setAttribute("aria-pressed", String(XP_FOLLOW));
 $x("xpFollow").onclick = () => { XP_FOLLOW = !XP_FOLLOW; xpLS.set("xp:follow", XP_FOLLOW); $x("xpFollow").setAttribute("aria-pressed", String(XP_FOLLOW));
@@ -428,14 +445,20 @@ document.addEventListener("click", e => { const b = e.target.closest(".xpbtn[dat
       else if (state === "idle"){
         XP.paused = false;
         if (reason === "completed"){ if (XP.done && XP.queued >= XP.lines.length) xpFinished(); else { XP.playing = false; setStat("Waiting for the next paragraph…"); XP.resumeOnMore = true; } }
-        else if (reason === "viewer_stopped" || reason === "stopped" || reason === "hidden"){ XP.playing = false; $x("xpPause").textContent = "Play"; if (reason !== "stopped") setStat("Stopped. Tap Play to continue."); }
+        else if (reason === "hidden"){ if (XP.mode !== "tts") return; XP.playing = false; XP.hiddenAt = {i: Math.max(XP.idx, 0), w: Math.max(XP.wi, 0)}; $x("xpPause").textContent = "Play";
+          setStat("Paused while you were away. It picks up again when you come back (for background listening, choose a device voice).", true); }
+        else if (reason === "viewer_stopped" || reason === "stopped"){ if (XP.mode !== "tts") return; XP.playing = false; $x("xpPause").textContent = "Play"; if (reason !== "stopped") setStat("Stopped. Tap Play to continue."); }
         else if (reason && reason !== "replaced") xpSpeakErr({code: reason === "upstream_error" ? "upstream_error" : reason});
       }
     });
-  } else if ("speechSynthesis" in window){
-    XP.mode = "web"; speechSynthesis.onvoiceschanged = fillVoices;
+  }
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && XP.hiddenAt && XP.mode === "tts" && !XP.playing){ const h = XP.hiddenAt; XP.hiddenAt = null; speakFrom(h.i, h.w); }
+  });
+  if ("speechSynthesis" in window){
+    speechSynthesis.onvoiceschanged = fillVoices;
     setInterval(() => {
-      if (!XP.playing || XP.paused || XP.webBound || !XP.W || !XP.webT0) return;
+      if (XP.mode !== "web" || !XP.playing || XP.paused || XP.webBound || !XP.W || !XP.webT0) return;
       const u = (XP.webOffU || 0) + (Date.now() - XP.webT0 - XP.webPausedMs) * RATE / 62; let j = 0;
       while (j + 1 < XP.W.ws.length && XP.W.ws[j + 1].u <= u) j++; setWord(j);
     }, 120);
